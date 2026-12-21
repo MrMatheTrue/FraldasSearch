@@ -304,9 +304,9 @@ period,store,product_id,title,size,kind,units,min_price,avg_price,min_ppu,avg_pp
 2026-W52,Pague Menos,100846,Fralda Pampers Confort Sec M 70 Unidades,M,descartavel,70,99.99,99.99,1.428,1.428,1
 2026-W52,Pague Menos,100847,Fralda Descartável Pampers Confort Sec Tamanho G 60 Unidades,G,descartavel,60,99.99,99.99,1.666,1.666,1
 2026-W52,Pague Menos,122187,Fralda Pampers Premium Care XXXG 52 Unidades,XXXG,descartavel,52,165.99,165.99,3.192,3.192,1
-2026-W52,Pague Menos,124583,Kit 10 Fralda Descartável Pampers Supersec Pacotão G - 260 Tiras,G,descartavel,10,851.49,851.49,85.149,85.149,1
+2026-W52,Pague Menos,124583,Kit 10 Fralda Descartável Pampers Supersec Pacotão G - 260 Tiras,G,descartavel,260,851.49,851.49,3.275,3.275,1
 2026-W52,Pague Menos,124971,Kit 2x20=40 Fraldas pampers supersec Tamanho (P),P,descartavel,40,154.57,154.57,3.864,3.864,1
-2026-W52,Pague Menos,124980,Kit 5 Fraldas Pampers Supersec Pacotão G c/26 - 130 unidades,G,descartavel,5,366.79,366.79,73.358,73.358,1
+2026-W52,Pague Menos,124980,Kit 5 Fraldas Pampers Supersec Pacotão G c/26 - 130 unidades,G,descartavel,130,366.79,366.79,2.821,2.821,1
 2026-W52,Pague Menos,145336,Fralda Huggies Máxima Proteção XXXG 42 Unidades,XXXG,descartavel,42,102.99,102.99,2.452,2.452,1
 2026-W52,Pague Menos,145338,Fralda Pants Huggies Proteção Acolchoada G 88 Unidades,G,calca,88,140.99,140.99,1.602,1.602,1
 2026-W52,Pague Menos,145339,Fralda Pants Huggies Proteção Acolchoada M 100 Unidades,M,calca,100,140.99,140.99,1.410,1.410,1
@@ -330,10 +330,10 @@ period,store,product_id,title,size,kind,units,min_price,avg_price,min_ppu,avg_pp
 2026-W52,Pague Menos,150691,Fralda-Calça MamyPoko Superproteção XG 24 Unidades,XG,calca,24,39.99,39.99,1.666,1.666,1
 2026-W52,Pague Menos,150694,Fralda-Calça MamyPoko Superproteção M 34 Unidades,M,calca,34,39.99,39.99,1.176,1.176,1
 2026-W52,Pague Menos,150695,Fralda-Calça MamyPoko Superproteção XXG 22 Unidades,XXG,calca,22,39.99,39.99,1.818,1.818,1
-2026-W52,Pague Menos,150809,Kit 5 Fraldas Pampers Supersec Pacotão P - 170 Unidades,P,descartavel,5,613.07,613.07,122.614,122.614,1
+2026-W52,Pague Menos,150809,Kit 5 Fraldas Pampers Supersec Pacotão P - 170 Unidades,P,descartavel,170,613.07,613.07,3.606,3.606,1
 2026-W52,Pague Menos,150984,Fralda Huggies Roupinha Supreme Care - G / 18 Unidades,G,calca,18,75.97,75.97,4.221,4.221,1
-2026-W52,Pague Menos,151999,Kit com 3 Fraldas Pampers Supersec Pacotão Econômico G - 78 Tiras,G,descartavel,3,259.37,259.37,86.457,86.457,1
-2026-W52,Pague Menos,152003,Kit com 2 Fraldas Pampers Pants Ajuste Total Mega G - 72 Tiras,G,calca,2,327.49,327.49,163.745,163.745,1
+2026-W52,Pague Menos,151999,Kit com 3 Fraldas Pampers Supersec Pacotão Econômico G - 78 Tiras,G,descartavel,78,259.37,259.37,3.325,3.325,1
+2026-W52,Pague Menos,152003,Kit com 2 Fraldas Pampers Pants Ajuste Total Mega G - 72 Tiras,G,calca,72,327.49,327.49,4.548,4.548,1
 2026-W52,Pague Menos,152144,Fraldas Pampers Super Sec - 14 Unidades - Tamanho XXG,XXG,descartavel,14,65.49,65.49,4.678,4.678,1
 2026-W52,Pague Menos,152145,Fraldas Pampers Super Sec - 20 Unidades - Tamanho P,P,descartavel,20,65.49,65.49,3.274,3.274,1
 2026-W52,Pague Menos,152150,Fralda Confortsec Pants Pampers - Pacotão Tamanho G - 16 Unidades,G,calca,16,89.07,89.07,5.567,5.567,1
@@ -381,7 +381,7 @@ period,store,product_id,title,size,kind,units,min_price,avg_price,min_ppu,avg_pp
 2026-W52,Pague Menos,169012,Fralda Descartável Infantil Pants Huggies Soninho Perfeito XG  24 Unidades,XG,calca,24,59.90,59.90,2.496,2.496,1
 2026-W52,Pague Menos,169013,Fralda Descartável Infantil Pants Huggies Soninho Perfeito XXG 22 Unidades,XXG,calca,22,59.90,59.90,2.723,2.723,1
 2026-W52,Pague Menos,169014,Fralda Descartável Infantil Pants Huggies Soninho Perfeito XXXG 22 Unidades,XXXG,calca,22,59.90,59.90,2.723,2.723,1
-2026-W52,Pague Menos,172788,Kit Fralda Pampers Pants Premium Care XXG 2 Pacotes Com 60 Uni Cada,XXG,calca,60,313.98,313.98,5.233,5.233,1
+2026-W52,Pague Menos,172788,Kit Fralda Pampers Pants Premium Care XXG 2 Pacotes Com 60 Uni Cada,XXG,calca,120,313.98,313.98,2.617,2.617,1
 2026-W52,Pague Menos,175725,Fralda Turma da Mônica Baby Jumbo Tamanho XXG - 16 Unidades,XXG,descartavel,16,26.90,26.90,1.681,1.681,1
 2026-W52,Pague Menos,175728,Fralda Turma da Mônica Baby Jumbo Tamanho M - 28 Unidades,M,descartavel,28,27.90,27.90,0.996,0.996,1
 2026-W52,Pague Menos,180018,Fralda Turma da Mônica Baby Jumbo Tamanho RN - 36 Unidades,RN,descartavel,36,26.90,26.90,0.747,0.747,1

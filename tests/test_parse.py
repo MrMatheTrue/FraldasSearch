@@ -15,6 +15,11 @@ import pytest
     ("Fralda Mamypoko Calca Dia/Noite Hiper M/68", ("MamyPoko", "M", "calca", 68)),
     ("Fralda Descartável Turma da Mônica Baby Mega P 62 Unidades", ("Turma da Mônica", "P", "descartavel", 62)),
     ("Fralda Huggies Máxima Proteção G 48un", ("Huggies", "G", "descartavel", 48)),
+    ("Kit 10 Fralda Descartável Pampers Supersec Pacotão G - 260 Tiras", ("Pampers", "G", "descartavel", 260)),
+    ("Kit Fralda Pampers Pants Premium Care XXG 2 Pacotes Com 60 Uni Cada", ("Pampers", "XXG", "calca", 120)),
+    ("Kit com 3 Fraldas Pampers Supersec Pacotão Econômico G - 78 Tiras", ("Pampers", "G", "descartavel", 78)),
+    ("Kit 2x20=40 Fraldas pampers supersec Tamanho (P)", ("Pampers", "P", "descartavel", 40)),
+    ("Kit Troca Fraldas Amorável", (None, None, "descartavel", None)),
     ("Fralda Genérica Pacote 9 a 13kg", (None, None, "descartavel", None)),
 ])
 def test_parse(title, exp):

@@ -5,28 +5,25 @@ import csv, gzip, io, json, pathlib, re, sys, datetime as dt
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "normalizer")); sys.path.insert(0, str(ROOT / "collector"))
 from parse import parse_title
-import vtex
+import vtex, mercadolivre, ml_auth
 
 COLS = ["date", "store", "product_id", "title", "brand", "line", "size", "kind",
         "units", "price", "list_price", "available", "url"]
-HANDLERS = {"vtex": vtex.fetch}
+HANDLERS = {"vtex": vtex.records, "mercadolivre": mercadolivre.records}
 
 def collect_source(src, inc, exc, today):
     rows, seen = [], set()
-    for p in HANDLERS[src["type"]](src["base"], max_items=src.get("max_items", 1000)):
-        title = p.get("productName", "")
+    for p in HANDLERS[src["type"]](src):
+        title = p["title"]
         if not re.search(inc, title, re.I) or re.search(exc, title, re.I):
             continue
-        pid = str(p.get("productId"))
-        offer = vtex.best_offer(p)
-        if not offer or pid in seen:
+        if p["id"] in seen:
             continue
-        seen.add(pid)
+        seen.add(p["id"])
         parsed = parse_title(title)
-        price, listp, avail = offer
-        rows.append([today, src["store"], pid, title, parsed.brand or p.get("brand", ""),
+        rows.append([today, src["store"], p["id"], title, parsed.brand or p.get("brand", ""),
                      parsed.line or "", parsed.size or "", parsed.kind, parsed.units or "",
-                     f"{price:.2f}", f"{listp:.2f}", int(avail), p.get("link", "")])
+                     f"{p['price']:.2f}", f"{p['list_price']:.2f}", int(p["available"]), p["url"]])
     return rows
 
 def main():
@@ -40,6 +37,8 @@ def main():
             rows = collect_source(src, cfg["include_title"], cfg["exclude_title"], today)
             all_rows += rows
             run["stores"][src["store"]] = {"ok": True, "products": len(rows)}
+        except ml_auth.MissingCredentials as e:
+            run["stores"][src["store"]] = {"ok": None, "skipped": str(e)}
         except Exception as e:  # uma loja fora do ar não pode derrubar as demais
             run["stores"][src["store"]] = {"ok": False, "error": str(e)[:300]}
     if not all_rows:
@@ -55,7 +54,8 @@ def main():
     (ROOT / "data/runs").mkdir(parents=True, exist_ok=True)
     (ROOT / "data/runs" / f"{today}.json").write_text(json.dumps(run, ensure_ascii=False, indent=1))
     for s, r in run["stores"].items():
-        print(f"{s}: {'OK ' + str(r['products']) if r['ok'] else 'FALHA ' + r['error']}")
+        print(f"{s}: " + ("PULADA " + r["skipped"] if r["ok"] is None else
+              "OK " + str(r["products"]) if r["ok"] else "FALHA " + r["error"]))
     print(f"gravado {out.relative_to(ROOT)} ({len(all_rows)} linhas)")
     return 0
 

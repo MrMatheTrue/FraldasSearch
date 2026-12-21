@@ -55,6 +55,21 @@ def _units(t: str) -> Optional[int]:
             return n
     return None
 
+KIT = re.compile(r"\bkit\b|\bcombo\b|\d+\s*pacotes?\b", re.I)
+TOTAL_WORD = r"(?:unidades?|und|unid|uni|un|tiras?)\b"
+
+def _kit_units(t: str) -> Optional[int]:
+    """Em kits o total costuma vir como 'N Tiras/Unidades' (maior número) ou 'K pacotes ... M un cada'."""
+    m = re.search(r"(\d+)\s*pacotes?\b.*?(\d+)\s*" + TOTAL_WORD + r"\s*cada", t, re.I)
+    if m:
+        n = int(m.group(1)) * int(m.group(2))
+        return n if 1 <= n <= 2000 else None
+    nums = [int(x) for x in re.findall(r"(\d+)\s*" + TOTAL_WORD, t, re.I)]
+    nums = [n for n in nums if 1 <= n <= 2000]
+    if nums:
+        return max(nums)
+    return _units(t) if re.search(r"\d+\s*[x×]\s*\d+", t) else None  # "2x20=40"
+
 def parse_title(title: str) -> Parsed:
     t = " ".join(title.split())
     brand = next((b for b, rx in BRANDS if re.search(rx, t, re.I)), None)
@@ -66,4 +81,5 @@ def parse_title(title: str) -> Parsed:
         kind = "calca"
     else:
         kind = "descartavel"
-    return Parsed(brand, line, _size(t), kind, _units(t))
+    units = _kit_units(t) if KIT.search(t) else _units(t)
+    return Parsed(brand, line, _size(t), kind, units)

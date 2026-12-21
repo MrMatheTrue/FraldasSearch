@@ -7,7 +7,21 @@ BRANCH="claude/eager-hamilton-dhjr0c"
 git pull --ff-only origin "$BRANCH" || true
 
 python3 -m pytest -q tests                # falha cedo se o parser quebrou
-python3 collector/collect.py              # retorna erro se NENHUMA loja respondeu
+set +e; python3 collector/collect.py; RC=$?; set -e   # erro só se NENHUMA loja respondeu
+
+# O refresh token do Mercado Livre é de uso único: o novo precisa ir ao repositório
+# mesmo que o resto falhe, senão a integração exige nova autorização.
+if [ -f data/ml_token.enc ]; then
+  git add data/ml_token.enc
+  if ! git diff --cached --quiet; then
+    git commit -q -m "chore: rotate ML token (encrypted)" \
+      -m "Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>" \
+      -m "Claude-Session: https://claude.ai/code/session_01UfNP342i88dMtX3ndE9Qya"
+    for i in 1 2 3 4; do git push -u origin "$BRANCH" && break; sleep $((i * 3)); done
+  fi
+fi
+[ "$RC" -eq 0 ] || exit "$RC"
+
 python3 analyze.py
 
 git add data reports

@@ -12,6 +12,10 @@
   "Farmácia Indiana": {
    "ok": true,
    "products": 281
+  },
+  "Mercado Livre": {
+   "ok": null,
+   "skipped": "variável ML_CLIENT_ID não definida"
   }
  }
 }

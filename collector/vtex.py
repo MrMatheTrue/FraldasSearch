@@ -39,3 +39,13 @@ def fetch(base, query="fralda", max_items=1000, pause=0.6):
         if len(page) < PAGE:
             return
         time.sleep(pause)
+
+
+def records(src):
+    """Formato comum a todas as fontes: id, title, brand, price, list_price, available, url."""
+    for p in fetch(src["base"], max_items=src.get("max_items", 1000)):
+        offer = best_offer(p)
+        if offer:
+            yield {"id": str(p.get("productId")), "title": p.get("productName", ""),
+                   "brand": p.get("brand", ""), "price": offer[0], "list_price": offer[1],
+                   "available": offer[2], "url": p.get("link", "")}
