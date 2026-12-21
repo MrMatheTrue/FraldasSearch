@@ -7,13 +7,13 @@
         "mercadolibre.com"
       ],
       "affiliate": {
-        "enabled": false,
+        "enabled": true,
         "mode": "params",
         "params": {
           "matt_tool": "13005238",
           "matt_word": "dcbahdefg15255"
         },
-        "note": "IDs públicos do painel de afiliado. LIGAR só após validar que clique em URL de produto + estes params aparece em Métricas > Cliques. Se não contar, usar modo 'map' (links do Gerador, por produto)."
+        "note": "LIGADO por decisão do dono em 21/12 SEM validação de crédito de cliques (Métricas ainda sem dados). Se o suporte do programa confirmar que não credita, desligar e usar modo 'map'."
       }
     },
     "Pague Menos": {

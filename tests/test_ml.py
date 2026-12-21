@@ -43,3 +43,25 @@ def test_records_paginates(monkeypatch):
     monkeypatch.setattr(mercadolivre.time, "sleep", lambda s: None)
     out = list(mercadolivre.records({"queries": ["fralda"], "pages": 4}))
     assert len(out) == 53
+
+
+def test_available_aceita_numero_e_faixa():
+    assert mercadolivre._available(5) and mercadolivre._available(100)
+    assert mercadolivre._available("RANGO_1_50") and mercadolivre._available("RANGO_51_100")
+    assert not mercadolivre._available(0) and not mercadolivre._available(None)
+    assert not mercadolivre._available("RANGO_0_0")
+
+def test_usado_e_ignorado():
+    assert mercadolivre.to_record({"id": "MLB9", "price": 10, "condition": "used"}) is None
+
+def test_filtro_condition_recusado_tenta_sem(monkeypatch):
+    monkeypatch.setattr(ml_auth, "access_token", lambda *a: "tok")
+    monkeypatch.setattr(mercadolivre.time, "sleep", lambda s: None)
+    urls = []
+    def fake(url, tok):
+        urls.append(url)
+        if "condition=new" in url: raise ValueError("HTTP 400")
+        return {"results": [{"id": "MLB1", "price": 5, "title": "x", "available_quantity": "RANGO_1_50", "permalink": "u"}]}
+    monkeypatch.setattr(mercadolivre, "_get", fake)
+    out = list(mercadolivre.records({"queries": ["fralda"], "pages": 1}))
+    assert len(out) == 1 and out[0]["available"] is True and "condition" not in urls[-1]
