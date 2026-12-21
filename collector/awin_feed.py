@@ -5,6 +5,7 @@ vive só em variável de ambiente (GitHub Secret) e NUNCA é impressa nem entra 
 Colunas usadas (escolha-as ao criar o feed em Awin → Ferramentas → Feeds de produtos):
   product_name, search_price (ou store_price), merchant_deep_link, aw_product_id (ou merchant_product_id),
   brand_name, rrp_price, in_stock (ou stock_status), currency, ean.
+Formato novo (baseado no Google): id, title, link, price, sale_price, availability, brand, gtin.
 """
 import csv, gzip, io, os, re, urllib.request, urllib.error, zipfile
 from ml_auth import MissingCredentials
@@ -26,10 +27,10 @@ def _price(v):
     return x if x > 0 else None
 
 def _in_stock(row):
-    v = (row.get("in_stock") or row.get("stock_status") or "").strip().lower()
+    v = (row.get("in_stock") or row.get("stock_status") or row.get("availability") or "").strip().lower()
     if not v:
         return True   # feed sem coluna de estoque: o anunciante só lista o que vende
-    return v in {"1", "true", "yes", "sim", "in stock", "in_stock", "instock", "available", "disponivel", "disponível"}
+    return v in {"1", "true", "yes", "sim", "in stock", "in_stock", "instock", "em estoque", "available", "disponivel", "disponível"}
 
 def _open(url):
     if not url.lower().startswith("https://"):
@@ -50,24 +51,36 @@ def _open(url):
             data = z.read(z.namelist()[0])
     return data.decode("utf-8-sig", "replace")
 
+def _store_url(row):
+    """URL da página do produto NA LOJA (nunca o link de rastreio da Awin: o afiliado é aplicado pelo /go)."""
+    for k in ("merchant_deep_link", "link", "product_url", "url"):
+        u = row.get(k, "")
+        if u.startswith("https://") and "awin1.com" not in u and "zenaps.com" not in u:
+            return u
+    return ""
+
 def parse(text):
-    """Gera registros no formato comum das fontes a partir do texto CSV do feed."""
+    """Gera registros no formato comum das fontes. Aceita o formato clássico da Awin (product_name, search_price,
+    merchant_deep_link...) e o novo, baseado no Google (id, title, link, price, sale_price, availability, brand)."""
     head = text[:4096]
     delim = max([",", ";", "\t", "|"], key=head.count)
     seen = set()
     for row in csv.DictReader(io.StringIO(text), delimiter=delim):
         row = {(k or "").strip().lower(): (v or "").strip() for k, v in row.items()}
-        cur = row.get("currency", "BRL").upper() or "BRL"
-        price = _price(row.get("search_price") or row.get("store_price"))
-        url = row.get("merchant_deep_link") or ""
-        title = row.get("product_name", "")
-        pid = row.get("aw_product_id") or row.get("merchant_product_id") or row.get("ean") or url
-        if cur != "BRL" or not (price and title and url.startswith("https://") and pid) or pid in seen:
+        regular = _price(row.get("price") or row.get("rrp_price"))
+        price = _price(row.get("sale_price") or row.get("search_price") or row.get("store_price")) or regular
+        cur = (row.get("currency") or "").upper()
+        if not cur:                       # Google: "89.90 BRL"; sem moeda explícita, assume BRL
+            m = re.search(r"\b([A-Z]{3})\b", row.get("price", ""))
+            cur = m.group(1) if m else "BRL"
+        title = row.get("product_name") or row.get("title", "")
+        url = _store_url(row)
+        pid = row.get("aw_product_id") or row.get("merchant_product_id") or row.get("id") or row.get("gtin") or row.get("ean") or url
+        if cur != "BRL" or not (price and title and url and pid) or pid in seen:
             continue
         seen.add(pid)
-        yield {"id": str(pid), "title": title, "brand": row.get("brand_name", ""),
-               "price": price, "list_price": _price(row.get("rrp_price")) or price,
-               "available": _in_stock(row), "url": url}
+        yield {"id": str(pid), "title": title, "brand": row.get("brand_name") or row.get("brand", ""),
+               "price": price, "list_price": max(regular or price, price), "available": _in_stock(row), "url": url}
 
 def records(src):
     url = os.environ.get(src.get("feed_env", ""), "").strip()

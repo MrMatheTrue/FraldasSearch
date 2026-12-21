@@ -85,3 +85,18 @@ def test_feed_descompacta_gzip_e_nao_vaza_url(monkeypatch):
     assert "SEGREDO" not in str(e.value) and "SEGREDO" not in repr(e.value.__cause__)
     with pytest.raises(RuntimeError):
         awin_feed._open("http://feed.exemplo/x")
+
+
+GOOGLE = (
+    "id,title,link,price,sale_price,availability,brand,gtin\n"
+    "a1,Fralda Huggies Tripla Proteção G 64un,https://www.awin1.com/pclick.php?p=1,\"119,90 BRL\",\"99,90 BRL\",in stock,Huggies,789\n"
+    "a2,Fralda Tena Pants M 8un,https://loja.com.br/tena,\"59.90 BRL\",,out of stock,Tena,790\n"
+    "a3,Fralda Turma da Mônica P 30un,https://loja.com.br/tm,\"39.90 USD\",,in stock,Mônica,791\n"
+)
+
+def test_feed_formato_google_ignora_link_de_rastreio_e_usa_sale_price():
+    r = list(awin_feed.parse(GOOGLE))
+    assert [x["id"] for x in r] == ["a2"]      # a1: só tem link de rastreio Awin; a3: USD
+    assert r[0]["price"] == 59.90 and r[0]["available"] is False and r[0]["url"] == "https://loja.com.br/tena"
+    ok = list(awin_feed.parse(GOOGLE.replace("https://www.awin1.com/pclick.php?p=1", "https://loja.com.br/h")))[0]
+    assert ok["price"] == 99.90 and ok["list_price"] == 119.90 and ok["available"] is True
