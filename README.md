@@ -7,6 +7,7 @@ Coleta: [PriceBuddy](https://github.com/jez500/pricebuddy) · Catálogo: Postgre
 1. `cp .env.example .env` e troque as senhas.
 2. `docker compose up -d` → PriceBuddy em http://localhost:8080 (login = `PB_ADMIN_EMAIL`).
 3. No PriceBuddy, cadastre 3–5 lojas (seletores CSS de título e preço) e os produtos por URL.
+3b. Teste cada loja com `tools/check_store.py` (ver `stores/README.md`).
 4. Ajuste `sql/pricebuddy_source.sql` ao schema real (`SHOW TABLES; DESCRIBE ...`).
 5. `docker compose --profile jobs run --rm sync` (build + 1ª carga).
 6. Agende diário no host: `0 7 * * * cd /caminho && docker compose --profile jobs run --rm sync`.
