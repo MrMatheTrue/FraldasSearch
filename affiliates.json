@@ -2,25 +2,51 @@
   "_doc": "Allowlist de lojas para /go + regras de afiliado. enabled=false => redireciona direto, sem comissão. Preencha só depois de aprovado em cada programa. IDs de afiliado são públicos (aparecem no link), não são segredo.",
   "stores": {
     "Mercado Livre": {
-      "hosts": ["mercadolivre.com.br", "mercadolibre.com"],
-      "affiliate": {"enabled": false, "mode": "map",
-        "note": "Programa próprio (Afiliados ML). O link precisa vir do gerador do programa: cole pares URL→link em affiliate_links.json."}
+      "hosts": [
+        "mercadolivre.com.br",
+        "mercadolibre.com"
+      ],
+      "affiliate": {
+        "enabled": false,
+        "mode": "params",
+        "params": {
+          "matt_tool": "13005238",
+          "matt_word": "dcbahdefg15255"
+        },
+        "note": "IDs públicos do painel de afiliado. LIGAR só após validar que clique em URL de produto + estes params aparece em Métricas > Cliques. Se não contar, usar modo 'map' (links do Gerador, por produto)."
+      }
     },
     "Pague Menos": {
-      "hosts": ["paguemenos.com.br"],
-      "affiliate": {"enabled": false, "mode": "template",
+      "hosts": [
+        "paguemenos.com.br"
+      ],
+      "affiliate": {
+        "enabled": false,
+        "mode": "template",
         "template": "https://www.awin1.com/cread.php?awinmid=MID_PAGUE_MENOS&awinaffid=SEU_AWIN_ID&ued={url}",
-        "note": "Awin (a confirmar no painel). Troque MID e AFFID e ligue enabled."}
+        "note": "Awin (a confirmar no painel). Troque MID e AFFID e ligue enabled."
+      }
     },
     "Americanas": {
-      "hosts": ["americanas.com.br"],
-      "affiliate": {"enabled": false, "mode": "template",
+      "hosts": [
+        "americanas.com.br"
+      ],
+      "affiliate": {
+        "enabled": false,
+        "mode": "template",
         "template": "https://www.awin1.com/cread.php?awinmid=MID_AMERICANAS&awinaffid=SEU_AWIN_ID&ued={url}",
-        "note": "Awin (a confirmar no painel). Troque MID e AFFID e ligue enabled."}
+        "note": "Awin (a confirmar no painel). Troque MID e AFFID e ligue enabled."
+      }
     },
     "Farmácia Indiana": {
-      "hosts": ["farmaciaindiana.com.br"],
-      "affiliate": {"enabled": false, "mode": "none", "note": "Sem programa conhecido: link direto."}
+      "hosts": [
+        "farmaciaindiana.com.br"
+      ],
+      "affiliate": {
+        "enabled": false,
+        "mode": "none",
+        "note": "Sem programa conhecido: link direto."
+      }
     }
   }
 }
