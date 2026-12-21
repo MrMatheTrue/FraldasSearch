@@ -23,8 +23,8 @@
       "affiliate": {
         "enabled": false,
         "mode": "template",
-        "template": "https://www.awin1.com/cread.php?awinmid=MID_PAGUE_MENOS&awinaffid=SEU_AWIN_ID&clickref=radar-fraldas&ued={url}",
-        "note": "Formato oficial Awin (awin1.com/cread.php; ued = URL codificada). Trocar MID_* e SEU_AWIN_ID pelos valores do painel e ligar enabled."
+        "template": "https://www.awin1.com/cread.php?awinmid=MID_PAGUE_MENOS&awinaffid=3196107&clickref=radar-fraldas&ued={url}",
+        "note": "Formato oficial Awin (awin1.com/cread.php; ued = URL codificada). Trocar MID_* pelo awinmid do painel (awinaffid 3196107 já preenchido) e ligar enabled."
       }
     },
     "Americanas": {
@@ -34,8 +34,8 @@
       "affiliate": {
         "enabled": false,
         "mode": "template",
-        "template": "https://www.awin1.com/cread.php?awinmid=MID_AMERICANAS&awinaffid=SEU_AWIN_ID&clickref=radar-fraldas&ued={url}",
-        "note": "Formato oficial Awin (awin1.com/cread.php; ued = URL codificada). Trocar MID_* e SEU_AWIN_ID pelos valores do painel e ligar enabled."
+        "template": "https://www.awin1.com/cread.php?awinmid=MID_AMERICANAS&awinaffid=3196107&clickref=radar-fraldas&ued={url}",
+        "note": "Formato oficial Awin (awin1.com/cread.php; ued = URL codificada). Trocar MID_* pelo awinmid do painel (awinaffid 3196107 já preenchido) e ligar enabled."
       }
     },
     "Farmácia Indiana": {
