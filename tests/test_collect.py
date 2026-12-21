@@ -100,3 +100,53 @@ def test_feed_formato_google_ignora_link_de_rastreio_e_usa_sale_price():
     assert r[0]["price"] == 59.90 and r[0]["available"] is False and r[0]["url"] == "https://loja.com.br/tena"
     ok = list(awin_feed.parse(GOOGLE.replace("https://www.awin1.com/pclick.php?p=1", "https://loja.com.br/h")))[0]
     assert ok["price"] == 99.90 and ok["list_price"] == 119.90 and ok["available"] is True
+
+
+# ---- frete por estado ----
+import shipping
+
+def test_dias_texto():
+    assert shipping.days_text("7bd") == "7 dias úteis" and shipping.days_text("1bd") == "1 dia útil"
+    assert shipping.days_text("2d") == "2 dias" and shipping.days_text("60m") == "no mesmo dia" and shipping.days_text("x") is None
+
+def test_probe_acha_minimo_de_frete_gratis(monkeypatch):
+    monkeypatch.setattr(shipping.time, "sleep", lambda s: None)
+    def sim(base, item, seller, cep, qty):          # frete R$ 10 até 4 un.; grátis a partir de 5 un. (R$ 150 com preço 30)
+        return [(0.0 if qty >= 5 else 10.0, "5bd"), (35.0, "2bd")]
+    r = shipping.probe_uf("https://x", ("1", "1", 30.0), "SP", sim)
+    assert r == {"base": 10.0, "days": "5 dias úteis", "free_min": 150.0, "tested_to": 150.0}
+
+def test_probe_sem_gratis_e_sem_entrega(monkeypatch):
+    monkeypatch.setattr(shipping.time, "sleep", lambda s: None)
+    r = shipping.probe_uf("https://x", ("1", "1", 30.0), "SP", lambda *a: [(12.5, "3d")])
+    assert r["free_min"] is None and r["base"] == 12.5 and "partial" not in r and shipping.CAP - 60 <= r["tested_to"] <= shipping.CAP
+    assert shipping.probe_uf("https://x", ("1", "1", 30.0), "AC", lambda *a: []) is None
+
+def test_probe_tenta_proximo_cep(monkeypatch):
+    monkeypatch.setattr(shipping.time, "sleep", lambda s: None)
+    usados = []
+    def sim(base, item, seller, cep, qty):
+        usados.append(cep); return [(5.0, "2bd")] if cep == shipping.UF_CEPS["SP"][1] else []
+    assert shipping.probe_uf("https://x", ("1", "1", 30.0), "SP", sim)["base"] == 5.0
+    assert usados[:2] == shipping.UF_CEPS["SP"][:2]
+
+def test_run_desiste_da_loja_que_nao_expoe_frete(monkeypatch):
+    monkeypatch.setattr(shipping.time, "sleep", lambda s: None)
+    monkeypatch.setattr(shipping, "reference_sku", lambda base: ("1", "1", 30.0))
+    out = shipping.run([("Loja", "https://x")], sim=lambda *a: [], prev={"Loja": {"antigo": 1}})
+    assert out == {"Loja": {"antigo": 1}}              # mantém o dia anterior em vez de apagar
+
+def test_probe_marca_parcial_quando_a_loja_limita(monkeypatch):
+    monkeypatch.setattr(shipping.time, "sleep", lambda s: None)
+    n = []
+    def sim(base, item, seller, cep, qty):
+        n.append(qty)
+        if qty >= 3: raise shipping.urllib.error.URLError("429")
+        return [(9.0, "4bd")]
+    r = shipping.probe_uf("https://x", ("1", "1", 30.0), "SP", sim)
+    assert r["partial"] is True and r["free_min"] is None
+
+def test_probe_registra_retirada_gratis(monkeypatch):
+    monkeypatch.setattr(shipping.time, "sleep", lambda s: None)
+    o = shipping.Opts([(9.0, "4bd")]); o.pickup = True
+    assert shipping.probe_uf("https://x", ("1", "1", 30.0), "SP", lambda *a: o)["pickup"] is True

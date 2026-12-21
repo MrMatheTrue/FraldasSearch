@@ -26,3 +26,11 @@ Para trocar: substitua esses arquivos mantendo os nomes. Versão vetorial (SVG) 
 - `normalizer/parse.py::parse_weight`: lê a faixa do título ("6–10 kg", "até 5 kg", "acima de 18 kg"); sem peso no título usa `DEFAULT_KG` (média por tamanho; marcada `ke:1` e exibida com "≈").
 - `build_site.py` grava `kg:[mín,máx|null]` (+ `ke`) em cada oferta; o menu "Peso" usa as faixas `KG_BANDS` (infantil e geriátrica) e mostra ofertas cuja faixa **cruza** a escolhida.
 - Ajustar médias: editar `DEFAULT_KG` e rodar `python3 build_site.py`. Fonte dos valores: faixas reais lidas nos títulos (Pampers, Huggies, Babysec, Personal) e Tena para geriátrica.
+
+## Frete por estado + peso exato
+- `collector/shipping.py` (roda no fim de `scripts/daily.sh`, nunca derruba a rotina): simula 1 produto de referência (R$ 15–60) em cada loja VTEX, no CEP da capital de cada UF (`UF_CEPS`), e grava `site/data/frete.json`:
+  `stores.<Loja>.uf.<UF> = {base, days, free_min|null, pickup?, partial?, tested_to}`. `free_min` só existe se a loja zerou o frete numa simulação; `partial` = a loja limitou as chamadas e o teste ficou incompleto (o site não afirma frete grátis).
+- Lojas sem simulação pública (Americanas, Mercado Livre, feeds Awin) aparecem como "Frete: consulte na loja".
+- Site: `site/cep.js` converte CEP→UF no navegador (faixas dos Correios; teste em `tests/cep.test.mjs`); só a UF fica em `localStorage` (`rf:uf`). Selo na oferta, filtro "Só com frete grátis" (só liga se alguma loja tem grátis na UF) e ordenação "Menor preço com frete".
+- Campo "Peso": faixa do menu ou valor exato; recomenda o tamanho (mais próximo do meio da faixa) e avisa o tamanho vizinho.
+- Limites assumidos: estimativa por capital; produto de referência; carrinho com 1 item.

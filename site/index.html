@@ -83,6 +83,15 @@
     <button class="mbtn" id="mst" type="button" aria-haspopup="listbox" aria-expanded="false"><span>Todas as lojas</span><svg class="ic"><use href="#i-chev"/></svg></button>
     <button class="mbtn" id="mso" type="button" aria-haspopup="listbox" aria-expanded="false"><span>Menor por fralda</span><svg class="ic"><use href="#i-chev"/></svg></button>
   </div>
+  <div class="ctrl inputs">
+    <label class="fld"><span>Peso</span><input id="kgx" type="text" inputmode="decimal" placeholder="ex.: 9,5 kg" autocomplete="off" maxlength="5" aria-label="Peso da criança ou do adulto, em quilos"></label>
+    <label class="fld"><span>CEP</span><input id="cep" type="text" inputmode="numeric" placeholder="00000-000" autocomplete="off" maxlength="9" aria-label="Seu CEP, para ver o frete"></label>
+  </div>
+  <p class="tip" id="kgtip" hidden></p>
+  <p class="tip" id="ceptip" hidden></p>
+  <div class="ctrl row">
+    <button class="tg" id="free" type="button" role="switch" aria-checked="false" disabled><span class="trk"><span class="thm"></span></span><span>Só com frete grátis<small id="freeh">informe o CEP</small></span></button>
+  </div>
   <div class="ctrl row">
     <button class="tg" id="good" type="button" role="switch" aria-checked="false"><span class="trk"><span class="thm"></span></span><span>Só bons momentos de compra<small id="goodh"></small></span></button>
     <button class="hold" id="clr" type="button" disabled aria-label="Limpar filtros: segure para confirmar"><span>Segure para limpar</span></button>
@@ -99,12 +108,13 @@
 </main>
 
 <footer><div class="wrap g">
-  <div><h4>Como comparar</h4><p><b>Pacote</b> é o valor total na loja. <b>Por fralda</b> é o pacote dividido pela quantidade: a forma justa de comparar embalagens diferentes.</p><p><b>Peso</b> é a faixa indicada pela marca. O símbolo ≈ marca a média do tamanho; confira na embalagem.</p></div>
+  <div><h4>Como comparar</h4><p><b>Pacote</b> é o valor total na loja. <b>Por fralda</b> é o pacote dividido pela quantidade: a forma justa de comparar embalagens diferentes.</p><p><b>Peso</b> é a faixa indicada pela marca. O símbolo ≈ marca a média do tamanho; confira na embalagem.</p><p><b>Frete</b> é uma estimativa para a capital do seu estado. O valor final aparece no carrinho da loja.</p></div>
   <div><h4>Sinal de compra</h4><p><b>Compre agora</b>: perto do menor preço em 90 dias. <b>Bom momento</b>: entre os mais baratos. <b>Espere</b>: acima do normal.</p></div>
   <div><h4>Transparência</h4><p>Alguns links são de afiliado: podemos receber uma comissão, sem custo extra para você. Isso não altera preços nem a ordem das ofertas.</p><p>Preços atualizados diariamente. Confira o valor final na loja.</p><p><a href="/privacidade.html">Privacidade</a></p></div>
 </div></footer>
 
 <div class="menu" id="menu" role="listbox" aria-label="Opções"></div>
+<script src="/cep.js" defer></script>
 <script src="/app.js" defer></script>
 </body>
 </html>

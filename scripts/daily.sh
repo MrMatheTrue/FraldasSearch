@@ -22,6 +22,7 @@ fi
 
 python3 analyze.py
 python3 build_site.py                     # site/data/deals.json → Cloudflare Pages republica no push
+python3 collector/shipping.py || echo "frete: falhou; mantido o arquivo anterior"   # frete por estado (nunca derruba a rotina)
 
 git add data reports site
 if git diff --cached --quiet; then echo "sem mudanças"; exit 0; fi
