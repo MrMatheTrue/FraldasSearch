@@ -4,18 +4,24 @@ Idempotente: rodar 2x no mesmo dia sobrescreve o arquivo do dia. Uso: python col
 import csv, gzip, io, json, time, pathlib, re, sys, datetime as dt
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "normalizer")); sys.path.insert(0, str(ROOT / "collector"))
-from parse import parse_title
+from parse import parse_title, ADULT_RX
 import vtex, mercadolivre, ml_auth
 
 COLS = ["date", "store", "product_id", "title", "brand", "line", "size", "kind",
         "units", "price", "list_price", "available", "url"]
 HANDLERS = {"vtex": vtex.records, "mercadolivre": mercadolivre.records}
 
-def collect_source(src, inc, exc, today):
+def keep_title(title, cfg):
+    """Infantil: include/exclude gerais. Geriátrica: regras próprias (inclui "roupa íntima", exclui lençol/absorvente etc.)."""
+    if ADULT_RX.search(title):
+        return bool(re.search(cfg["include_adult"], title, re.I)) and not re.search(cfg["exclude_adult"], title, re.I)
+    return bool(re.search(cfg["include_title"], title, re.I)) and not re.search(cfg["exclude_title"], title, re.I)
+
+def collect_source(src, cfg, today):
     rows, seen = [], set()
     for p in HANDLERS[src["type"]](src):
         title = p["title"]
-        if not re.search(inc, title, re.I) or re.search(exc, title, re.I):
+        if not keep_title(title, cfg):
             continue
         if p["id"] in seen:
             continue
@@ -38,7 +44,7 @@ def collect_with_retry(src, cfg, today, prev, tries=3):
     """Repete se a loja vier com <85% do dia anterior (bloqueio parcial/truncamento); mantém a maior coleta."""
     best = []
     for i in range(tries):
-        rows = collect_source(src, cfg["include_title"], cfg["exclude_title"], today)
+        rows = collect_source(src, cfg, today)
         best = max(best, rows, key=len)
         if not prev.get(src["store"]) or len(best) >= 0.85 * prev[src["store"]]:
             break

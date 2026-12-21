@@ -8,6 +8,9 @@ Estático, sem build: `index.html` + `app.css` + `app.js` + `fonts/` + logos PNG
 - **Fontes OFL:** Fredoka (títulos) + Nunito (texto), hospedadas em `site/fonts` (sem CDN). Ícones no estilo Lucide (ISC), inline.
 - **Preço:** cada card mostra **Pacote** (valor real) e **Por fralda** (R$/un, 3 casas) lado a lado.
 
+## Públicos
+`Infantil | Geriátrica` (aba no topo). O tipo `geriatrica` vem do parser (`ADULT_RX` em `normalizer/parse.py`: geriátrica, adulto, incontinência, Tena, Plenitud, Bigfral, Qualifral, Higifral, Confort Master, "roupa íntima"). O coletor usa regras próprias para adulto (`include_adult`/`exclude_adult` em `collector/sources.json`) e busca também "fralda geriátrica" nas lojas VTEX. Grupos de comparação são `(tamanho, tipo)`, então infantil e adulto nunca se misturam. Tamanho adulto `XG` aparece como "EG/XG"; tamanhos duplos ("P/M", "G/XG") usam o primeiro.
+
 ## Componentes (app.js)
 `Tabs` (pill glide) · `Menu` (origin-aware) · `magnet` · `velocityTilt` · `holdToConfirm` · `progressBtn` · busca expansível · toggle elástico (`.tg`) · coração líquido (`.heart`, favoritos em `localStorage`) · skeleton → cards.
 Movimento reduzido (`prefers-reduced-motion`) desliga animações e efeitos de ponteiro.

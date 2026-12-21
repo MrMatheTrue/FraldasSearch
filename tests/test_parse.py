@@ -21,6 +21,12 @@ import pytest
     ("Kit 2x20=40 Fraldas pampers supersec Tamanho (P)", ("Pampers", "P", "descartavel", 40)),
     ("Kit Troca Fraldas Amorável", (None, None, "descartavel", None)),
     ("Fralda Genérica Pacote 9 a 13kg", (None, None, "descartavel", None)),
+    # geriátrica / adulto: tipo próprio
+    ("Fralda Geriátrica Confort Master M 8 Unidades", ("Confort Master", "M", "geriatrica", 8)),
+    ("Fralda Descartável Bigfral Adulto Clássica Unissex G 7un", ("Bigfral", "G", "geriatrica", 7)),
+    ("Fralda Geriátrica Qualifral Regular EG Alta Absorção Unissex 7 Unidades", ("Qualifral", "XG", "geriatrica", 7)),
+    ("Roupa Íntima Descartável Tena Pants Confort Incontinência Moderada G 9 Unidades", ("Tena", "G", "geriatrica", 9)),
+    ("Fralda Geriátrica Higifral Confort P 10 Unidades", ("Higifral", "P", "geriatrica", 10)),
 ])
 def test_parse(title, exp):
     p = parse_title(title)

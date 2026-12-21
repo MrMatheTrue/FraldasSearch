@@ -5,6 +5,8 @@ from typing import Optional
 
 # (nome canônico, regex). Ordem importa: mais específicos primeiro.
 BRANDS = [
+    ("Tena", r"\btena\b"), ("Plenitud", r"plenitud"), ("Bigfral", r"bigfral"), ("Confort Master", r"confort master"),
+    ("Qualifral", r"qualifral"), ("Higifral", r"higifral"), ("Gerialife", r"gerialife"),
     ("Pampers", r"pampers"), ("Huggies", r"huggies"), ("MamyPoko", r"mamy\s*poko"),
     ("Turma da Mônica", r"turma da m[oô]nica"), ("Babysec", r"baby\s*sec"),
     ("Personal", r"personal"), ("Pom Pom", r"pom\s*pom"), ("Johnson's", r"johnson"),
@@ -14,6 +16,8 @@ LINES = [
     "Supreme Care", "Confort Sec", "Total Comfort", "Tripla Proteção", "Premium Care",
     "Ultra Sec", "Galinha Pintadinha", "Pants", "Premium",
 ]
+# Fralda geriátrica/adulto: tipo próprio ("geriatrica") — grupos de comparação (tamanho+tipo) nunca se misturam com as infantis.
+ADULT_RX = re.compile(r"geri[aá]tric|\badult[oa]s?\b|incontin|\btena\b|plenitud|bigfral|higifral|qualifral|gerialife|confort master|roupa [ií]ntima", re.I)
 SIZE_ALIAS = {"EG": "XG", "EXG": "XG", "EEG": "XXG"}  # extra grande (EG) = XG
 SIZE_WORDS = [  # (regex, tamanho) — mais longos primeiro
     (r"prematur[oa]", "PRE"),
@@ -75,7 +79,9 @@ def parse_title(title: str) -> Parsed:
     brand = next((b for b, rx in BRANDS if re.search(rx, t, re.I)), None)
     line = next((l for l in LINES if l.lower() in t.lower()), None)
     low = t.lower()
-    if re.search(r"noturn|night", low):
+    if ADULT_RX.search(t):
+        kind = "geriatrica"
+    elif re.search(r"noturn|night", low):
         kind = "noturna"
     elif re.search(r"cal[cç]a|pants|roupinha", low):
         kind = "calca"

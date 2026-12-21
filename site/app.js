@@ -30,31 +30,39 @@ function svgUse(id, cls, vb) {
 
 /* ---------- estado ---------- */
 let D = [], M = {}, shown = 0, view = [];
-const S = { sz: "", kd: "", st: "", so: "ppu", good: false, fav: false, q: "" };
+const S = { aud: "infantil", sz: "", kd: "", st: "", so: "ppu", good: false, fav: false, q: "" };
+const isAdult = d => d.k === "geriatrica";
+const inAud = d => (S.aud === "adulto") === isAdult(d);
+const szLabel = (z, adult) => adult && z === "XG" ? "EG/XG" : z;
 let favs = new Set();
 try { favs = new Set(JSON.parse(localStorage.getItem("rf:fav") || "[]")); } catch (e) { /* sem storage: favoritos só na sessão */ }
 const saveFavs = () => { try { localStorage.setItem("rf:fav", JSON.stringify([...favs])); } catch (e) { /* ignora */ } };
 
 /* ---------- abas com "pill glide" ---------- */
-function Tabs(root, items, onPick) {
+function Tabs(root, onPick) {
   const pill = root.querySelector(".tab-pill");
-  const btns = items.map(([v, label, aria]) => {
-    const b = h("button", "tab", label, { role: "tab", type: "button", "aria-selected": "false", "data-v": v });
-    if (aria) b.setAttribute("aria-label", aria);
-    b.addEventListener("click", () => { api.set(v); onPick(v); });
-    root.appendChild(b);
-    return b;
-  });
+  let btns = [];
   const api = {
+    items(list, sel) {
+      btns.forEach(b => b.remove());
+      btns = list.map(([v, label, aria]) => {
+        const b = h("button", "tab", label, { role: "tab", type: "button", "aria-selected": "false", "data-v": v });
+        if (aria) b.setAttribute("aria-label", aria);
+        b.addEventListener("click", () => { api.set(v); onPick(v); });
+        root.appendChild(b);
+        return b;
+      });
+      api.set(sel ?? list[0][0], true);
+    },
     set(v, instant) {
       btns.forEach(b => b.setAttribute("aria-selected", String(b.dataset.v === v)));
       const a = btns.find(b => b.dataset.v === v) || btns[0];
+      if (!a) return;
       if (instant) pill.style.transition = "none";
       pill.style.width = a.offsetWidth + "px";
       pill.style.transform = "translateX(" + a.offsetLeft + "px)";
       if (instant) { void pill.offsetWidth; pill.style.transition = ""; }
-      const l = a.offsetLeft - (root.clientWidth - a.offsetWidth) / 2;
-      root.scrollTo({ left: l, behavior: calm || instant ? "auto" : "smooth" });
+      root.scrollTo({ left: a.offsetLeft - (root.clientWidth - a.offsetWidth) / 2, behavior: calm || instant ? "auto" : "smooth" });
     },
     refresh() { const a = btns.find(b => b.getAttribute("aria-selected") === "true"); if (a) api.set(a.dataset.v, true); }
   };
@@ -131,9 +139,9 @@ function magnet(el) {
 }
 
 /* ---------- inclinação por velocidade (ponteiro + rolagem do carrossel) ---------- */
-function velocityTilt(items, scroller) {
+const clampN = (v, m) => Math.max(-m, Math.min(m, v));
+function velocityTilt(items) {
   if (calm) return;
-  const clamp = (v, m) => Math.max(-m, Math.min(m, v));
   items.forEach(el => {
     let lx = 0, ly = 0, lt = 0, ry = 0, rx = 0, ty = 0, tx = 0, raf = 0;
     const step = () => {
@@ -145,19 +153,20 @@ function velocityTilt(items, scroller) {
     el.addEventListener("pointermove", e => {
       if (e.pointerType !== "mouse") return;
       const t = performance.now(), dt = Math.max(8, t - lt);
-      if (lt && t - lt < 120) { ty = clamp((e.clientX - lx) / dt * 9, 16); tx = clamp(-(e.clientY - ly) / dt * 9, 16); kick(); }
+      if (lt && t - lt < 120) { ty = clampN((e.clientX - lx) / dt * 9, 16); tx = clampN(-(e.clientY - ly) / dt * 9, 16); kick(); }
       lx = e.clientX; ly = e.clientY; lt = t;
     });
     el.addEventListener("pointerleave", () => { lt = 0; });
-    el._kick = (v) => { ty = clamp(v, 18); kick(); };
+    el._kick = v => { ty = clampN(v, 18); kick(); };
   });
-  if (scroller) {
-    let ls = scroller.scrollLeft, lt = performance.now();
-    scroller.addEventListener("scroll", () => {
-      const t = performance.now(), dt = Math.max(8, t - lt), v = (scroller.scrollLeft - ls) / dt * 6;
-      ls = scroller.scrollLeft; lt = t; items.forEach(el => el._kick(-v));
-    }, { passive: true });
-  }
+}
+function scrollTilt(scroller, getItems) {
+  if (calm) return;
+  let ls = scroller.scrollLeft, lt = performance.now();
+  scroller.addEventListener("scroll", () => {
+    const t = performance.now(), dt = Math.max(8, t - lt), v = (scroller.scrollLeft - ls) / dt * 6;
+    ls = scroller.scrollLeft; lt = t; getItems().forEach(el => el._kick && el._kick(-v));
+  }, { passive: true });
 }
 
 /* ---------- segurar para confirmar ---------- */
@@ -227,9 +236,10 @@ function heartBtn(d) {
 function card(d, i) {
   const c = h("article", "card"); c.style.setProperty("--i", Math.min(i, 12));
   const hd = h("div", "hd"), ico = h("div", "ico"), info = h("div");
-  ico.appendChild(svgUse("i-diaper", null, "0 0 64 64")); ico.appendChild(h("b", null, d.sz));
+  const sl = szLabel(d.sz, isAdult(d));
+  ico.appendChild(svgUse("i-diaper", null, "0 0 64 64")); ico.appendChild(h("b", sl.length > 3 ? "long" : null, sl));
   info.appendChild(h("h3", null, d.t));
-  const ch = h("div", "chips"); ch.appendChild(h("span", "chip", d.s)); ch.appendChild(h("span", "chip", KN[d.k] || d.k));
+  const ch = h("div", "chips"); ch.appendChild(h("span", "chip", d.s)); if (!isAdult(d)) ch.appendChild(h("span", "chip", KN[d.k] || d.k));
   const sg = signal(d); if (sg) ch.appendChild(sg);
   if (d.off > 0) ch.appendChild(h("span", "chip", "−" + d.off + "% vs. preço da loja"));
   info.appendChild(ch); hd.append(ico, info);
@@ -261,7 +271,7 @@ function card(d, i) {
 /* ---------- render ---------- */
 function filtered() {
   const q = S.q.toLowerCase().trim(), words = q.split(/\s+/).filter(Boolean);
-  const r = D.filter(d => (!S.sz || d.sz === S.sz) && (!S.kd || d.k === S.kd) && (!S.st || d.s === S.st) &&
+  const r = D.filter(d => inAud(d) && (!S.sz || d.sz === S.sz) && (!S.kd || d.k === S.kd) && (!S.st || d.s === S.st) &&
     (!S.good || d.sig === "COMPRE" || d.sig === "BOM") && (!S.fav || favs.has(d.url)) &&
     words.every(w => d.t.toLowerCase().includes(w) || d.s.toLowerCase().includes(w)));
   const key = { ppu: d => d.ppu, p: d => d.p, off: d => -d.off, gap: d => -(d.gap ?? -999) }[S.so];
@@ -271,7 +281,7 @@ function active() { return !!(S.sz || S.kd || S.st || S.good || S.fav || S.q.tri
 function render() {
   view = filtered(); shown = 0;
   const L = $("list"); L.replaceChildren(); L.removeAttribute("aria-busy"); L.classList.remove("swap");
-  $("cnt").textContent = view.length ? view.length + (view.length === 1 ? " oferta" : " ofertas") + " · ordenadas por " + SORTS.find(s => s[0] === S.so)[1].toLowerCase() : "";
+  $("cnt").textContent = view.length ? view.length + (view.length === 1 ? " oferta" : " ofertas") + (S.aud === "adulto" ? " geriátricas" : " infantis") + " · ordenadas por " + SORTS.find(s => s[0] === S.so)[1].toLowerCase() : "";
   $("clr").disabled = !active();
   if (!view.length) {
     const e = h("div", "empty"); e.appendChild(svgUse("i-diaper", "ic", "0 0 64 64")); e.firstChild.setAttribute("style", "width:64px;height:64px;margin:0 auto");
@@ -320,9 +330,34 @@ fetch("/data/deals.json").then(r => { if (!r.ok) throw 0; return r.json(); }).th
   $("s-n").textContent = M.n; $("s-s").textContent = M.stores.length; $("s-d").textContent = M.days;
   favCount();
 
-  const sizes = SZ.filter(z => D.some(d => d.sz === z));
-  const tsz = Tabs($("szt"), [["", "Todos"], ...sizes.map(z => [z, z, "Tamanho " + z])], v => { S.sz = v; render(); });
-  const tkd = Tabs($("kdt"), [["", "Todos os tipos"], ["descartavel", "Descartável"], ["calca", "Calça"], ["noturna", "Noturna"]], v => { S.kd = v; render(); });
+  const tsz = Tabs($("szt"), v => { S.sz = v; render(); });
+  const tkd = Tabs($("kdt"), v => { S.kd = v; render(); });
+  tkd.items([["", "Todos os tipos"], ["descartavel", "Descartável"], ["calca", "Calça"], ["noturna", "Noturna"]]);
+  const car = $("car"); let cards = [];
+  scrollTilt(car, () => cards);
+
+  // monta tamanhos + carrossel para o público escolhido (infantil | geriátrica)
+  function buildAudience() {
+    const adult = S.aud === "adulto", pool = D.filter(inAud);
+    const sizes = SZ.filter(z => pool.some(d => d.sz === z));
+    S.sz = ""; S.kd = "";
+    tsz.items([["", "Todos"], ...sizes.map(z => [z, szLabel(z, adult), "Tamanho " + szLabel(z, adult)])]);
+    $("kdrow").hidden = adult; if (!adult) tkd.set("", true);
+    car.replaceChildren(); cards = [];
+    sizes.forEach(z => {
+      const d = pool.filter(x => x.sz === z).sort((a, b) => a.ppu - b.ppu)[0], lab = szLabel(z, adult);
+      const b = h("button", "bsz", null, { type: "button", "aria-label": "Tamanho " + lab + ": melhor preço " + unit(d.ppu) + " por fralda. Ver ofertas." });
+      const tp = h("div", "sz"); tp.append(h("b", null, lab), svgUse("i-diaper", "ic", "0 0 64 64")); tp.lastChild.setAttribute("style", "width:34px;height:34px");
+      const v = h("div", "v"); v.append(h("strong", null, unit(d.ppu)), h("small", null, "por fralda"));
+      const w = h("div", "v"); w.append(h("strong", null, brl(d.p)), h("small", null, "pacote · " + d.u + " fraldas"));
+      b.append(tp, v, w, h("span", "st", d.s));
+      b.addEventListener("click", () => { S.sz = z; tsz.set(z); render(); $("ofertas").scrollIntoView({ behavior: calm ? "auto" : "smooth" }); });
+      car.appendChild(b); cards.push(b);
+    });
+    velocityTilt(cards);
+  }
+  const taud = Tabs($("audt"), v => { S.aud = v; buildAudience(); render(); });
+  taud.items([["infantil", "Infantil"], ["adulto", "Geriátrica"]], "infantil");
 
   const setSt = Menu($("mst"), () => [["", "Todas as lojas"], ...M.stores.map(s => [s, s])], () => S.st, (v, t) => { S.st = v; setSt(t); render(); });
   const setSo = Menu($("mso"), () => SORTS, () => S.so, (v, t) => { S.so = v; setSo(SORTS.find(s => s[0] === v)[2]); render(); });
@@ -336,25 +371,10 @@ fetch("/data/deals.json").then(r => { if (!r.ok) throw 0; return r.json(); }).th
     q.value = ""; closeS(); tsz.set(""); tkd.set(""); setSt("Todas as lojas"); setSo(SORTS[0][2]);
     $("good").setAttribute("aria-checked", "false"); $("favbtn").setAttribute("aria-pressed", "false"); render();
   });
-  tsz.set("", true); tkd.set("", true);
 
-  // carrossel: melhor preço por fralda em cada tamanho
-  const car = $("car"), cards = [];
-  sizes.forEach(z => {
-    const d = D.filter(x => x.sz === z).sort((a, b) => a.ppu - b.ppu)[0];
-    const b = h("button", "bsz", null, { type: "button", "aria-label": "Tamanho " + z + ": melhor preço " + unit(d.ppu) + " por fralda. Ver ofertas." });
-    const tp = h("div", "sz"); tp.append(h("b", null, z), svgUse("i-diaper", "ic", "0 0 64 64")); tp.lastChild.setAttribute("style", "width:34px;height:34px");
-    const v = h("div", "v"); v.append(h("strong", null, unit(d.ppu)), h("small", null, "por fralda"));
-    const w = h("div", "v"); w.append(h("strong", null, brl(d.p)), h("small", null, "pacote · " + d.u + " fraldas"));
-    b.append(tp, v, w, h("span", "st", d.s));
-    b.addEventListener("click", () => { S.sz = z; tsz.set(z); render(); $("ofertas").scrollIntoView({ behavior: calm ? "auto" : "smooth" }); });
-    car.appendChild(b); cards.push(b);
-  });
-  velocityTilt(cards, car);
-
+  buildAudience();
   // handoff skeleton → cards reais
-  const L = $("list");
-  L.classList.add("swap");
+  $("list").classList.add("swap");
   setTimeout(render, calm ? 0 : 280);
 }).catch(() => {
   $("upd").textContent = "Não foi possível carregar os preços agora";

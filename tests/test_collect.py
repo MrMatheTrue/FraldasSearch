@@ -22,3 +22,14 @@ def test_retry_nao_repete_sem_historico(monkeypatch):
     monkeypatch.setattr(collect, "collect_source", lambda *a: calls.append(1) or ["r"] * 10)
     assert len(collect.collect_with_retry({"store": "L"}, {"include_title": "", "exclude_title": ""}, "d", {})) == 10
     assert len(calls) == 1
+
+
+def test_keep_title_infantil_e_geriatrica():
+    import json
+    cfg = json.load(open(collect.ROOT / "collector/sources.json", encoding="utf-8"))
+    ok = ["Fralda Pampers Confort Sec G 80un", "Fralda Geriátrica Bigfral G 7 Unidades",
+          "Roupa Íntima Descartável Tena Pants G 9 Unidades", "Fralda Descartável Bigfral Adulto Unissex M 7un"]
+    no = ["Lençol Descartável Geriátrico 10 un", "Absorvente Geriátrico Tena", "Lenço Umedecido Huggies",
+          "Fralda Unissex Infantil Genérica G 20un", "Creme para assaduras", "Protetor de colchão geriátrico"]
+    assert all(collect.keep_title(t, cfg) for t in ok)
+    assert not any(collect.keep_title(t, cfg) for t in no)

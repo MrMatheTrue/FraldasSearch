@@ -185,3 +185,10 @@ footer a{color:var(--ink);font-weight:800}
 /* ---------- Movimento reduzido ---------- */
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 @media(max-width:560px){.ctrl.row .tg{flex-basis:100%}.ctrl.row .hold{flex:1}}
+
+/* seletor infantil | geriátrica */
+.aud-wrap{display:flex;justify-content:center;margin:26px 0 0}
+.tabs.aud{padding:5px;width:min(100%,420px)}.tabs.aud .tab{flex:1;min-height:50px;font-size:18px;white-space:nowrap}
+.tabs.aud .tab-pill{top:5px;height:calc(100% - 10px)}
+.card .ico b.long{font-size:13px;margin-top:10px}
+[hidden]{display:none!important}

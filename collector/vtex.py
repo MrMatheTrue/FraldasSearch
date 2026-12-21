@@ -1,5 +1,5 @@
 """Coleta via API pública de catálogo VTEX (sem login). Uma fonte falhar não derruba as outras."""
-import json, time, urllib.request, urllib.error
+import json, time, urllib.request, urllib.error, urllib.parse
 
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/124 Safari/537.36"
 PAGE = 50
@@ -31,7 +31,7 @@ def best_offer(product):
 def fetch(base, query="fralda", max_items=1000, pause=0.6):
     """Gera produtos brutos da busca, paginando de 50 em 50 até esvaziar ou atingir max_items."""
     for start in range(0, max_items, PAGE):
-        url = f"{base}/api/catalog_system/pub/products/search?ft={query}&_from={start}&_to={start + PAGE - 1}"
+        url = f"{base}/api/catalog_system/pub/products/search?ft={urllib.parse.quote(query)}&_from={start}&_to={start + PAGE - 1}"
         page = _get(url)
         if not page:
             return
@@ -40,10 +40,17 @@ def fetch(base, query="fralda", max_items=1000, pause=0.6):
 
 
 def records(src):
-    """Formato comum a todas as fontes: id, title, brand, price, list_price, available, url."""
-    for p in fetch(src["base"], max_items=src.get("max_items", 1000)):
-        offer = best_offer(p)
-        if offer:
-            yield {"id": str(p.get("productId")), "title": p.get("productName", ""),
-                   "brand": p.get("brand", ""), "price": offer[0], "list_price": offer[1],
-                   "available": offer[2], "url": p.get("link", "")}
+    """Formato comum a todas as fontes: id, title, brand, price, list_price, available, url.
+    Roda cada consulta de src["queries"] (padrão: "fralda") e remove produtos repetidos."""
+    seen = set()
+    for q in src.get("queries", ["fralda"]):
+        for p in fetch(src["base"], query=q, max_items=src.get("max_items", 1000)):
+            pid = str(p.get("productId"))
+            if pid in seen:
+                continue
+            offer = best_offer(p)
+            if offer:
+                seen.add(pid)
+                yield {"id": pid, "title": p.get("productName", ""),
+                       "brand": p.get("brand", ""), "price": offer[0], "list_price": offer[1],
+                       "available": offer[2], "url": p.get("link", "")}
