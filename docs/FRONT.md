@@ -21,3 +21,8 @@ Para trocar: substitua esses arquivos mantendo os nomes. Versão vetorial (SVG) 
 
 ## Segurança
 `_headers`: CSP sem script inline (`script-src 'self'`), `font-src 'self'`. Textos dos dados entram só via `textContent`.
+
+## Filtro de peso (kg)
+- `normalizer/parse.py::parse_weight`: lê a faixa do título ("6–10 kg", "até 5 kg", "acima de 18 kg"); sem peso no título usa `DEFAULT_KG` (média por tamanho; marcada `ke:1` e exibida com "≈").
+- `build_site.py` grava `kg:[mín,máx|null]` (+ `ke`) em cada oferta; o menu "Peso" usa as faixas `KG_BANDS` (infantil e geriátrica) e mostra ofertas cuja faixa **cruza** a escolhida.
+- Ajustar médias: editar `DEFAULT_KG` e rodar `python3 build_site.py`. Fonte dos valores: faixas reais lidas nos títulos (Pampers, Huggies, Babysec, Personal) e Tena para geriátrica.

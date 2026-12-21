@@ -1,5 +1,8 @@
 """Gera site/data/deals.json a partir do histórico (data/prices). Uso: python build_site.py"""
 import json, pathlib, statistics
+import sys
+sys.path.insert(0, str(pathlib.Path(__file__).parent / "normalizer"))
+from parse import parse_weight
 from analyze import load, series, signal, PPU_RANGE
 
 HIST_DAYS = 120
@@ -22,6 +25,7 @@ def main(data="data", out="site/data/deals.json"):
         sig, gap = signal(obs)
         lo = min(obs, key=lambda o: o[2])
         lp = float(m["list_price"] or price)
+        kg = parse_weight(m["title"], m["kind"] == "geriatrica")
         deals.append({
             "s": store, "t": m["title"], "sz": m["size"], "k": m["kind"], "u": int(m["units"]),
             "p": round(price, 2), "ppu": round(ppu, 3),
@@ -30,6 +34,10 @@ def main(data="data", out="site/data/deals.json"):
             "lo": round(lo[2], 3), "lod": lo[0], "n": len(obs), "url": m["url"],
             "h": [[didx[d], round(p, 3)] for d, _, p in obs if d in didx],
         })
+        if kg:  # [mín, máx|null]; "ke":1 = média do tamanho (título não informa o peso)
+            deals[-1]["kg"] = [kg[0], kg[1]]
+            if kg[2]:
+                deals[-1]["ke"] = 1
     # Guarda anti-erro: preço/un. < 30% da mediana do mesmo tamanho+tipo quase sempre é variante/unidade
     # mal lida (ex.: preço de 1 pacote em listagem "8x20"). Fica fora do site público e é contado em meta.
     grp = {}

@@ -31,3 +31,24 @@ import pytest
 def test_parse(title, exp):
     p = parse_title(title)
     assert (p.brand, p.size, p.kind, p.units) == exp
+
+
+# ---- peso (kg) ----
+from parse import parse_weight
+
+def test_peso_do_titulo_tem_prioridade():
+    assert parse_weight("Fralda Pampers M (6–10 kg) 90 Unidades") == (6.0, 10.0, False)
+    assert parse_weight("Fralda Babysec M (5–9,5 kg) 30 Unidades") == (5.0, 9.5, False)
+    assert parse_weight("Fralda Basic+ Care G 16un 9 a 12kg") == (9.0, 12.0, False)
+    assert parse_weight("Fralda Basic Care P 20un Até 5kg") == (0.0, 5.0, False)
+    assert parse_weight("Fralda Babysec XXG (acima de 18 kg) 28 Unidades") == (18.0, None, False)
+
+def test_peso_estimado_pela_media_do_tamanho():
+    assert parse_weight("Fralda Pampers Confort Sec G 80un") == (8.5, 13, True)
+    assert parse_weight("Fralda Geriátrica Bigfral M 8 Unidades", adult=True) == (40, 70, True)
+    assert parse_weight("Fralda Sem Tamanho Nenhum") is None
+
+def test_peso_implausivel_e_ignorado():
+    # 10 kg de pacote não é faixa de bebê adulto; "2 a 3 kg" em geriátrica também não
+    assert parse_weight("Fralda Geriátrica Plenitud G 2 a 3 kg 8un", adult=True)[2] is True
+    assert parse_weight("Fralda Kit 30 a 60 kg G", adult=False)[2] is True

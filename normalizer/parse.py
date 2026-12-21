@@ -89,3 +89,39 @@ def parse_title(title: str) -> Parsed:
         kind = "descartavel"
     units = _kit_units(t) if KIT.search(t) else _units(t)
     return Parsed(brand, line, _size(t), kind, units)
+
+
+# ---- faixa de peso (kg) ----
+_N = r"(\d{1,3}(?:[.,]\d)?)"
+W_RANGE = re.compile(_N + r"\s*(?:–|-|—|a|à|ate|até)\s*" + _N + r"\s*kg\b", re.I)
+W_UP_TO = re.compile(r"\bat[ée]\s*" + _N + r"\s*kg\b", re.I)
+W_OVER = re.compile(r"\bacima\s*de\s*" + _N + r"\s*kg\b", re.I)
+
+# Média por tamanho quando o título não informa o peso (marcas variam ±1 kg; coluna "estimado" no site).
+# Infantil: medianas das faixas lidas nos títulos reais (Pampers, Huggies, Babysec, Personal…).
+# Geriátrica: faixas da Tena (M 40–70, G 70–90, EG >90); outras marcas usam principalmente a cintura.
+DEFAULT_KG = {
+    (False, "RN"): (0, 4.5), (False, "P"): (4, 8), (False, "M"): (5.5, 10), (False, "G"): (8.5, 13),
+    (False, "XG"): (11.5, 15), (False, "XXG"): (14, 18), (False, "XXXG"): (17, 25),
+    (True, "P"): (0, 40), (True, "M"): (40, 70), (True, "G"): (70, 90), (True, "XG"): (90, None),
+}
+
+def _f(s: str) -> float:
+    return float(s.replace(",", "."))
+
+def parse_weight(title: str, adult: bool = False):
+    """(kg_min, kg_max|None, estimado) a partir do título; sem peso no título, usa a média do tamanho."""
+    lo = hi = None
+    m = W_RANGE.search(title)
+    if m:
+        lo, hi = _f(m.group(1)), _f(m.group(2))
+    elif (m := W_UP_TO.search(title)):
+        lo, hi = 0.0, _f(m.group(1))
+    elif (m := W_OVER.search(title)):
+        lo, hi = _f(m.group(1)), None
+    if lo is not None and (hi is None or lo < hi):
+        top = hi if hi is not None else lo
+        if (adult and top >= 30) or (not adult and top <= 40):   # descarta leitura implausível (ex.: peso do pacote)
+            return lo, hi, False
+    d = DEFAULT_KG.get((adult, _size(title) or ""))
+    return (d[0], d[1], True) if d else None

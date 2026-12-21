@@ -2,6 +2,12 @@
 /* Radar de Fraldas — front. Sem dependências. Todo texto vindo dos dados entra via textContent (sem innerHTML). */
 const $ = id => document.getElementById(id);
 const SZ = ["PRE", "RN", "P", "M", "G", "XG", "XXG", "XXXG"];
+// faixas de peso (kg) para o filtro; o overlap com a faixa de cada oferta decide o que aparece
+const KG_BANDS = { infantil: [[0, 4], [4, 6], [6, 8], [8, 10], [10, 12], [12, 15], [15, 99]], adulto: [[0, 40], [40, 70], [70, 90], [90, 999]] };
+const kgN = n => String(n).replace(".", ",");
+const kgBand = ([a, b]) => a === 0 ? "Até " + b + " kg" : b >= 99 ? "Acima de " + a + " kg" : a + " a " + b + " kg";
+const kgText = d => (d.ke ? "≈ " : "") + (d.kg[0] === 0 ? "até " + kgN(d.kg[1]) + " kg" : d.kg[1] == null ? "acima de " + kgN(d.kg[0]) + " kg" : kgN(d.kg[0]) + "–" + kgN(d.kg[1]) + " kg");
+const kgFits = (d, band) => !!d.kg && d.kg[0] < band[1] && (d.kg[1] ?? 999) > band[0];
 const KN = { descartavel: "Descartável", calca: "Calça", noturna: "Noturna" };
 const SORTS = [["ppu", "Menor preço por fralda", "Menor por fralda"], ["p", "Menor preço do pacote", "Menor pacote"], ["off", "Maior desconto", "Maior desconto"], ["gap", "Melhor vs. histórico", "Vs. histórico"]];
 const PAGE = 24, NS = "http://www.w3.org/2000/svg";
@@ -30,7 +36,7 @@ function svgUse(id, cls, vb) {
 
 /* ---------- estado ---------- */
 let D = [], M = {}, shown = 0, view = [];
-const S = { aud: "infantil", sz: "", kd: "", st: "", so: "ppu", good: false, fav: false, q: "" };
+const S = { kg: "", aud: "infantil", sz: "", kd: "", st: "", so: "ppu", good: false, fav: false, q: "" };
 const isAdult = d => d.k === "geriatrica";
 const inAud = d => (S.aud === "adulto") === isAdult(d);
 const szLabel = (z, adult) => adult && z === "XG" ? "EG/XG" : z;
@@ -240,6 +246,7 @@ function card(d, i) {
   ico.appendChild(svgUse("i-diaper", null, "0 0 64 64")); ico.appendChild(h("b", sl.length > 3 ? "long" : null, sl));
   info.appendChild(h("h3", null, d.t));
   const ch = h("div", "chips"); ch.appendChild(h("span", "chip", d.s)); if (!isAdult(d)) ch.appendChild(h("span", "chip", KN[d.k] || d.k));
+  if (d.kg) ch.appendChild(h("span", "chip w", kgText(d), d.ke ? { title: "Média do tamanho; confira na embalagem" } : null));
   const sg = signal(d); if (sg) ch.appendChild(sg);
   if (d.off > 0) ch.appendChild(h("span", "chip", "−" + d.off + "% de desconto"));
   info.appendChild(ch); hd.append(ico, info);
@@ -271,13 +278,13 @@ function card(d, i) {
 /* ---------- render ---------- */
 function filtered() {
   const q = S.q.toLowerCase().trim(), words = q.split(/\s+/).filter(Boolean);
-  const r = D.filter(d => inAud(d) && (!S.sz || d.sz === S.sz) && (!S.kd || d.k === S.kd) && (!S.st || d.s === S.st) &&
+  const r = D.filter(d => inAud(d) && (!S.sz || d.sz === S.sz) && (!S.kg || kgFits(d, S.kg.split("-").map(Number))) && (!S.kd || d.k === S.kd) && (!S.st || d.s === S.st) &&
     (!S.good || d.sig === "COMPRE" || d.sig === "BOM") && (!S.fav || favs.has(d.url)) &&
     words.every(w => d.t.toLowerCase().includes(w) || d.s.toLowerCase().includes(w)));
   const key = { ppu: d => d.ppu, p: d => d.p, off: d => -d.off, gap: d => -(d.gap ?? -999) }[S.so];
   return r.sort((a, b) => key(a) - key(b) || a.ppu - b.ppu);
 }
-function active() { return !!(S.sz || S.kd || S.st || S.good || S.fav || S.q.trim() || S.so !== "ppu"); }
+function active() { return !!(S.kg || S.sz || S.kd || S.st || S.good || S.fav || S.q.trim() || S.so !== "ppu"); }
 function render() {
   view = filtered(); shown = 0;
   const L = $("list"); L.replaceChildren(); L.removeAttribute("aria-busy"); L.classList.remove("swap");
@@ -336,11 +343,14 @@ fetch("/data/deals.json").then(r => { if (!r.ok) throw 0; return r.json(); }).th
   const car = $("car"); let cards = [];
   scrollTilt(car, () => cards);
 
+  const kgOpts = () => [["", "Qualquer peso"], ...KG_BANDS[S.aud].map(b => [b.join("-"), kgBand(b)])];
+  const setKg = Menu($("mkg"), kgOpts, () => S.kg, (v, t) => { S.kg = v; setKg("Peso: " + (v ? t.toLowerCase() : "qualquer")); render(); });
+
   // monta tamanhos + carrossel para o público escolhido (infantil | geriátrica)
   function buildAudience() {
     const adult = S.aud === "adulto", pool = D.filter(inAud);
     const sizes = SZ.filter(z => pool.some(d => d.sz === z));
-    S.sz = ""; S.kd = "";
+    S.sz = ""; S.kd = ""; S.kg = ""; setKg("Peso: qualquer");
     tsz.items([["", "Todos"], ...sizes.map(z => [z, szLabel(z, adult), "Tamanho " + szLabel(z, adult)])]);
     $("kdrow").hidden = adult; if (!adult) tkd.set("", true);
     car.replaceChildren(); cards = [];
@@ -367,8 +377,8 @@ fetch("/data/deals.json").then(r => { if (!r.ok) throw 0; return r.json(); }).th
   if (!sigs) { const g = $("good"); g.disabled = true; $("goodh").textContent = "disponível em breve"; }
 
   holdToConfirm($("clr"), 700, () => {
-    Object.assign(S, { sz: "", kd: "", st: "", so: "ppu", good: false, fav: false, q: "" });
-    q.value = ""; closeS(); tsz.set(""); tkd.set(""); setSt("Todas as lojas"); setSo(SORTS[0][2]);
+    Object.assign(S, { kg: "", sz: "", kd: "", st: "", so: "ppu", good: false, fav: false, q: "" });
+    q.value = ""; closeS(); tsz.set(""); tkd.set(""); setSt("Todas as lojas"); setSo(SORTS[0][2]); setKg("Peso: qualquer");
     $("good").setAttribute("aria-checked", "false"); $("favbtn").setAttribute("aria-pressed", "false"); render();
   });
 
