@@ -14,9 +14,7 @@ set +e; python3 collector/collect.py; RC=$?; set -e   # erro só se NENHUMA loja
 if [ -f data/ml_token.enc ]; then
   git add data/ml_token.enc
   if ! git diff --cached --quiet; then
-    git commit -q -m "chore: rotate ML token (encrypted)" \
-      -m "Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>" \
-      -m "Claude-Session: https://claude.ai/code/session_01UfNP342i88dMtX3ndE9Qya"
+    git commit -q -m "chore: rotate ML token (encrypted)"
     for i in 1 2 3 4; do git push -u origin "$BRANCH" && break; sleep $((i * 3)); done
   fi
 fi
@@ -27,8 +25,6 @@ python3 build_site.py                     # site/data/deals.json → Cloudflare 
 
 git add data reports site
 if git diff --cached --quiet; then echo "sem mudanças"; exit 0; fi
-git commit -q -m "data: preços de $(date +%F)" \
-  -m "Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>" \
-  -m "Claude-Session: https://claude.ai/code/session_01UfNP342i88dMtX3ndE9Qya"
+git commit -q -m "data: preços de $(date +%F)"
 for i in 1 2 3 4; do git push -u origin "$BRANCH" && exit 0; sleep $((i * 3)); done
 echo "ERRO: push falhou" >&2; exit 1

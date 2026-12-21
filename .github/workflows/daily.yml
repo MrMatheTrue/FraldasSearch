@@ -1,0 +1,34 @@
+name: Coleta diária de preços
+
+on:
+  schedule:
+    - cron: "43 10 * * *"        # 07:43 em Brasília (UTC-3). O GitHub pode atrasar alguns minutos.
+  workflow_dispatch: {}           # botão "Run workflow" para rodar na hora
+
+permissions:
+  contents: write                 # necessário para o push dos dados
+
+concurrency:
+  group: daily-prices             # nunca duas coletas ao mesmo tempo (evita conflito de push/token ML)
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pytest
+      - name: Identidade do commit
+        run: |
+          git config user.name  "fraldas-bot"
+          git config user.email "fraldas-bot@users.noreply.github.com"
+      - name: Coleta, análise, site e push
+        env:                       # só usadas se existirem; sem elas o Mercado Livre é "PULADO"
+          ML_CLIENT_ID: ${{ secrets.ML_CLIENT_ID }}
+          ML_CLIENT_SECRET: ${{ secrets.ML_CLIENT_SECRET }}
+          ML_TOKEN_KEY: ${{ secrets.ML_TOKEN_KEY }}
+        run: bash scripts/daily.sh
