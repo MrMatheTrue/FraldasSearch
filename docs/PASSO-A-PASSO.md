@@ -3,7 +3,7 @@
 Repositório: https://github.com/MrMatheTrue/FraldasSearch · Branch: `claude/eager-hamilton-dhjr0c`
 
 ## 0. Antes de tudo (2 min)
-- [ ] Me enviar seu **e-mail de contato** para a página `/privacidade.html` (hoje tem um espaço marcado).
+- [x] E-mail de contato na página /privacidade.html (contato@etomic.com.br).
 
 ## 1. Afiliados do Mercado Livre
 1. Inscrição: https://www.mercadolivre.com.br/l/afiliados-home (alternativa: https://www.mercadolivre.com.br/l/comece-a-recomendar)
