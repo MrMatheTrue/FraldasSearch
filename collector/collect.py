@@ -1,7 +1,7 @@
 """Coleta diária: busca fraldas em todas as fontes, normaliza e grava data/prices/AAAA-MM-DD.csv.gz.
 Idempotente: rodar 2x no mesmo dia sobrescreve o arquivo do dia. Uso: python collector/collect.py
 """
-import csv, gzip, io, json, pathlib, re, sys, datetime as dt
+import csv, gzip, io, json, time, pathlib, re, sys, datetime as dt
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "normalizer")); sys.path.insert(0, str(ROOT / "collector"))
 from parse import parse_title
@@ -26,17 +26,39 @@ def collect_source(src, inc, exc, today):
                      f"{p['price']:.2f}", f"{p['list_price']:.2f}", int(p["available"]), p["url"]])
     return rows
 
+def previous_counts(today):
+    """Produtos por loja no último dia anterior (de data/runs), para detectar coleta truncada."""
+    prev = sorted(p for p in (ROOT / "data/runs").glob("*.json") if p.stem < today)
+    if not prev:
+        return {}
+    d = json.loads(prev[-1].read_text()).get("stores", {})
+    return {k: v.get("products", 0) for k, v in d.items() if v.get("ok")}
+
+def collect_with_retry(src, cfg, today, prev, tries=3):
+    """Repete se a loja vier com <85% do dia anterior (bloqueio parcial/truncamento); mantém a maior coleta."""
+    best = []
+    for i in range(tries):
+        rows = collect_source(src, cfg["include_title"], cfg["exclude_title"], today)
+        best = max(best, rows, key=len)
+        if not prev.get(src["store"]) or len(best) >= 0.85 * prev[src["store"]]:
+            break
+        time.sleep(5 * (i + 1))
+    return best
+
 def main():
     cfg = json.loads((ROOT / "collector" / "sources.json").read_text())
     today = dt.date.today().isoformat()
     all_rows, run = [], {"date": today, "stores": {}}
+    prev = previous_counts(today)
     for src in cfg["sources"]:
         if src.get("enabled", True) is False:
             continue
         try:
-            rows = collect_source(src, cfg["include_title"], cfg["exclude_title"], today)
+            rows = collect_with_retry(src, cfg, today, prev)
             all_rows += rows
             run["stores"][src["store"]] = {"ok": True, "products": len(rows)}
+            if prev.get(src["store"]) and len(rows) < 0.85 * prev[src["store"]]:
+                run["stores"][src["store"]]["warning"] = f"queda: {len(rows)} vs {prev[src['store']]} no dia anterior"
         except ml_auth.MissingCredentials as e:
             run["stores"][src["store"]] = {"ok": None, "skipped": str(e)}
         except Exception as e:  # uma loja fora do ar não pode derrubar as demais
@@ -55,7 +77,7 @@ def main():
     (ROOT / "data/runs" / f"{today}.json").write_text(json.dumps(run, ensure_ascii=False, indent=1))
     for s, r in run["stores"].items():
         print(f"{s}: " + ("PULADA " + r["skipped"] if r["ok"] is None else
-              "OK " + str(r["products"]) if r["ok"] else "FALHA " + r["error"]))
+              "OK " + str(r["products"]) + (" ⚠ " + r["warning"] if r.get("warning") else "") if r["ok"] else "FALHA " + r["error"]))
     print(f"gravado {out.relative_to(ROOT)} ({len(all_rows)} linhas)")
     return 0
 

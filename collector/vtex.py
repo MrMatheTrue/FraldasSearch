@@ -36,9 +36,7 @@ def fetch(base, query="fralda", max_items=1000, pause=0.6):
         if not page:
             return
         yield from page
-        if len(page) < PAGE:
-            return
-        time.sleep(pause)
+        time.sleep(pause)   # só termina em página vazia: página curta no meio da lista não é o fim
 
 
 def records(src):
