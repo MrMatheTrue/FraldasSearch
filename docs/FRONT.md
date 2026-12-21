@@ -1,6 +1,6 @@
 # Front (site/)
 
-Estático, sem build: `index.html` + `app.css` + `app.js` + `fonts/` + `logo.svg`/`favicon.svg`. Dados: `data/deals.json`.
+Estático, sem build: `index.html` + `app.css` + `app.js` + `fonts/` + logos PNG (`logo.png`, favicons, `og.png`). Dados: `data/deals.json`.
 
 ## Design
 - **Cores 60/30/10** (tokens em `app.css`): 60% creme/branco (fundos e cards) · 30% azul-bebê (hero, abas, destaques) · 10% coral `--pop` **somente** em ações clicáveis principais (CTA, "Ver na loja", coração ativo).
@@ -12,8 +12,9 @@ Estático, sem build: `index.html` + `app.css` + `app.js` + `fonts/` + `logo.svg
 `Tabs` (pill glide) · `Menu` (origin-aware) · `magnet` · `velocityTilt` · `holdToConfirm` · `progressBtn` · busca expansível · toggle elástico (`.tg`) · coração líquido (`.heart`, favoritos em `localStorage`) · skeleton → cards.
 Movimento reduzido (`prefers-reduced-motion`) desliga animações e efeitos de ponteiro.
 
-## Trocar o logo
-Substitua `site/logo.svg` (quadrado 1:1) e `site/favicon.svg`. O nome "Radar de Fraldas" é texto HTML ao lado.
+## Logo
+Raster (PNG), gerado a partir dos arquivos finais: `logo.png` (header, 192 px), `favicon.png`/`favicon-32.png`, `apple-touch-icon.png`, `icon-512.png`, `og.png` (compartilhamento 1200×630). Originais em `site/brand/` (símbolo 1024 px, horizontal colorido e mono). O nome "Radar de Fraldas" no header é texto HTML.
+Para trocar: substitua esses arquivos mantendo os nomes. Versão vetorial (SVG) ainda não existe; peça ao gerador de imagem ou vetorize o símbolo se precisar imprimir em tamanho grande.
 
 ## Segurança
 `_headers`: CSP sem script inline (`script-src 'self'`), `font-src 'self'`. Textos dos dados entram só via `textContent`.
