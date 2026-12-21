@@ -13,10 +13,12 @@ Repositório: https://github.com/MrMatheTrue/FraldasSearch · Branch: `claude/ea
 5. Regras: não comprar pelo próprio link; não divulgar link de afiliado em anúncio de busca.
 
 ## 2. Awin (Pague Menos e Americanas)
-1. Cadastro de publisher: https://www.awin.com/br (botão de cadastro para *publishers*).
-2. Cadastre o site, informe o endereço do Radar de Fraldas e a descrição ("comparador de preços de fraldas").
-3. No painel Awin → *Advertisers* / *Find Advertisers*: procure **Pague Menos** e **Americanas** → **Join**. Cada loja aprova separado.
-4. Depois de aprovado, para cada loja me envie: `awinmid` (ID da loja), `awinaffid` (seu ID) e um link de exemplo gerado.
+1. Cadastro de publisher (Brasil): https://ui.awin.com/publisher-signup/br/step1 — conta registrada no Brasil, programas em BRL.
+2. Complete o perfil a **100%** (a Awin exige): link do site, descrição detalhada ("comparador de preços de fraldas") e dados de pagamento. A análise pode levar **até 10 dias úteis**.
+3. Depois de aprovado: em *Advertisers* procure **Pague Menos** e **Americanas** → **Join**. Cada anunciante aprova separado.
+4. Termos oficiais (taxas, pagamento mínimo, regras): https://www.awin.com/br/publisher-terms — confirme lá; não consegui verificar valores.
+5. Quando aprovado em cada loja, me envie: `awinmid` (ID do anunciante), seu `awinaffid` (ID de publisher) e um link de exemplo gerado pelo Link Builder. IDs são públicos.
+   Formato que o site vai usar: `https://www.awin1.com/cread.php?awinmid=<MID>&awinaffid=<ID>&clickref=radar-fraldas&ued=<URL codificada>`.
 
 ## 3. Amazon Associados (opcional, ainda não coletamos a Amazon)
 https://associados.amazon.com.br/ — exige 3 vendas qualificadas em 180 dias para manter a conta.
