@@ -3,6 +3,8 @@
   "name": "fraldassearch",
   "main": "worker.js",
   "compatibility_date": "2025-01-01",
+  "workers_dev": true,        // liga o endereço público *.workers.dev a cada deploy
+  "preview_urls": false,
   "assets": { "directory": "./site", "binding": "ASSETS" }
   // Contagem de cliques (opcional): crie o D1 e descomente, trocando o database_id.
   // , "d1_databases": [{ "binding": "DB", "database_name": "fraldas-clicks", "database_id": "COLE-O-ID" }]
