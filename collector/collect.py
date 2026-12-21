@@ -5,11 +5,11 @@ import csv, gzip, io, json, time, pathlib, re, sys, datetime as dt
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "normalizer")); sys.path.insert(0, str(ROOT / "collector"))
 from parse import parse_title, ADULT_RX
-import vtex, mercadolivre, ml_auth
+import vtex, mercadolivre, ml_auth, awin_feed
 
 COLS = ["date", "store", "product_id", "title", "brand", "line", "size", "kind",
         "units", "price", "list_price", "available", "url"]
-HANDLERS = {"vtex": vtex.records, "mercadolivre": mercadolivre.records}
+HANDLERS = {"vtex": vtex.records, "mercadolivre": mercadolivre.records, "awin": awin_feed.records}
 
 def keep_title(title, cfg):
     """Infantil: include/exclude gerais. Geriátrica: regras próprias (inclui "roupa íntima", exclui lençol/absorvente etc.)."""

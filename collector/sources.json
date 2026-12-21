@@ -67,7 +67,11 @@
     "fralda tena",
     "roupa íntima descartável adulto"
    ]
-  }
+  },
+  {"store": "Panvel", "type": "awin", "feed_env": "AWIN_FEED_PANVEL", "note": "feed Awin; pulada até o secret existir (docs/AWIN-FEED.md)"},
+  {"store": "Drogal", "type": "awin", "feed_env": "AWIN_FEED_DROGAL", "note": "feed Awin; pulada até o secret existir (docs/AWIN-FEED.md)"},
+  {"store": "Drogaria Catarinense", "type": "awin", "feed_env": "AWIN_FEED_CATARINENSE", "note": "feed Awin; pulada até o secret existir (docs/AWIN-FEED.md)"},
+  {"store": "Farmácia Preço Popular", "type": "awin", "feed_env": "AWIN_FEED_PRECO_POPULAR", "note": "feed Awin; pulada até o secret existir (docs/AWIN-FEED.md)"}
  ],
  "include_adult": "fralda|pants|calça|calca|roupa [ií]ntima",
  "exclude_adult": "len[cç]ol|tapete|protetor|absorvente|lenço|lenco|toalha|creme|pomada|sabonete|shampoo|xampu|cueca|calcinha|bolsa|sonda|cateter|molhad|\\bgel\\b|bengala|cadeira"

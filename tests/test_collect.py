@@ -33,3 +33,55 @@ def test_keep_title_infantil_e_geriatrica():
           "Fralda Unissex Infantil Genérica G 20un", "Creme para assaduras", "Protetor de colchão geriátrico"]
     assert all(collect.keep_title(t, cfg) for t in ok)
     assert not any(collect.keep_title(t, cfg) for t in no)
+
+
+# ---- feed Awin ----
+import pytest, gzip as _gz
+import awin_feed
+from ml_auth import MissingCredentials
+
+FEED = (
+    "aw_product_id,product_name,search_price,rrp_price,merchant_deep_link,brand_name,in_stock,currency\n"
+    "1,Fralda Pampers Confort Sec G 80un,89.90,109.90,https://loja.com.br/p/1,Pampers,1,BRL\n"
+    "2,Fralda Geriátrica Bigfral G 7 Unidades,\"1.299,90\",,https://loja.com.br/p/2,Bigfral,0,BRL\n"
+    "3,Shampoo Bebê,15.00,,https://loja.com.br/p/3,X,1,BRL\n"
+    "4,Fralda em dólar,10.00,,https://loja.com.br/p/4,X,1,USD\n"
+    "5,Fralda sem link,10.00,,http://inseguro/p/5,X,1,BRL\n"
+    "1,Fralda duplicada,1.00,,https://loja.com.br/p/1,X,1,BRL\n"
+)
+
+def test_feed_parse_preco_estoque_moeda_e_duplicados():
+    r = list(awin_feed.parse(FEED))
+    assert [x["id"] for x in r] == ["1", "2", "3"]          # USD, http e duplicado fora
+    assert r[0]["price"] == 89.90 and r[0]["list_price"] == 109.90 and r[0]["available"] is True
+    assert r[1]["price"] == 1299.90 and r[1]["list_price"] == 1299.90 and r[1]["available"] is False
+
+def test_feed_collect_source_filtra_titulos(monkeypatch):
+    import json
+    cfg = json.load(open(collect.ROOT / "collector/sources.json", encoding="utf-8"))
+    monkeypatch.setenv("AWIN_FEED_T", "https://feed.exemplo/x?key=SEGREDO")
+    monkeypatch.setattr(awin_feed, "_open", lambda url: FEED)
+    rows = collect.collect_source({"store": "Loja", "type": "awin", "feed_env": "AWIN_FEED_T"}, cfg, "2026-01-02")
+    assert [r[3] for r in rows] == ["Fralda Pampers Confort Sec G 80un", "Fralda Geriátrica Bigfral G 7 Unidades"]
+    assert rows[1][7] == "geriatrica" and rows[0][9] == "89.90"
+
+def test_feed_sem_secret_e_pulado(monkeypatch):
+    monkeypatch.delenv("AWIN_FEED_T", raising=False)
+    with pytest.raises(MissingCredentials):
+        list(awin_feed.records({"feed_env": "AWIN_FEED_T"}))
+
+def test_feed_descompacta_gzip_e_nao_vaza_url(monkeypatch):
+    class R:
+        def __init__(s, b): s.b = b
+        def read(s, n=-1): return s.b
+        def __enter__(s): return s
+        def __exit__(s, *a): pass
+    monkeypatch.setattr(awin_feed.urllib.request, "urlopen", lambda req, timeout=0: R(_gz.compress(FEED.encode())))
+    assert "Pampers" in awin_feed._open("https://feed.exemplo/x?key=SEGREDO")
+    def boom(req, timeout=0): raise awin_feed.urllib.error.URLError("falhou https://feed.exemplo/x?key=SEGREDO")
+    monkeypatch.setattr(awin_feed.urllib.request, "urlopen", boom)
+    with pytest.raises(RuntimeError) as e:
+        awin_feed._open("https://feed.exemplo/x?key=SEGREDO")
+    assert "SEGREDO" not in str(e.value) and "SEGREDO" not in repr(e.value.__cause__)
+    with pytest.raises(RuntimeError):
+        awin_feed._open("http://feed.exemplo/x")
