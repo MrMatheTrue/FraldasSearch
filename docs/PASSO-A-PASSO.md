@@ -25,7 +25,10 @@ https://associados.amazon.com.br/ — exige 3 vendas qualificadas em 180 dias pa
 https://affiliate.shopee.com.br/
 
 ## 5. Mercado Livre na coleta (API oficial)
-1. Criar app: https://developers.mercadolivre.com.br/ → Minhas aplicações → Criar. Redirect URI: `https://localhost/callback`. Permissões de leitura + `offline_access`.
+> **Atenção (doc oficial, 14/12/2026):** o app nasce "pendente de revisão" (até **3 dias úteis**); enquanto isso o login e a emissão de token **retornam erro**. A doc diz que as APIs servem para vendedores gerenciarem as próprias contas e que as **APIs de afiliados/compras não estão disponíveis** → a aprovação para um comparador de preços **não é garantida** e o motivo de rejeição não é informado. Plano B abaixo.
+1a. DevCenter: https://developers.mercadolivre.com.br/ → Entrar (conta produtiva, NÃO de teste) → Minhas aplicações → Criar nova aplicação. Campos: nome, nome curto, descrição, propósito, nº de usuários, uso previsto, "o que o aplicativo fará" (≤200 caracteres), link de demonstração (URL do site), aceitar termos.
+   Texto sugerido (verdadeiro): "Comparador de preços de fraldas: mostra o menor preço por unidade e o histórico de anúncios públicos do Mercado Livre e de outras lojas."
+1b. Só depois de aprovado: abrir o app → copiar App ID e Secret Key → cadastrar a Redirect URI `https://localhost/callback` (campo nas configurações do app) e as permissões de leitura.
 2. Secrets no GitHub: https://github.com/MrMatheTrue/FraldasSearch/settings/secrets/actions → `ML_CLIENT_ID` (App ID), `ML_CLIENT_SECRET` (Secret Key), `ML_TOKEN_KEY` (frase longa inventada por você, 20+ caracteres).
 3. No navegador, logado na conta do ML, abra (troque APP_ID):
    `https://auth.mercadolivre.com.br/authorization?response_type=code&client_id=APP_ID&redirect_uri=https://localhost/callback`
@@ -38,3 +41,6 @@ Cloudflare: https://dash.cloudflare.com/ → Workers & Pages → `fraldassearch`
 
 ## 7. Depois que eu receber os IDs
 Preencho `affiliates.json`, rodo os testes e publico. Link sem ID preenchido nunca monetiza (nem quebra).
+
+## Plano B se o app do Mercado Livre for rejeitado
+Sem API, o Mercado Livre entra só como **afiliado**: você escolhe as ofertas de maior destaque, gera o link curto de cada uma no Gerador de links e eu cadastro em `affiliate_links.json` (modo `map`). Sem coleta automática de preço do ML.
