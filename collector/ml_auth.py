@@ -50,10 +50,15 @@ def exchange_code(code: str, redirect_uri: str) -> dict:
                   "client_secret": _env("ML_CLIENT_SECRET"), "code": code, "redirect_uri": redirect_uri})
 
 def access_token(path=STATE) -> str:
-    cid, secret = _env("ML_CLIENT_ID"), _env("ML_CLIENT_SECRET"); _env("ML_TOKEN_KEY")
+    """Prefere refresh token (se já autorizado); senão usa client_credentials (token do app, sem login de usuário)."""
+    cid, secret = _env("ML_CLIENT_ID"), _env("ML_CLIENT_SECRET")
+    has_state = path.exists() or bool(os.environ.get("ML_REFRESH_TOKEN"))
+    if not has_state:
+        # Fluxo app-only: sem refresh token para guardar/rotacionar. Exige "Client Credentials" ligado no app.
+        tok = _post({"grant_type": "client_credentials", "client_id": cid, "client_secret": secret})
+        return tok["access_token"]
+    _env("ML_TOKEN_KEY")
     refresh = load_state(path) or os.environ.get("ML_REFRESH_TOKEN")
-    if not refresh:
-        raise MissingCredentials("sem refresh token: rode tools/ml_authorize.py e faça commit de data/ml_token.enc")
     tok = _post({"grant_type": "refresh_token", "client_id": cid, "client_secret": secret, "refresh_token": refresh})
     save_state(tok["refresh_token"], path)   # persistir ANTES de qualquer outra coisa: o antigo já foi invalidado
     return tok["access_token"]

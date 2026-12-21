@@ -29,6 +29,7 @@ https://affiliate.shopee.com.br/
 1a. DevCenter: https://developers.mercadolivre.com.br/ → Entrar (conta produtiva, NÃO de teste) → Minhas aplicações → Criar nova aplicação. Campos: nome, nome curto, descrição, propósito, nº de usuários, uso previsto, "o que o aplicativo fará" (≤200 caracteres), link de demonstração (URL do site), aceitar termos.
    Texto sugerido (verdadeiro): "Comparador de preços de fraldas: mostra o menor preço por unidade e o histórico de anúncios públicos do Mercado Livre e de outras lojas."
 1b. Só depois de aprovado: abrir o app → copiar App ID e Secret Key → cadastrar a Redirect URI `https://localhost/callback` (campo nas configurações do app) e as permissões de leitura.
+> **Atalho (se o app tiver "Client Credentials" ligado):** basta cadastrar `ML_CLIENT_ID` e `ML_CLIENT_SECRET` no GitHub e rodar a coleta. Sem `ML_TOKEN_KEY`, sem autorização, sem token rotativo. Os passos 3–4 abaixo só valem se o Client Credentials não funcionar.
 2. Secrets no GitHub: https://github.com/MrMatheTrue/FraldasSearch/settings/secrets/actions → `ML_CLIENT_ID` (App ID), `ML_CLIENT_SECRET` (Secret Key), `ML_TOKEN_KEY` (frase longa inventada por você, 20+ caracteres).
 3. No navegador, logado na conta do ML, abra (troque APP_ID):
    `https://auth.mercadolivre.com.br/authorization?response_type=code&client_id=APP_ID&redirect_uri=https://localhost/callback`

@@ -65,3 +65,22 @@ def test_filtro_condition_recusado_tenta_sem(monkeypatch):
     monkeypatch.setattr(mercadolivre, "_get", fake)
     out = list(mercadolivre.records({"queries": ["fralda"], "pages": 1}))
     assert len(out) == 1 and out[0]["available"] is True and "condition" not in urls[-1]
+
+
+def test_client_credentials_quando_nao_ha_refresh(monkeypatch, tmp_path):
+    monkeypatch.setenv("ML_CLIENT_ID", "1"); monkeypatch.setenv("ML_CLIENT_SECRET", "s")
+    monkeypatch.delenv("ML_TOKEN_KEY", raising=False); monkeypatch.delenv("ML_REFRESH_TOKEN", raising=False)
+    calls = []
+    monkeypatch.setattr(ml_auth, "_post", lambda d: calls.append(d) or {"access_token": "APP_USR-cc"})
+    assert ml_auth.access_token(tmp_path / "inexistente.enc") == "APP_USR-cc"
+    assert calls[0]["grant_type"] == "client_credentials"
+    assert not (tmp_path / "inexistente.enc").exists()           # nada para guardar nem criptografar
+
+def test_refresh_tem_prioridade_se_ja_autorizado(monkeypatch, tmp_path):
+    monkeypatch.setenv("ML_CLIENT_ID", "1"); monkeypatch.setenv("ML_CLIENT_SECRET", "s")
+    monkeypatch.setenv("ML_TOKEN_KEY", "frase-de-teste-longa")
+    st = tmp_path / "t.enc"; ml_auth.save_state("TG-OLD", st)
+    calls = []
+    monkeypatch.setattr(ml_auth, "_post", lambda d: calls.append(d["grant_type"]) or {"access_token": "A", "refresh_token": "TG-NEW"})
+    ml_auth.access_token(st)
+    assert calls == ["refresh_token"] and ml_auth.load_state(st) == "TG-NEW"
