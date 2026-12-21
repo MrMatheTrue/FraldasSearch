@@ -11,7 +11,6 @@ period,store,product_id,title,size,kind,units,min_price,avg_price,min_ppu,avg_pp
 2026-12,Americanas,17149,Fralda Roupinha Huggies Supreme Care 24un XXG,XXG,calca,24,62.99,62.99,2.625,2.625,1
 2026-12,Americanas,1838103,Fralda Descartável Hipoalergênica Huggies Natural Care Roupinha XG 22un,XG,calca,22,61.99,61.99,2.818,2.818,1
 2026-12,Americanas,1922042,Fralda Descartável Máxima Proteção Huggies Xtra-Flex 26un XG 12 a 15kg,XG,descartavel,26,65.99,65.99,2.538,2.538,1
-2026-12,Americanas,194247,Fralda Descartável Huggies Tripla Proteção Xtra-Protect 32un XG,XG,descartavel,32,53.99,53.99,1.687,1.687,1
 2026-12,Americanas,2004846,Fralda Descartável Babysec Galinha Pintadinha Ultrasec P 28un,P,descartavel,28,32.99,32.99,1.178,1.178,1
 2026-12,Americanas,2098411,Fralda Descartável Noturna Huggies Supreme Care Pants Roupinha G 30un,G,noturna,30,62.99,62.99,2.100,2.100,1
 2026-12,Americanas,2162010,Fralda de Piscina Huggies Little Swimmers M 11un 9 a 12kg,M,descartavel,11,54.99,54.99,4.999,4.999,1
@@ -44,7 +43,6 @@ period,store,product_id,title,size,kind,units,min_price,avg_price,min_ppu,avg_pp
 2026-12,Americanas,3753244,Fralda Descartável Hipoalergênica Pampers Confort Sec M 44 unidades,M,descartavel,44,56.99,56.99,1.295,1.295,1
 2026-12,Americanas,3753252,Fralda Descartável Hipoalergênica Pampers Confort Sec XG 34 unidades,XG,descartavel,34,56.99,56.99,1.676,1.676,1
 2026-12,Americanas,3753258,Fralda Descartável Hipoalergênica Pampers Premium Care P 40un 5 a 9kg,P,descartavel,40,66.99,66.99,1.675,1.675,1
-2026-12,Americanas,3753337,Fralda Descartável Hipoalergênica Pampers Premium Care 30un Tamanho G,G,descartavel,30,66.99,66.99,2.233,2.233,1
 2026-12,Americanas,3753343,Fralda Descartável Pampers Premium Care XXG 24un,XXG,descartavel,24,66.99,66.99,2.791,2.791,1
 2026-12,Americanas,3753368,Fralda Descartável Hipoalergênica Pampers Premium Care RN 36un,RN,descartavel,36,66.99,66.99,1.861,1.861,1
 2026-12,Americanas,3758398,Fralda Descartável Dermatologicamente Testada Pompom Derma Protek G 24un,G,descartavel,24,35.99,35.99,1.500,1.500,1
@@ -52,13 +50,11 @@ period,store,product_id,title,size,kind,units,min_price,avg_price,min_ppu,avg_pp
 2026-12,Americanas,426691,Fralda Descartável Basic+ Care XG 12un 12 a 15kg,XG,descartavel,12,12.99,12.99,1.083,1.083,1
 2026-12,Americanas,490868,Fralda Descartável Hipoalergênica Pampers Premium Care M 34un,M,descartavel,34,66.99,66.99,1.970,1.970,1
 2026-12,Americanas,519968,Fraldas Huggies Rápida Absorção Mega XXG com 32 unidades,XXG,descartavel,32,53.99,53.99,1.687,1.687,1
-2026-12,Americanas,612956,Fralda Roupinha Huggies Supreme Care M 36un 5 a 9kg,M,calca,36,62.99,62.99,1.750,1.750,1
 2026-12,Americanas,8227101,Fralda Descartável Ajuste Total Pampers Pants Mega P 32un,P,calca,32,39.99,39.99,1.250,1.250,1
 2026-12,Americanas,8227125,Fralda Descartável Noturna Pampers Pants Mega XXXG 20un 18kg a 27kg,XXXG,noturna,20,39.99,39.99,2.000,2.000,1
 2026-12,Americanas,8227126,Fralda Descartável Ajuste Total Pampers Pants Mega G 28un,G,calca,28,39.99,39.99,1.428,1.428,1
 2026-12,Americanas,8227151,Fralda Descartável Pampers Pants Mega M 30un,M,calca,30,39.99,39.99,1.333,1.333,1
 2026-12,Americanas,8250898,Fralda Descartável Dermatologicamente Testada Pampers Pants Mega XG 22un 12 a 15kg,XG,calca,22,39.99,39.99,1.818,1.818,1
-2026-12,Americanas,8251130,Fralda Descartável Ajuste Total Pampers Pants Mega XXG 20un,XXG,calca,20,39.99,39.99,2.000,2.000,1
 2026-12,Americanas,8281814,Fralda Descartável Pampers Supersequinha G 34 Unidades,G,descartavel,34,49.99,49.99,1.470,1.470,1
 2026-12,Americanas,8281815,Fralda Descartável Pampers Supersequinha M 40 unidades,M,descartavel,40,49.99,49.99,1.250,1.250,1
 2026-12,Americanas,8281816,Fralda Descartável Pampers Supersequinha P 42 Unidades,P,descartavel,42,49.99,49.99,1.190,1.190,1

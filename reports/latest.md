@@ -1,6 +1,6 @@
 # Fraldas — relatório de 2026-12-21
 
-- Histórico: **1 dia(s)** (2026-12-21 → 2026-12-21) · produtos com preço hoje: **460**
+- Histórico: **1 dia(s)** (2026-12-21 → 2026-12-21) · produtos com preço hoje: **456**
 - Lojas hoje: Americanas, Farmácia Indiana, Pague Menos
 
 > Sinais de compra só a partir de 7 dias de histórico (faltam 6).

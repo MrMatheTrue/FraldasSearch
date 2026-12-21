@@ -1,7 +1,7 @@
 """Coleta diária: busca fraldas em todas as fontes, normaliza e grava data/prices/AAAA-MM-DD.csv.gz.
 Idempotente: rodar 2x no mesmo dia sobrescreve o arquivo do dia. Uso: python collector/collect.py
 """
-import csv, gzip, json, pathlib, re, sys, datetime as dt
+import csv, gzip, io, json, pathlib, re, sys, datetime as dt
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "normalizer")); sys.path.insert(0, str(ROOT / "collector"))
 from parse import parse_title
@@ -49,7 +49,8 @@ def main():
         return 1
     out = ROOT / "data/prices" / f"{today}.csv.gz"
     out.parent.mkdir(parents=True, exist_ok=True)
-    with gzip.open(out, "wt", newline="", encoding="utf-8") as f:
+    with open(out, "wb") as raw, gzip.GzipFile(fileobj=raw, mode="wb", mtime=0) as gz, \
+            io.TextIOWrapper(gz, newline="", encoding="utf-8") as f:  # mtime=0: bytes iguais se os dados forem iguais
         w = csv.writer(f); w.writerow(COLS); w.writerows(all_rows)
     (ROOT / "data/runs").mkdir(parents=True, exist_ok=True)
     (ROOT / "data/runs" / f"{today}.json").write_text(json.dumps(run, ensure_ascii=False, indent=1))
