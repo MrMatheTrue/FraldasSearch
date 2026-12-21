@@ -19,3 +19,12 @@ Cada push do robô diário dispara um novo deploy sozinho.
 
 ## Testes
 `python3 -m pytest tests` · `node --test tests/resolve.test.mjs`
+
+## Deploy pelo GitHub Actions (recomendado)
+A integração Git do Cloudflare não disparou builds nos pushes seguintes ao primeiro. O GitHub Actions publica o site direto (`wrangler deploy`): a cada push em `site/**`/`worker.js`/`lib/**` (`deploy.yml`) e ao fim da coleta diária (`daily.yml`), para o site sempre mostrar os preços do dia.
+
+1. Cloudflare → My Profile → API Tokens → Create Token → modelo **Edit Cloudflare Workers** → Create. Copie o token (aparece uma vez).
+2. Account ID: Cloudflare → Workers & Pages → coluna direita (ou o código na URL `dash.cloudflare.com/<ID>/`).
+3. GitHub → Settings → Secrets and variables → Actions → New secret: `CLOUDFLARE_API_TOKEN` e `CLOUDFLARE_ACCOUNT_ID`.
+4. Actions → "Deploy do site (Cloudflare Workers)" → Run workflow.
+Sem os secrets, `deploy.yml` falha com mensagem clara e a coleta diária apenas pula o deploy.
