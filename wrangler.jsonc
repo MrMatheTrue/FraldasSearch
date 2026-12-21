@@ -1,0 +1,9 @@
+{
+  // Deploy: "npx wrangler deploy" (Workers Builds). O nome precisa ser igual ao do projeto no painel.
+  "name": "fraldassearch",
+  "main": "worker.js",
+  "compatibility_date": "2025-01-01",
+  "assets": { "directory": "./site", "binding": "ASSETS" }
+  // Contagem de cliques (opcional): crie o D1 e descomente, trocando o database_id.
+  // , "d1_databases": [{ "binding": "DB", "database_name": "fraldas-clicks", "database_id": "COLE-O-ID" }]
+}
