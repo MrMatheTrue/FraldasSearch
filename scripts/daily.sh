@@ -23,8 +23,9 @@ fi
 [ "$RC" -eq 0 ] || exit "$RC"
 
 python3 analyze.py
+python3 build_site.py                     # site/data/deals.json → Cloudflare Pages republica no push
 
-git add data reports
+git add data reports site
 if git diff --cached --quiet; then echo "sem mudanças"; exit 0; fi
 git commit -q -m "data: preços de $(date +%F)" \
   -m "Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>" \

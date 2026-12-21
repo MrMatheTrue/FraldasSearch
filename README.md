@@ -13,7 +13,7 @@ Histórico diário de preços de fraldas no Brasil, com preço por unidade, comp
 
 Sinal (precisa de ≥7 dias): **COMPRE** ≈ mínimo dos últimos 90 dias · **BOM** 1º quartil · **ESPERE** ≥10% acima da mediana · NEUTRO.
 Manual: `bash scripts/daily.sh` (ou `python3 collector/collect.py && python3 analyze.py`). Testes: `python3 -m pytest tests`.
-Lojas e APIs: `docs/APIS.md`. Parser de títulos: `normalizer/parse.py` (marcas/linhas em `BRANDS`/`LINES`).
+Site público (Cloudflare Pages): `docs/DEPLOY.md` · afiliados: `docs/AFILIADOS.md` · Lojas e APIs: `docs/APIS.md`. Parser de títulos: `normalizer/parse.py` (marcas/linhas em `BRANDS`/`LINES`).
 
 ---
 ## Trilha opcional: PriceBuddy + Postgres (UI e rastreio por URL)
