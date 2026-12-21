@@ -1,0 +1,44 @@
+name: Autorizar Mercado Livre (uma vez)
+
+on:
+  workflow_dispatch:
+    inputs:
+      code:
+        description: "Valor de code= da URL de retorno (começa com TG-). Expira em minutos: rode logo."
+        required: true
+      redirect_uri:
+        description: "Mesma Redirect URI cadastrada no app"
+        required: true
+        default: "https://localhost/callback"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-prices            # não concorre com a coleta diária (o token rotaciona)
+  cancel-in-progress: false
+
+jobs:
+  authorize:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Trocar o code por token (criptografado em data/ml_token.enc)
+        env:
+          ML_CLIENT_ID: ${{ secrets.ML_CLIENT_ID }}
+          ML_CLIENT_SECRET: ${{ secrets.ML_CLIENT_SECRET }}
+          ML_TOKEN_KEY: ${{ secrets.ML_TOKEN_KEY }}
+          ML_REDIRECT_URI: ${{ inputs.redirect_uri }}
+          ML_CODE: ${{ inputs.code }}
+        run: python tools/ml_authorize.py
+      - name: Publicar o token criptografado
+        run: |
+          git config user.name  "fraldas-bot"
+          git config user.email "fraldas-bot@users.noreply.github.com"
+          git add data/ml_token.enc
+          git commit -m "chore: ML token (encrypted)"
+          git push

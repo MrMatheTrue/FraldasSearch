@@ -24,12 +24,14 @@ https://associados.amazon.com.br/ — exige 3 vendas qualificadas em 180 dias pa
 ## 4. Shopee (opcional, a coleta da Shopee ainda está bloqueada)
 https://affiliate.shopee.com.br/
 
-## 5. Mercado Livre na coleta (API oficial) — `docs/MERCADOLIVRE.md`
-1. Criar app: https://developers.mercadolivre.com.br/ → Criar aplicativo (Redirect URI: `https://localhost/callback`; escopos de leitura + `offline_access`).
-2. Segredos no GitHub (Settings → Secrets and variables → Actions): https://github.com/MrMatheTrue/FraldasSearch/settings/secrets/actions
-   `ML_CLIENT_ID`, `ML_CLIENT_SECRET`, `ML_TOKEN_KEY` (frase longa inventada por você).
-3. Na sua máquina, com essas 3 variáveis + `ML_REDIRECT_URI`: `python tools/ml_authorize.py` → autorizar → gera `data/ml_token.enc` → commit e push.
-4. Rodar o workflow: https://github.com/MrMatheTrue/FraldasSearch/actions (Run workflow). O Mercado Livre deixa de aparecer como "PULADA".
+## 5. Mercado Livre na coleta (API oficial)
+1. Criar app: https://developers.mercadolivre.com.br/ → Minhas aplicações → Criar. Redirect URI: `https://localhost/callback`. Permissões de leitura + `offline_access`.
+2. Secrets no GitHub: https://github.com/MrMatheTrue/FraldasSearch/settings/secrets/actions → `ML_CLIENT_ID` (App ID), `ML_CLIENT_SECRET` (Secret Key), `ML_TOKEN_KEY` (frase longa inventada por você, 20+ caracteres).
+3. No navegador, logado na conta do ML, abra (troque APP_ID):
+   `https://auth.mercadolivre.com.br/authorization?response_type=code&client_id=APP_ID&redirect_uri=https://localhost/callback`
+   Autorize. A página final vai dar erro de conexão — é normal. Copie da barra de endereço o valor depois de `code=` (começa com `TG-`).
+4. NA HORA (o code expira em minutos): https://github.com/MrMatheTrue/FraldasSearch/actions → "Autorizar Mercado Livre (uma vez)" → Run workflow → cole o code.
+5. Rode "Coleta diária de preços" (Run workflow). O Mercado Livre deixa de aparecer como "PULADA".
 
 ## 6. Domínio próprio (opcional)
 Cloudflare: https://dash.cloudflare.com/ → Workers & Pages → `fraldassearch` → **Domains** → Add custom domain.
