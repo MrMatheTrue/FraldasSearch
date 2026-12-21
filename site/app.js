@@ -241,21 +241,21 @@ function card(d, i) {
   info.appendChild(h("h3", null, d.t));
   const ch = h("div", "chips"); ch.appendChild(h("span", "chip", d.s)); if (!isAdult(d)) ch.appendChild(h("span", "chip", KN[d.k] || d.k));
   const sg = signal(d); if (sg) ch.appendChild(sg);
-  if (d.off > 0) ch.appendChild(h("span", "chip", "−" + d.off + "% vs. preço da loja"));
+  if (d.off > 0) ch.appendChild(h("span", "chip", "−" + d.off + "% de desconto"));
   info.appendChild(ch); hd.append(ico, info);
 
   const pr = h("div", "prices"), a = h("div", "pbox"), b = h("div", "pbox main");
   a.append(h("small", null, "Pacote"), h("strong", null, brl(d.p)), h("em", null, d.u + " fraldas"));
-  b.append(h("small", null, "Por fralda"), h("strong", null, unit(d.ppu)), h("em", null, "preço de cada unidade"));
+  b.append(h("small", null, "Por fralda"), h("strong", null, unit(d.ppu)), h("em", null, "valor unitário"));
   pr.append(a, b);
 
   const hi = h("div", "hist");
   const sp = spark(d.h); if (sp) hi.appendChild(sp);
   if (d.n >= 2) hi.appendChild(h("span", null, "Menor já visto: " + unit(d.lo) + " em " + dmy(d.lod).slice(0, 5)));
   else {
-    const pg = h("span", "prog", null, { role: "img", "aria-label": "Histórico: " + d.n + " de 7 dias" });
+    const pg = h("span", "prog", null, { role: "img", "aria-label": "Acompanhando o preço" });
     for (let k = 0; k < 7; k++) pg.appendChild(h("i", k < d.n ? "on" : ""));
-    hi.append(pg, h("span", null, "Montando histórico"));
+    hi.append(pg, h("span", null, "Acompanhando o preço"));
   }
 
   const ft = h("div", "ft"), go = h("a", "btn pop sm");
@@ -281,7 +281,7 @@ function active() { return !!(S.sz || S.kd || S.st || S.good || S.fav || S.q.tri
 function render() {
   view = filtered(); shown = 0;
   const L = $("list"); L.replaceChildren(); L.removeAttribute("aria-busy"); L.classList.remove("swap");
-  $("cnt").textContent = view.length ? view.length + (view.length === 1 ? " oferta" : " ofertas") + (S.aud === "adulto" ? " geriátricas" : " infantis") + " · ordenadas por " + SORTS.find(s => s[0] === S.so)[1].toLowerCase() : "";
+  $("cnt").textContent = view.length ? view.length + (view.length === 1 ? " oferta" : " ofertas") + (S.aud === "adulto" ? " geriátricas" : " infantis") : "";
   $("clr").disabled = !active();
   if (!view.length) {
     const e = h("div", "empty"); e.appendChild(svgUse("i-diaper", "ic", "0 0 64 64")); e.firstChild.setAttribute("style", "width:64px;height:64px;margin:0 auto");
@@ -327,7 +327,7 @@ $("good").addEventListener("click", e => { if (e.currentTarget.disabled) return;
 fetch("/data/deals.json").then(r => { if (!r.ok) throw 0; return r.json(); }).then(j => {
   D = j.deals; M = j.meta;
   $("upd").textContent = "Atualizado em " + dmy(M.updated);
-  $("s-n").textContent = M.n; $("s-s").textContent = M.stores.length; $("s-d").textContent = M.days;
+  $("s-n").textContent = M.n; $("s-s").textContent = M.stores.length;
   favCount();
 
   const tsz = Tabs($("szt"), v => { S.sz = v; render(); });
@@ -364,7 +364,7 @@ fetch("/data/deals.json").then(r => { if (!r.ok) throw 0; return r.json(); }).th
 
   // bom momento: só com histórico suficiente
   const sigs = D.filter(d => d.sig === "COMPRE" || d.sig === "BOM").length;
-  if (!sigs) { const g = $("good"); g.disabled = true; $("goodh").textContent = "libera com 7 dias de histórico (" + Math.min(M.days, 7) + "/7)"; }
+  if (!sigs) { const g = $("good"); g.disabled = true; $("goodh").textContent = "disponível em breve"; }
 
   holdToConfirm($("clr"), 700, () => {
     Object.assign(S, { sz: "", kd: "", st: "", so: "ppu", good: false, fav: false, q: "" });
