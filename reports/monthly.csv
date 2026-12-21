@@ -301,9 +301,7 @@ period,store,product_id,title,size,kind,units,min_price,avg_price,min_ppu,avg_pp
 2026-12,Farmácia Indiana,95528,Fralda Descartável Huggies Máxima Proteção G 32 Unidades,G,descartavel,32,57.89,57.89,1.809,1.809,1
 2026-12,Farmácia Indiana,95529,Fralda Descartável Huggies Máxima Proteção P 48 Unidades,P,descartavel,48,57.89,57.89,1.206,1.206,1
 2026-12,Farmácia Indiana,97460,Fralda Descartável Flock Baby XXG 34 Unidades,XXG,descartavel,34,31.90,31.90,0.938,0.938,1
-2026-12,Pague Menos,100846,Fralda Pampers Confort Sec M 70 Unidades,M,descartavel,70,99.99,99.99,1.428,1.428,1
 2026-12,Pague Menos,100847,Fralda Descartável Pampers Confort Sec Tamanho G 60 Unidades,G,descartavel,60,99.99,99.99,1.666,1.666,1
-2026-12,Pague Menos,122187,Fralda Pampers Premium Care XXXG 52 Unidades,XXXG,descartavel,52,165.99,165.99,3.192,3.192,1
 2026-12,Pague Menos,124583,Kit 10 Fralda Descartável Pampers Supersec Pacotão G - 260 Tiras,G,descartavel,260,851.49,851.49,3.275,3.275,1
 2026-12,Pague Menos,124971,Kit 2x20=40 Fraldas pampers supersec Tamanho (P),P,descartavel,40,154.57,154.57,3.864,3.864,1
 2026-12,Pague Menos,124980,Kit 5 Fraldas Pampers Supersec Pacotão G c/26 - 130 unidades,G,descartavel,130,366.79,366.79,2.821,2.821,1
@@ -324,7 +322,6 @@ period,store,product_id,title,size,kind,units,min_price,avg_price,min_ppu,avg_pp
 2026-12,Pague Menos,146370,Fralda Amorável Premium XG 58 Unidades,XG,descartavel,58,77.99,77.99,1.345,1.345,1
 2026-12,Pague Menos,146412,Fralda Amorável Premium XXG 54 Unidades,XXG,descartavel,54,77.99,77.99,1.444,1.444,1
 2026-12,Pague Menos,146598,Fralda Descartável Huggies Máxima Proteção G 92 Unidades,G,descartavel,92,130.99,130.99,1.424,1.424,1
-2026-12,Pague Menos,149138,Fralda Pampers Confort Sec XG 58 Unidades,XG,descartavel,58,99.99,99.99,1.724,1.724,1
 2026-12,Pague Menos,150689,Fralda-Calça MamyPoko Dia & Noite M 40 Unidades,M,calca,40,63.99,63.99,1.600,1.600,1
 2026-12,Pague Menos,150690,Fralda-Calça MamyPoko Superproteção G 28 Unidades,G,calca,28,39.99,39.99,1.428,1.428,1
 2026-12,Pague Menos,150691,Fralda-Calça MamyPoko Superproteção XG 24 Unidades,XG,calca,24,39.99,39.99,1.666,1.666,1
@@ -429,7 +426,6 @@ period,store,product_id,title,size,kind,units,min_price,avg_price,min_ppu,avg_pp
 2026-12,Pague Menos,52045,Fralda Pampers Premium Care Recém-Nascido RN 36 Unidades,RN,descartavel,36,56.99,56.99,1.583,1.583,1
 2026-12,Pague Menos,52162,Roupa Íntima Descartável Dauf Pants G/EG 16 Unidades,G,calca,16,68.99,68.99,4.312,4.312,1
 2026-12,Pague Menos,52164,Roupa Íntima Descartável Dauf Pants P/M 16 unidades,P,calca,16,68.99,68.99,4.312,4.312,1
-2026-12,Pague Menos,52227,Fralda Pampers Premium Care M 80 Unidades,M,descartavel,80,165.99,165.99,2.075,2.075,1
 2026-12,Pague Menos,52228,Fralda Pampers Premium Care G 68 Unidades,G,descartavel,68,165.99,165.99,2.441,2.441,1
 2026-12,Pague Menos,52229,Fralda Pampers Premium Care XG 60 Unidades,XG,descartavel,60,165.99,165.99,2.767,2.767,1
 2026-12,Pague Menos,52230,Fralda Pampers Premium Care XXG 56 Unidades,XXG,descartavel,56,165.99,165.99,2.964,2.964,1

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Radar de Fraldas — menor preço por unidade, atualizado todo dia</title>
+<meta name="description" content="Compare o preço por fralda nas principais lojas e farmácias do Brasil, com histórico e aviso de bom momento de compra.">
+<style>
+:root{--bg:#f6f8f7;--card:#fff;--ink:#14231d;--mut:#5c6b64;--line:#e2e8e5;--acc:#0b7a5a;--acc2:#e8f5f0;--warn:#b45309;--bad:#9a3412}
+*{box-sizing:border-box}body{margin:0;font:15px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+header{background:var(--acc);color:#fff;padding:22px 16px 18px}header .w,main,footer{max-width:980px;margin:auto}
+h1{margin:0 0 4px;font-size:22px}header p{margin:0;opacity:.9}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 16px}
+.bar .w{max-width:980px;margin:auto;display:flex;flex-wrap:wrap;gap:8px}
+select,input{font:inherit;padding:9px 10px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);min-width:0}
+input[type=search]{flex:1 1 160px}label.ck{display:flex;align-items:center;gap:6px;color:var(--mut);white-space:nowrap}
+main{padding:14px 16px 40px}.cnt{color:var(--mut);margin:4px 0 10px}
+.card{display:grid;grid-template-columns:1fr auto;gap:6px 12px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:10px}
+.t{font-weight:600}.sub{color:var(--mut);font-size:13px}.px{text-align:right}.ppu{font-size:22px;font-weight:700;color:var(--acc)}
+.ppu small{font-size:12px;font-weight:500;color:var(--mut)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:2px}
+.b{font-size:12px;font-weight:700;padding:2px 8px;border-radius:99px;background:var(--acc2);color:var(--acc)}
+.b.esp{background:#fff1e0;color:var(--warn)}.b.col{background:#eef0ef;color:var(--mut)}.b.off{background:#fde8e1;color:var(--bad)}
+.go{display:inline-block;margin-top:6px;background:var(--acc);color:#fff;text-decoration:none;font-weight:600;padding:8px 14px;border-radius:8px}
+svg{display:block}.spark{grid-column:1/-1;display:flex;gap:10px;align-items:center;color:var(--mut);font-size:12px}
+footer{padding:0 16px 40px;color:var(--mut);font-size:13px}footer p{margin:6px 0}
+.empty{padding:30px;text-align:center;color:var(--mut)}
+</style>
+</head>
+<body>
+<header><div class="w"><h1>Radar de Fraldas</h1><p id="sub">Carregando…</p></div></header>
+<div class="bar"><div class="w">
+  <select id="sz" aria-label="Tamanho"></select>
+  <select id="kd" aria-label="Tipo"><option value="">Todos os tipos</option><option value="descartavel">Descartável</option><option value="calca">Calça</option><option value="noturna">Noturna</option></select>
+  <select id="st" aria-label="Loja"></select>
+  <select id="so" aria-label="Ordenar"><option value="ppu">Menor R$/unidade</option><option value="p">Menor preço do pacote</option><option value="off">Maior desconto</option><option value="gap">Melhor vs. histórico</option></select>
+  <input id="q" type="search" placeholder="Buscar marca ou produto" aria-label="Buscar">
+  <label class="ck"><input id="bu" type="checkbox"> só bom momento de compra</label>
+</div></div>
+<main><div class="cnt" id="cnt"></div><div id="list"></div></main>
+<footer>
+  <p><strong>Transparência:</strong> alguns links são de afiliado — se você comprar por eles, podemos receber uma comissão, sem custo extra para você. Isso não altera a ordem nem os preços exibidos.</p>
+  <p>Preços coletados automaticamente uma vez por dia; podem mudar na loja a qualquer momento. Confira o valor final no site da loja antes de comprar. “Desconto” = preço atual vs. preço “de” informado pela loja.</p>
+  <p>Sinal de compra: <b>COMPRE</b> = próximo do menor preço dos últimos 90 dias · <b>BOM</b> = entre os 25% mais baratos · <b>ESPERE</b> = 10% ou mais acima do normal. Só aparece com 7+ dias de histórico.</p>
+</footer>
+<script>
+const $=id=>document.getElementById(id),SZ=["PRE","RN","P","M","G","XG","XXG","XXXG"];
+const KN={descartavel:"Descartável",calca:"Calça",noturna:"Noturna"},brl=n=>n.toLocaleString("pt-BR",{style:"currency",currency:"BRL"});
+let D=[],M={};
+function el(t,c,x){const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function spark(h,n){if(h.length<2)return null;const W=120,H=28,v=h.map(p=>p[1]),a=Math.min(...v),b=Math.max(...v),r=b-a||1,x0=h[0][0],xr=(h[h.length-1][0]-x0)||1;
+ const pts=h.map(p=>((p[0]-x0)/xr*W).toFixed(1)+","+(H-2-(p[1]-a)/r*(H-4)).toFixed(1)).join(" ");
+ const s=document.createElementNS("http://www.w3.org/2000/svg","svg");s.setAttribute("width",W);s.setAttribute("height",H);s.setAttribute("aria-label","histórico de preço por unidade");
+ const l=document.createElementNS(s.namespaceURI,"polyline");l.setAttribute("points",pts);l.setAttribute("fill","none");l.setAttribute("stroke","#0b7a5a");l.setAttribute("stroke-width","2");s.appendChild(l);return s}
+function badge(d){if(d.sig==="COLETANDO")return el("span","b col","coletando histórico");
+ if(d.sig==="COMPRE")return el("span","b","COMPRE · perto do mínimo");if(d.sig==="BOM")return el("span","b","BOM momento");
+ if(d.sig==="ESPERE")return el("span","b esp","ESPERE · acima do normal");return null}
+function render(){
+ const sz=$("sz").value,kd=$("kd").value,st=$("st").value,q=$("q").value.toLowerCase().trim(),bu=$("bu").checked,so=$("so").value;
+ let r=D.filter(d=>(!sz||d.sz===sz)&&(!kd||d.k===kd)&&(!st||d.s===st)&&(!q||d.t.toLowerCase().includes(q))&&(!bu||d.sig==="COMPRE"||d.sig==="BOM"));
+ const key={ppu:d=>d.ppu,p:d=>d.p,off:d=>-d.off,gap:d=>-(d.gap??-999)}[so];r.sort((a,b)=>key(a)-key(b));
+ $("cnt").textContent=r.length+" oferta(s)"+(r.length>150?" — mostrando as 150 melhores":"");
+ const L=$("list");L.replaceChildren();if(!r.length){L.appendChild(el("div","empty","Nenhuma oferta com esses filtros."));return}
+ r.slice(0,150).forEach(d=>{const c=el("div","card"),l=el("div"),p=el("div","px");
+  l.appendChild(el("div","t",d.t));l.appendChild(el("div","sub",d.s+" · "+d.sz+" · "+KN[d.k]+" · "+d.u+" un · pacote "+brl(d.p)));
+  const tg=el("div","tags"),bg=badge(d);if(bg)tg.appendChild(bg);if(d.off>0)tg.appendChild(el("span","b off","−"+d.off+"% vs. preço da loja"));l.appendChild(tg);
+  const ppu=el("div","ppu",brl(d.ppu));ppu.appendChild(el("small"," /un"));p.appendChild(ppu);
+  const a=el("a","go","Ver na loja");a.href="/go?u="+encodeURIComponent(d.url);a.target="_blank";a.rel="sponsored nofollow noopener";p.appendChild(a);
+  c.append(l,p);const sp=spark(d.h);const row=el("div","spark");
+  if(sp){row.appendChild(sp)}row.appendChild(el("span",null,"mín. histórico "+brl(d.lo)+"/un em "+d.lod.split("-").reverse().join("/")+" · "+d.n+" dia(s) de dados"));c.appendChild(row);L.appendChild(c)})}
+fetch("/data/deals.json").then(r=>r.json()).then(j=>{D=j.deals;M=j.meta;
+ $("sub").textContent="Menor preço por fralda em "+M.stores.join(", ")+" · atualizado em "+M.updated.split("-").reverse().join("/")+" · "+M.n+" ofertas";
+ const s=$("sz");s.appendChild(new Option("Todos os tamanhos",""));SZ.filter(z=>D.some(d=>d.sz===z)).forEach(z=>s.appendChild(new Option(z,z)));
+ const t=$("st");t.appendChild(new Option("Todas as lojas",""));M.stores.forEach(z=>t.appendChild(new Option(z,z)));
+ ["sz","kd","st","so","bu"].forEach(i=>$(i).addEventListener("change",render));$("q").addEventListener("input",render);render()})
+ .catch(()=>{$("sub").textContent="Não foi possível carregar os dados agora."});
+</script>
+</body>
+</html>
