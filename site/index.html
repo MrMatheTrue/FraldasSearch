@@ -2,79 +2,101 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Radar de Fraldas — menor preço por unidade, atualizado todo dia</title>
-<meta name="description" content="Compare o preço por fralda nas principais lojas e farmácias do Brasil, com histórico e aviso de bom momento de compra.">
-<style>
-:root{--bg:#f6f8f7;--card:#fff;--ink:#14231d;--mut:#5c6b64;--line:#e2e8e5;--acc:#0b7a5a;--acc2:#e8f5f0;--warn:#b45309;--bad:#9a3412}
-*{box-sizing:border-box}body{margin:0;font:15px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink)}
-header{background:var(--acc);color:#fff;padding:22px 16px 18px}header .w,main,footer{max-width:980px;margin:auto}
-h1{margin:0 0 4px;font-size:22px}header p{margin:0;opacity:.9}
-.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 16px}
-.bar .w{max-width:980px;margin:auto;display:flex;flex-wrap:wrap;gap:8px}
-select,input{font:inherit;padding:9px 10px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);min-width:0}
-input[type=search]{flex:1 1 160px}label.ck{display:flex;align-items:center;gap:6px;color:var(--mut);white-space:nowrap}
-main{padding:14px 16px 40px}.cnt{color:var(--mut);margin:4px 0 10px}
-.card{display:grid;grid-template-columns:1fr auto;gap:6px 12px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:10px}
-.t{font-weight:600}.sub{color:var(--mut);font-size:13px}.px{text-align:right}.ppu{font-size:22px;font-weight:700;color:var(--acc)}
-.ppu small{font-size:12px;font-weight:500;color:var(--mut)}
-.tags{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:2px}
-.b{font-size:12px;font-weight:700;padding:2px 8px;border-radius:99px;background:var(--acc2);color:var(--acc)}
-.b.esp{background:#fff1e0;color:var(--warn)}.b.col{background:#eef0ef;color:var(--mut)}.b.off{background:#fde8e1;color:var(--bad)}
-.go{display:inline-block;margin-top:6px;background:var(--acc);color:#fff;text-decoration:none;font-weight:600;padding:8px 14px;border-radius:8px}
-svg{display:block}.spark{grid-column:1/-1;display:flex;gap:10px;align-items:center;color:var(--mut);font-size:12px}
-footer{padding:0 16px 40px;color:var(--mut);font-size:13px}footer p{margin:6px 0}
-.empty{padding:30px;text-align:center;color:var(--mut)}
-</style>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#FFF8EF">
+<title>Radar de Fraldas — preço por fralda, todo dia</title>
+<meta name="description" content="Compare o preço do pacote e o preço por fralda nas principais lojas e farmácias do Brasil, com histórico e aviso de bom momento de compra.">
+<meta property="og:title" content="Radar de Fraldas — preço por fralda, todo dia">
+<meta property="og:description" content="Pacote e preço por unidade lado a lado, atualizado diariamente.">
+<meta property="og:type" content="website">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/fredoka-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/nunito-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/app.css">
 </head>
 <body>
-<header><div class="w"><h1>Radar de Fraldas</h1><p id="sub">Carregando…</p></div></header>
-<div class="bar"><div class="w">
-  <select id="sz" aria-label="Tamanho"></select>
-  <select id="kd" aria-label="Tipo"><option value="">Todos os tipos</option><option value="descartavel">Descartável</option><option value="calca">Calça</option><option value="noturna">Noturna</option></select>
-  <select id="st" aria-label="Loja"></select>
-  <select id="so" aria-label="Ordenar"><option value="ppu">Menor R$/unidade</option><option value="p">Menor preço do pacote</option><option value="off">Maior desconto</option><option value="gap">Melhor vs. histórico</option></select>
-  <input id="q" type="search" placeholder="Buscar marca ou produto" aria-label="Buscar">
-  <label class="ck"><input id="bu" type="checkbox"> só bom momento de compra</label>
-</div></div>
-<main><div class="cnt" id="cnt"></div><div id="list"></div></main>
-<footer>
-  <p><strong>Transparência:</strong> alguns links são de afiliado — se você comprar por eles, podemos receber uma comissão, sem custo extra para você. Isso não altera a ordem nem os preços exibidos.</p>
-  <p>Preços coletados automaticamente uma vez por dia; podem mudar na loja a qualquer momento. Confira o valor final no site da loja antes de comprar. “Desconto” = preço atual vs. preço “de” informado pela loja.</p>
-  <p>Sinal de compra: <b>COMPRE</b> = próximo do menor preço dos últimos 90 dias · <b>BOM</b> = entre os 25% mais baratos · <b>ESPERE</b> = 10% ou mais acima do normal. Só aparece com 7+ dias de histórico.</p>
-  <p><a href="/privacidade.html">Privacidade e transparência</a></p>
-</footer>
-<script>
-const $=id=>document.getElementById(id),SZ=["PRE","RN","P","M","G","XG","XXG","XXXG"];
-const KN={descartavel:"Descartável",calca:"Calça",noturna:"Noturna"},brl=n=>n.toLocaleString("pt-BR",{style:"currency",currency:"BRL"});
-let D=[],M={};
-function el(t,c,x){const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
-function spark(h,n){if(h.length<2)return null;const W=120,H=28,v=h.map(p=>p[1]),a=Math.min(...v),b=Math.max(...v),r=b-a||1,x0=h[0][0],xr=(h[h.length-1][0]-x0)||1;
- const pts=h.map(p=>((p[0]-x0)/xr*W).toFixed(1)+","+(H-2-(p[1]-a)/r*(H-4)).toFixed(1)).join(" ");
- const s=document.createElementNS("http://www.w3.org/2000/svg","svg");s.setAttribute("width",W);s.setAttribute("height",H);s.setAttribute("aria-label","histórico de preço por unidade");
- const l=document.createElementNS(s.namespaceURI,"polyline");l.setAttribute("points",pts);l.setAttribute("fill","none");l.setAttribute("stroke","#0b7a5a");l.setAttribute("stroke-width","2");s.appendChild(l);return s}
-function badge(d){if(d.sig==="COLETANDO")return el("span","b col","coletando histórico");
- if(d.sig==="COMPRE")return el("span","b","COMPRE · perto do mínimo");if(d.sig==="BOM")return el("span","b","BOM momento");
- if(d.sig==="ESPERE")return el("span","b esp","ESPERE · acima do normal");return null}
-function render(){
- const sz=$("sz").value,kd=$("kd").value,st=$("st").value,q=$("q").value.toLowerCase().trim(),bu=$("bu").checked,so=$("so").value;
- let r=D.filter(d=>(!sz||d.sz===sz)&&(!kd||d.k===kd)&&(!st||d.s===st)&&(!q||d.t.toLowerCase().includes(q))&&(!bu||d.sig==="COMPRE"||d.sig==="BOM"));
- const key={ppu:d=>d.ppu,p:d=>d.p,off:d=>-d.off,gap:d=>-(d.gap??-999)}[so];r.sort((a,b)=>key(a)-key(b));
- $("cnt").textContent=r.length+" oferta(s)"+(r.length>150?" — mostrando as 150 melhores":"");
- const L=$("list");L.replaceChildren();if(!r.length){L.appendChild(el("div","empty","Nenhuma oferta com esses filtros."));return}
- r.slice(0,150).forEach(d=>{const c=el("div","card"),l=el("div"),p=el("div","px");
-  l.appendChild(el("div","t",d.t));l.appendChild(el("div","sub",d.s+" · "+d.sz+" · "+KN[d.k]+" · "+d.u+" un · pacote "+brl(d.p)));
-  const tg=el("div","tags"),bg=badge(d);if(bg)tg.appendChild(bg);if(d.off>0)tg.appendChild(el("span","b off","−"+d.off+"% vs. preço da loja"));l.appendChild(tg);
-  const ppu=el("div","ppu",brl(d.ppu));ppu.appendChild(el("small"," /un"));p.appendChild(ppu);
-  const a=el("a","go","Ver na loja");a.href="/go?u="+encodeURIComponent(d.url);a.target="_blank";a.rel="sponsored nofollow noopener";p.appendChild(a);
-  c.append(l,p);const sp=spark(d.h);const row=el("div","spark");
-  if(sp){row.appendChild(sp)}row.appendChild(el("span",null,"mín. histórico "+brl(d.lo)+"/un em "+d.lod.split("-").reverse().join("/")+" · "+d.n+" dia(s) de dados"));c.appendChild(row);L.appendChild(c)})}
-fetch("/data/deals.json").then(r=>r.json()).then(j=>{D=j.deals;M=j.meta;
- $("sub").textContent="Menor preço por fralda em "+M.stores.join(", ")+" · atualizado em "+M.updated.split("-").reverse().join("/")+" · "+M.n+" ofertas";
- const s=$("sz");s.appendChild(new Option("Todos os tamanhos",""));SZ.filter(z=>D.some(d=>d.sz===z)).forEach(z=>s.appendChild(new Option(z,z)));
- const t=$("st");t.appendChild(new Option("Todas as lojas",""));M.stores.forEach(z=>t.appendChild(new Option(z,z)));
- ["sz","kd","st","so","bu"].forEach(i=>$(i).addEventListener("change",render));$("q").addEventListener("input",render);render()})
- .catch(()=>{$("sub").textContent="Não foi possível carregar os dados agora."});
-</script>
+<!-- símbolos reutilizáveis (ícones no estilo Lucide, licença ISC) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <clipPath id="heart-clip"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></clipPath>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
+    <symbol id="i-chev" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-diaper" viewBox="0 0 64 64"><path d="M8 14h48a3 3 0 0 1 3 3c0 19-10 33-27 33S5 36 5 17a3 3 0 0 1 3-3z" fill="#fff" stroke="#15304A" stroke-width="2.5" stroke-linejoin="round"/><path d="M5 22q27 10 54 0" fill="none" stroke="#15304A" stroke-width="2" opacity=".3"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24">
+      <g clip-path="url(#heart-clip)"><g class="liq"><path class="wave" d="M-24 5Q-18 1 -12 5T0 5T12 5T24 5T36 5T48 5V32H-24Z"/></g></g>
+      <path class="o" d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/>
+    </symbol>
+  </defs>
+</svg>
+
+<header class="top" id="top"><div class="wrap">
+  <a class="brand" href="/" aria-label="Radar de Fraldas — início"><img src="/logo.svg" alt="" width="40" height="40"><span>Radar de <b>Fraldas</b></span></a>
+  <div class="acts">
+    <div class="sx" id="sx" role="search">
+      <button class="icon-btn" id="sbtn" type="button" aria-label="Buscar produto ou marca" aria-expanded="false"><svg class="ic"><use href="#i-search"/></svg></button>
+      <input id="q" type="search" placeholder="Marca ou produto…" aria-label="Buscar produto ou marca" autocomplete="off" enterkeyhint="search">
+    </div>
+    <button class="icon-btn fav-btn" id="favbtn" type="button" aria-pressed="false" aria-label="Mostrar só favoritos"><svg class="hrt" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-heart"/></svg><span id="favn">0</span></button>
+  </div>
+</div></header>
+
+<section class="hero" aria-labelledby="h1"><div class="in">
+  <svg class="art" viewBox="0 0 300 220" aria-hidden="true">
+    <circle cx="210" cy="100" r="84" fill="#BFE1F2"/><circle cx="210" cy="100" r="58" fill="#DCEEF8"/>
+    <g fill="#fff"><ellipse cx="90" cy="60" rx="46" ry="18"/><ellipse cx="122" cy="52" rx="30" ry="18"/><ellipse cx="250" cy="170" rx="40" ry="14"/><ellipse cx="276" cy="162" rx="24" ry="13"/></g>
+    <g fill="#FF7A59"><path d="m60 130 5 10 11 1-8 8 2 11-10-5-10 5 2-11-8-8 11-1z" transform="scale(.8) translate(20 20)"/></g>
+    <g fill="#15304A" opacity=".85"><circle cx="40" cy="30" r="3"/><circle cx="170" cy="20" r="2.5"/><circle cx="280" cy="40" r="3"/></g>
+    <path d="M168 84h84a5 5 0 0 1 5 5c0 34-19 58-47 58s-47-24-47-58a5 5 0 0 1 5-5z" fill="#fff" stroke="#15304A" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M163 100q47 18 94 0" fill="none" stroke="#15304A" stroke-width="4" opacity=".3"/>
+    <circle cx="195" cy="118" r="4" fill="#15304A"/><circle cx="225" cy="118" r="4" fill="#15304A"/><path d="M203 130q7 7 14 0" fill="none" stroke="#15304A" stroke-width="4" stroke-linecap="round"/>
+  </svg>
+  <span class="eyebrow"><i></i><span id="upd">Carregando preços…</span></span>
+  <h1 id="h1">Quanto custa <em>cada fralda</em>?</h1>
+  <p class="lead">Pacote e preço por unidade, lado a lado, em farmácias e lojas do Brasil. Atualizado todo dia, com histórico.</p>
+  <div class="hero-cta">
+    <a class="btn pop" id="cta" href="#ofertas"><span>Ver melhores ofertas</span><svg class="ic arr"><use href="#i-arrow"/></svg></a>
+    <div class="stats" aria-live="polite"><span><b id="s-n">–</b>ofertas</span><span><b id="s-s">–</b>lojas</span><span><b id="s-d">–</b>dias de histórico</span></div>
+  </div>
+</div></section>
+
+<main class="wrap">
+  <div class="sec-h"><div><h2>Menor preço por tamanho</h2><p>Toque em um tamanho para ver as ofertas.</p></div></div>
+  <div class="car" id="car" aria-label="Menor preço por fralda em cada tamanho"></div>
+
+  <div class="sec-h" id="ofertas"><div><h2>Todas as ofertas</h2><p>Compare o pacote e o valor de cada fralda.</p></div></div>
+
+  <div class="sizebar"><div class="tabs" id="szt" role="tablist" aria-label="Tamanho"><span class="tab-pill"></span></div></div>
+
+  <div class="ctrl">
+    <div class="tabs" id="kdt" role="tablist" aria-label="Tipo"><span class="tab-pill"></span></div>
+  </div>
+  <div class="ctrl menus">
+    <button class="mbtn" id="mst" type="button" aria-haspopup="listbox" aria-expanded="false"><span>Todas as lojas</span><svg class="ic"><use href="#i-chev"/></svg></button>
+    <button class="mbtn" id="mso" type="button" aria-haspopup="listbox" aria-expanded="false"><span>Menor por fralda</span><svg class="ic"><use href="#i-chev"/></svg></button>
+  </div>
+  <div class="ctrl row">
+    <button class="tg" id="good" type="button" role="switch" aria-checked="false"><span class="trk"><span class="thm"></span></span><span>Só bom momento de compra<small id="goodh"></small></span></button>
+    <button class="hold" id="clr" type="button" disabled aria-label="Limpar filtros: segure para confirmar"><span>Segure para limpar</span></button>
+  </div>
+
+  <div class="count"><span id="cnt" aria-live="polite">&nbsp;</span></div>
+
+  <div class="list" id="list" aria-busy="true">
+    <article class="card sk" aria-hidden="true"><div class="hd"><div class="ico"></div><div style="flex:1"><div class="bar"></div><div class="bar s" style="margin-top:8px"></div></div></div><div class="prices"><div class="pbox"></div><div class="pbox"></div></div><div class="ft"><div class="heart" style="background:var(--sky-50)"></div><div class="btnsk"></div></div></article>
+    <article class="card sk" aria-hidden="true"><div class="hd"><div class="ico"></div><div style="flex:1"><div class="bar"></div><div class="bar s" style="margin-top:8px"></div></div></div><div class="prices"><div class="pbox"></div><div class="pbox"></div></div><div class="ft"><div class="heart" style="background:var(--sky-50)"></div><div class="btnsk"></div></div></article>
+    <article class="card sk" aria-hidden="true"><div class="hd"><div class="ico"></div><div style="flex:1"><div class="bar"></div><div class="bar s" style="margin-top:8px"></div></div></div><div class="prices"><div class="pbox"></div><div class="pbox"></div></div><div class="ft"><div class="heart" style="background:var(--sky-50)"></div><div class="btnsk"></div></div></article>
+  </div>
+  <div class="more"><button class="btn ghost" id="more" type="button" hidden><span id="morel">Carregar mais ofertas</span><span class="fill"></span><span class="lab-2">Carregando…</span></button></div>
+</main>
+
+<footer><div class="wrap g">
+  <div><h4>Como ler os preços</h4><p><b>Pacote</b> é o valor total do produto na loja. <b>Por fralda</b> é o pacote dividido pela quantidade — a forma justa de comparar embalagens diferentes.</p><p>“Desconto” compara o preço atual com o preço “de” informado pela loja.</p></div>
+  <div><h4>Sinal de compra</h4><p><b>Compre agora</b>: perto do menor preço dos últimos 90 dias. <b>Bom momento</b>: entre os 25% mais baratos. <b>Espere</b>: 10% ou mais acima do normal.</p><p>O sinal só aparece com 7+ dias de histórico.</p></div>
+  <div><h4>Transparência</h4><p>Alguns links são de afiliado: se você comprar por eles, podemos receber uma comissão, sem custo extra para você. Isso não muda a ordem nem os preços.</p><p>Preços coletados 1× por dia; confira o valor final na loja.</p><p><a href="/privacidade.html">Privacidade e transparência</a></p></div>
+</div></footer>
+
+<div class="menu" id="menu" role="listbox" aria-label="Opções"></div>
+<script src="/app.js" defer></script>
 </body>
 </html>
