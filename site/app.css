@@ -62,7 +62,7 @@ svg{display:block}.ic{width:22px;height:22px;fill:none;stroke:currentColor;strok
 .stats{display:flex;gap:14px;flex-wrap:wrap;font:700 14px var(--ff-b);color:var(--ink-2)}
 .stats b{font:600 20px var(--ff-d);color:var(--ink);display:block;line-height:1}
 .art{position:absolute;right:-10px;top:8px;width:min(46vw,300px);opacity:.95;pointer-events:none;z-index:-1}
-@media(max-width:640px){.art{opacity:.4;width:62vw;top:-6px}}
+@media(max-width:640px){.art{display:none}}
 @media(min-width:900px){.hero{margin:14px auto 0;max-width:1096px}.hero .in{padding:56px 52px 48px}.art{width:400px;top:24px;right:30px}}
 
 /* ---------- Botões ---------- */
