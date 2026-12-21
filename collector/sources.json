@@ -1,0 +1,10 @@
+{
+  "exclude_title": "lenço|lenco|pomada|creme|shampoo|xampu|sabonete|geri[aá]tric|adult|incontin|tena |plenitud|bigfral|unissex|absorvente|calcinha|pano|boca|cueiro|bolsa|trocador|toalha|molhad",
+  "include_title": "fralda|pants|calça|calca",
+  "sources": [
+    {"store": "Pague Menos",     "type": "vtex", "base": "https://www.paguemenos.com.br",      "max_items": 1000},
+    {"store": "Extrafarma",      "enabled": false, "note": "catálogo e preços idênticos à Pague Menos (mesmo grupo)", "type": "vtex", "base": "https://www.extrafarma.com.br",      "max_items": 1000},
+    {"store": "Americanas",      "type": "vtex", "base": "https://www.americanas.com.br",      "max_items": 600},
+    {"store": "Farmácia Indiana","type": "vtex", "base": "https://www.farmaciaindiana.com.br", "max_items": 1000}
+  ]
+}

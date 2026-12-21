@@ -1,6 +1,22 @@
 # FraldasSearch
 
-Preço diário de fraldas com ranking por **preço/unidade**.
+Histórico diário de preços de fraldas no Brasil, com preço por unidade, comparativo semanal/mensal e sinal de "bom momento de comprar".
+
+## Pipeline principal (diário, agendado no Claude)
+`scripts/daily.sh` → `collector/collect.py` (busca nas lojas, normaliza) → `data/prices/AAAA-MM-DD.csv.gz` (histórico, 1 arquivo/dia, versionado no git) → `analyze.py` → `reports/`.
+
+| Saída | Conteúdo |
+|---|---|
+| `reports/latest.md` | Melhor R$/unidade por tamanho/tipo, oportunidades de compra, qualidade dos dados |
+| `reports/lowest.csv` | Por produto: preço hoje, **menor preço histórico e a data**, sinal |
+| `reports/weekly.csv`, `monthly.csv` | Mín./média de preço e R$/un por semana e por mês |
+
+Sinal (precisa de ≥7 dias): **COMPRE** ≈ mínimo dos últimos 90 dias · **BOM** 1º quartil · **ESPERE** ≥10% acima da mediana · NEUTRO.
+Manual: `bash scripts/daily.sh` (ou `python3 collector/collect.py && python3 analyze.py`). Testes: `python3 -m pytest tests`.
+Lojas e APIs: `docs/APIS.md`. Parser de títulos: `normalizer/parse.py` (marcas/linhas em `BRANDS`/`LINES`).
+
+---
+## Trilha opcional: PriceBuddy + Postgres (UI e rastreio por URL)
 Coleta: [PriceBuddy](https://github.com/jez500/pricebuddy) · Catálogo: PostgreSQL · Normalização: `normalizer/`.
 
 ## Subir (ordem)

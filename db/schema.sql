@@ -10,7 +10,7 @@ CREATE TABLE IF NOT EXISTS product (
   title       TEXT NOT NULL,
   brand       TEXT,                           -- NULL = não identificada
   line        TEXT,                           -- ex.: Confort Sec, Supreme Care
-  size        TEXT CHECK (size IN ('RN','P','M','G','XG','XXG','XXXG')),
+  size        TEXT CHECK (size IN ('PRE','RN','P','M','G','XG','XXG','XXXG')),
   kind        TEXT NOT NULL DEFAULT 'descartavel'
               CHECK (kind IN ('descartavel','calca','noturna')),
   units       INT  CHECK (units > 0),         -- fraldas no pacote; NULL = não identificado

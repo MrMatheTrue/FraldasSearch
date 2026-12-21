@@ -1,0 +1,41 @@
+"""Coleta via API pública de catálogo VTEX (sem login). Uma fonte falhar não derruba as outras."""
+import json, time, urllib.request, urllib.error
+
+UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/124 Safari/537.36"
+PAGE = 50
+
+def _get(url, retries=3):
+    for i in range(retries):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json"})
+            with urllib.request.urlopen(req, timeout=40) as r:
+                return json.loads(r.read().decode("utf-8", "replace") or "[]")
+        except (urllib.error.URLError, TimeoutError, ValueError) as e:
+            if i == retries - 1:
+                raise RuntimeError(f"{url}: {e}")
+            time.sleep(2 * (i + 1))
+
+def best_offer(product):
+    """Melhor oferta disponível do 1º SKU (menor preço). Retorna (price, list_price, available)."""
+    offers = []
+    for item in product.get("items", [])[:1]:
+        for s in item.get("sellers", []):
+            o = s.get("commertialOffer", {})
+            if o.get("Price"):
+                offers.append((o["Price"], o.get("ListPrice") or o["Price"],
+                               bool(o.get("IsAvailable")) and (o.get("AvailableQuantity") or 0) > 0))
+    avail = [o for o in offers if o[2]]
+    pool = avail or offers
+    return min(pool) if pool else None
+
+def fetch(base, query="fralda", max_items=1000, pause=0.6):
+    """Gera produtos brutos da busca, paginando de 50 em 50 até esvaziar ou atingir max_items."""
+    for start in range(0, max_items, PAGE):
+        url = f"{base}/api/catalog_system/pub/products/search?ft={query}&_from={start}&_to={start + PAGE - 1}"
+        page = _get(url)
+        if not page:
+            return
+        yield from page
+        if len(page) < PAGE:
+            return
+        time.sleep(pause)

@@ -14,15 +14,18 @@ LINES = [
     "Supreme Care", "Confort Sec", "Total Comfort", "Tripla Proteção", "Premium Care",
     "Ultra Sec", "Galinha Pintadinha", "Pants", "Premium",
 ]
+SIZE_ALIAS = {"EG": "XG", "EXG": "XG", "EEG": "XXG"}  # extra grande (EG) = XG
 SIZE_WORDS = [  # (regex, tamanho) — mais longos primeiro
-    (r"rec[eé]m[\s-]*nascido", "RN"),
-    (r"(?:tam(?:anho)?\.?\s*)(xxxg|xxg|xg|rn|p|m|g)\b", None),  # captura grupo 1
-    (r"(?<![A-Za-z])(XXXG|XXG|XG|RN|P|M|G)(?![A-Za-z])", None),  # token em maiúsculas
+    (r"prematur[oa]", "PRE"),
+    (r"rec[eé]m[\s-]*nascido|\brn\b", "RN"),
+    (r"(?:tam(?:anho)?\.?\s*)(xxxg|xxg|xg|eeg|exg|eg|rn|p|m|g)\b", None),  # captura grupo 1
+    (r"(?<!\w)(XXXG|XXG|XG|EEG|EXG|EG|RN|P|M|G)(?!\w)", None),  # token em maiúsculas
 ]
 UNITS = [
     (r"(\d+)\s*[x×]\s*(\d+)\s*(?:un|und|unid|unidades?|tiras?|fraldas?)?", "mult"),
     (r"(\d+)\s*(?:un|und|unid|unidades?|tiras?|fraldas?)\b", "one"),
     (r"(?:c/|com|contendo|pacote\s+com)\s*(\d+)\b", "one"),
+    (r"\b[A-Z]{1,3}/(\d{2,3})\b", "one"),  # "M/68"
 ]
 
 @dataclass
@@ -35,10 +38,11 @@ class Parsed:
 
 def _size(t: str) -> Optional[str]:
     for rx, fixed in SIZE_WORDS:
-        flags = 0 if rx.startswith("(?<!") else re.I
+        flags = 0 if rx.startswith("(?<!") else re.I  # token em maiúsculas é case-sensitive
         m = re.search(rx, t, flags)
         if m:
-            return fixed or m.group(1).upper()
+            val = fixed or m.group(1).upper()
+            return SIZE_ALIAS.get(val, val)
     return None
 
 def _units(t: str) -> Optional[int]:

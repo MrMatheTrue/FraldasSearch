@@ -1,0 +1,17 @@
+{
+ "date": "2026-12-21",
+ "stores": {
+  "Pague Menos": {
+   "ok": true,
+   "products": 295
+  },
+  "Americanas": {
+   "ok": true,
+   "products": 83
+  },
+  "Farmácia Indiana": {
+   "ok": true,
+   "products": 281
+  }
+ }
+}
