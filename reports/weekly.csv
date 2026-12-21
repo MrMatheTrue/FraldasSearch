@@ -82,7 +82,6 @@ period,store,product_id,title,size,kind,units,min_price,avg_price,min_ppu,avg_pp
 2026-W52,Farmácia Indiana,113172,Fralda Roupinha Proteção Acolchoada Pants Huggies G 30 Unidades,G,calca,30,59.79,59.79,1.993,1.993,1
 2026-W52,Farmácia Indiana,113173,Fralda Roupinha Proteção Acolchoada Pants Huggies XG 24 Unidades,XG,calca,24,59.79,59.79,2.491,2.491,1
 2026-W52,Farmácia Indiana,113174,Fralda Huggies Roupinha Proteção Acolchoada Pants XXG 24 Unidades,XXG,calca,24,59.79,59.79,2.491,2.491,1
-2026-W52,Farmácia Indiana,113175,Fralda Pants Roupinha Huggies Proteção Acolchoada G - 60 Un,G,calca,60,112.49,112.49,1.875,1.875,1
 2026-W52,Farmácia Indiana,113176,Fralda Huggies Proteção Acolchoada Pants XG 48 Unidades,XG,calca,48,112.49,112.49,2.344,2.344,1
 2026-W52,Farmácia Indiana,113950,Fralda Pampers Recém Nascido Premium Care RN 36 Unidades,RN,descartavel,36,55.90,55.90,1.553,1.553,1
 2026-W52,Farmácia Indiana,113953,Fralda Descartável Pampers Premium Care P 40 Unidades,P,descartavel,40,68.89,68.89,1.722,1.722,1
@@ -90,35 +89,24 @@ period,store,product_id,title,size,kind,units,min_price,avg_price,min_ppu,avg_pp
 2026-W52,Farmácia Indiana,131008,Fralda Descartavel Kind Baby Xxg 38 Unidades,,descartavel,38,32.87,32.87,0.865,0.865,1
 2026-W52,Farmácia Indiana,139272,Fralda Calça Dia e Noite Mamypoko P 46 Unidades,P,calca,46,59.90,59.90,1.302,1.302,1
 2026-W52,Farmácia Indiana,142168,Fralda Calça Mamypoko Dia e Noite Mamypoko G 30 Unidades,G,calca,30,59.90,59.90,1.997,1.997,1
-2026-W52,Farmácia Indiana,142169,Fralda Calça Mamypoko Dia e Noite M 34 Unidades,M,calca,34,59.90,59.90,1.762,1.762,1
 2026-W52,Farmácia Indiana,142171,Fralda Mamypoko Dia e Noite Calça XG 26 Unidades,XG,calca,26,59.90,59.90,2.304,2.304,1
-2026-W52,Farmácia Indiana,142213,Fralda Calça Mamypoko Dia e Noite XXG  22 Unidades,XXG,calca,22,59.90,59.90,2.723,2.723,1
-2026-W52,Farmácia Indiana,143167,"Fralda Roupinha Proteção Acolchoada Pants Huggies M (5,5–9,5 kg) 72 Unidades",M,calca,72,112.49,112.49,1.562,1.562,1
 2026-W52,Farmácia Indiana,143168,Fralda Huggies Roupinha Proteção Acolchoada Pants XXG 48 Unidades,XXG,calca,48,112.49,112.49,2.344,2.344,1
 2026-W52,Farmácia Indiana,145187,Fralda Pampers Splashers P/M 6–10 kg 12 Unidades,P,descartavel,12,38.90,38.90,3.242,3.242,1
 2026-W52,Farmácia Indiana,145194,Fralda Splashers Pampers M/G (9–15 kg) 11 Unidades,M,descartavel,11,38.90,38.90,3.536,3.536,1
 2026-W52,Farmácia Indiana,145196,Fralda Pampers Splashers XG 10 Unidades,XG,descartavel,10,38.90,38.90,3.890,3.890,1
-2026-W52,Farmácia Indiana,145412,Fralda Huggies Little Swimmers Praia e Piscina P/M 11 Unidades,P,descartavel,11,38.69,38.69,3.517,3.517,1
 2026-W52,Farmácia Indiana,148437,Fralda Calça Descartável Mamypoko Cuidado Real M 68 Unidades,M,calca,68,128.89,128.89,1.895,1.895,1
 2026-W52,Farmácia Indiana,148439,Fralda Descartável Mamypoko Calça Cuidado Real G 60 Unidades,G,calca,60,128.89,128.89,2.148,2.148,1
 2026-W52,Farmácia Indiana,148441,Fralda Calça Descartável Mamypoko Cuidado Real XG 56 Unidades,XG,calca,56,128.89,128.89,2.302,2.302,1
-2026-W52,Farmácia Indiana,148443,Fralda Calça Descartável Mamypoko Cuidado Real XXG 15-26 kg 44 Unidades,XXG,calca,44,128.89,128.89,2.929,2.929,1
 2026-W52,Farmácia Indiana,150095,Fralda Calça Qualifral Premium EG 7 Unidades,XG,calca,7,30.99,30.99,4.427,4.427,1
 2026-W52,Farmácia Indiana,152429,Fralda Personal Baby Protect & Sec XXG 50 Unidades,XXG,descartavel,50,56.99,56.99,1.140,1.140,1
 2026-W52,Farmácia Indiana,152435,Fralda Personal Baby Protect & Sec Personal G 60 Unidades,G,descartavel,60,56.99,56.99,0.950,0.950,1
-2026-W52,Farmácia Indiana,152437,Fralda Personal Baby Protect & Sec Personal M 70 Unidades,M,descartavel,70,56.99,56.99,0.814,0.814,1
-2026-W52,Farmácia Indiana,156643,Fralda Descartável Turma da Mônica Baby Mega XXG 36 Unidades,XXG,descartavel,36,42.99,42.99,1.194,1.194,1
-2026-W52,Farmácia Indiana,156646,Fralda Descartável Turma da Mônica Baby Mega P 62 Unidades,P,descartavel,62,42.99,42.99,0.693,0.693,1
 2026-W52,Farmácia Indiana,156649,Fralda Descartável Turma da Mônica Baby Mega G (7–11 kg) 44 Unidades,G,descartavel,44,42.99,42.99,0.977,0.977,1
 2026-W52,Farmácia Indiana,156651,Fralda Descartável Baby Mega Turma da Mônica M 50 Unidades,M,descartavel,50,42.99,42.99,0.860,0.860,1
 2026-W52,Farmácia Indiana,156652,Fralda Descartável Turma da Mônica Baby Mega XG 42 Unidades,XG,descartavel,42,42.99,42.99,1.024,1.024,1
 2026-W52,Farmácia Indiana,158298,Fralda Descartável Pampers Premium Care M 80 Unidades,M,descartavel,80,160.39,160.39,2.005,2.005,1
-2026-W52,Farmácia Indiana,158301,Fralda Descartável Pampers Premium Care G 68 Unidades,G,descartavel,68,160.39,160.39,2.359,2.359,1
 2026-W52,Farmácia Indiana,158304,Fralda Descartável Pampers Premium Care XG 60 Unidades,XG,descartavel,60,160.39,160.39,2.673,2.673,1
 2026-W52,Farmácia Indiana,158305,Fralda Descartável Pampers Premium Care XXG 56 Unidades,XXG,descartavel,56,160.39,160.39,2.864,2.864,1
-2026-W52,Farmácia Indiana,158309,Fralda Descartável Pampers Premium Care Pants M (6–10 kg) 78 Unidades,M,calca,78,127.79,127.79,1.638,1.638,1
 2026-W52,Farmácia Indiana,158313,Fralda Descartável Pampers Premium Care Pants G 68 Unidades,G,calca,68,127.79,127.79,1.879,1.879,1
-2026-W52,Farmácia Indiana,158319,Fralda Descartável Pampers Premium Care Pants XG 64 Unidades,XG,calca,64,127.79,127.79,1.997,1.997,1
 2026-W52,Farmácia Indiana,158321,Fralda Descartável Pampers Premium Care Pants XXG 60 Unidades,XXG,calca,60,127.79,127.79,2.130,2.130,1
 2026-W52,Farmácia Indiana,158322,Fralda Descartável Pampers Ajuste Total Top M 84 Unidades,M,descartavel,84,145.90,145.90,1.737,1.737,1
 2026-W52,Farmácia Indiana,158323,Fralda Descartável Pampers Ajuste Total G 72 Unidades,G,descartavel,72,145.90,145.90,2.026,2.026,1
@@ -130,25 +118,19 @@ period,store,product_id,title,size,kind,units,min_price,avg_price,min_ppu,avg_pp
 2026-W52,Farmácia Indiana,158972,Fralda Calça Flock Baby G 30 Unidades,G,calca,30,46.90,46.90,1.563,1.563,1
 2026-W52,Farmácia Indiana,158973,Fralda Flock Baby Calça XG 24 Unidades,XG,calca,24,46.90,46.90,1.954,1.954,1
 2026-W52,Farmácia Indiana,158974,Fralda Calça Flock Baby XXG 24 Unidades,XXG,calca,24,46.90,46.90,1.954,1.954,1
-2026-W52,Farmácia Indiana,159406,Fralda Descartável Ultrasec Galinha Pintadinha Babysec P 42 Unidades,P,descartavel,42,37.39,37.39,0.890,0.890,1
 2026-W52,Farmácia Indiana,159409,Fralda Descartável Babysec Ultrasec Galinha Pintadinha M 38 Unidades,M,descartavel,38,37.39,37.39,0.984,0.984,1
-2026-W52,Farmácia Indiana,159411,"Fralda Descartável Babysec Ultrasec G (8,5–12 kg) 32 Unidades",G,descartavel,32,37.39,37.39,1.168,1.168,1
 2026-W52,Farmácia Indiana,159414,Fralda Descartável Babysec Ultrasec Galinha Pintadinha XG 30 Unidades,XG,descartavel,30,37.39,37.39,1.246,1.246,1
 2026-W52,Farmácia Indiana,159415,Fralda Descartável Babysec Ultrasec Galinha Pintadinha XXG (acima de 18 kg) 28 Unidades,XXG,descartavel,28,37.39,37.39,1.335,1.335,1
-2026-W52,Farmácia Indiana,160921,Fralda Descartável Babysec Ultrasec Hiper Galinha Pintadinha M 68 Unidades,M,descartavel,68,64.99,64.99,0.956,0.956,1
 2026-W52,Farmácia Indiana,160925,Fralda Babysec Ultrasec Hiper XG 56 Unidades,XG,descartavel,56,64.99,64.99,1.161,1.161,1
 2026-W52,Farmácia Indiana,160943,Fralda Babysec Ultrasec Hiper G 60 Unidades,G,descartavel,60,64.99,64.99,1.083,1.083,1
 2026-W52,Farmácia Indiana,166081,Fralda Personal Baby Protect & Sec Personal XG 50 Unidades,XG,descartavel,50,56.99,56.99,1.140,1.140,1
-2026-W52,Farmácia Indiana,166155,Fralda Personal Baby Protect & Sec P 44 Unidades,P,descartavel,44,28.59,28.59,0.650,0.650,1
 2026-W52,Farmácia Indiana,166158,"Fralda Protect & Sec Personal M 5–9,5 kg 40 Unidades",M,descartavel,40,28.59,28.59,0.715,0.715,1
 2026-W52,Farmácia Indiana,166160,Fralda Personal Baby Protect & Sec Personal G 34 Unidades,G,descartavel,34,28.59,28.59,0.841,0.841,1
 2026-W52,Farmácia Indiana,166161,"Fralda Personal Baby Protect & Sec Personal XG (11,5–15 kg) 28 Unidades",XG,descartavel,28,28.59,28.59,1.021,1.021,1
-2026-W52,Farmácia Indiana,166163,Fralda Personal Baby Protect & Sec XXG 28 Unidades,XXG,descartavel,28,28.59,28.59,1.021,1.021,1
 2026-W52,Farmácia Indiana,169277,Fralda Huggies Little Swimmers G/XG 10 Unidades,G,descartavel,10,38.69,38.69,3.869,3.869,1
 2026-W52,Farmácia Indiana,169626,Fralda Pampers Pants Ajuste Total Max G (9-13kg) 94 Unidades,G,calca,94,119.90,119.90,1.276,1.276,1
 2026-W52,Farmácia Indiana,170828,Fralda Descartável Huggies Máxima Proteção M 72 Unidades,M,descartavel,72,101.79,101.79,1.414,1.414,1
 2026-W52,Farmácia Indiana,170832,Fralda Descartável Huggies Máxima Proteção G 66 Unidades,G,descartavel,66,101.79,101.79,1.542,1.542,1
-2026-W52,Farmácia Indiana,170833,Fralda Descartável Huggies Máxima Proteção XG 58 Unidades,XG,descartavel,58,101.79,101.79,1.755,1.755,1
 2026-W52,Farmácia Indiana,170834,Fralda Descartável Huggies Máxima Proteção XXG 58 Unidades,XXG,descartavel,58,101.79,101.79,1.755,1.755,1
 2026-W52,Farmácia Indiana,171808,Fralda Babysec Ultrasec Hiper Galinha Pintadinha XXG 48 Unidades,XXG,descartavel,48,64.99,64.99,1.354,1.354,1
 2026-W52,Farmácia Indiana,172350,Fralda Premium Mega Babysec Tamanho P 34 Unidades,P,descartavel,34,36.90,36.90,1.085,1.085,1
@@ -158,19 +140,15 @@ period,store,product_id,title,size,kind,units,min_price,avg_price,min_ppu,avg_pp
 2026-W52,Farmácia Indiana,172361,Fralda Babysec Premium Mega Tamanho XG 11-14 kg 24 Unidades,XG,descartavel,24,36.90,36.90,1.537,1.537,1
 2026-W52,Farmácia Indiana,172362,"Fralda Premium Shortinho Babysec M (5–9,5 kg) 30 Unidades",M,descartavel,30,43.79,43.79,1.460,1.460,1
 2026-W52,Farmácia Indiana,172364,Fralda Babysec Premium Shortinho Mega G 24 Unidades,G,descartavel,24,43.79,43.79,1.825,1.825,1
-2026-W52,Farmácia Indiana,173001,Fralda Descartável Huggies Pants Natural Care Roupinha G 60 Unidades,G,calca,60,114.89,114.89,1.915,1.915,1
 2026-W52,Farmácia Indiana,173002,Fralda Descartável Huggies Pants Natural Care Roupinha XG 56 Unidades,XG,calca,56,114.89,114.89,2.052,2.052,1
 2026-W52,Farmácia Indiana,173003,Fralda Descartável Huggies Pants Natural Care Roupinha Hiper XXG 52 Unidades,XXG,calca,52,114.89,114.89,2.209,2.209,1
 2026-W52,Farmácia Indiana,174297,Fralda Descartável Personal Baby Total Protect Pants M 52 Unidades,M,calca,52,59.89,59.89,1.152,1.152,1
 2026-W52,Farmácia Indiana,174300,Fralda Personal Baby Total Protect Pants Personal G 44 Unidades,G,calca,44,59.89,59.89,1.361,1.361,1
 2026-W52,Farmácia Indiana,174302,Fralda Personal Baby Total Protect Pants XG 40 Unidades,XG,calca,40,59.89,59.89,1.497,1.497,1
 2026-W52,Farmácia Indiana,174312,Fralda Total Protect Pants Personal Super XXG 36 Unidades,XXG,calca,36,59.89,59.89,1.664,1.664,1
-2026-W52,Farmácia Indiana,176205,Fralda Descartável Flock Baby Shortinho M 72 Unidades,M,descartavel,72,59.99,59.99,0.833,0.833,1
 2026-W52,Farmácia Indiana,176206,Fralda Descartável Shortinho Flock Baby G 60 Unidades,G,descartavel,60,59.99,59.99,1.000,1.000,1
 2026-W52,Farmácia Indiana,176207,Fralda Descartável Flock Baby Shortinho XG 48 Unidades,XG,descartavel,48,59.99,59.99,1.250,1.250,1
-2026-W52,Farmácia Indiana,176208,Fralda Descartável Flock Baby Shortinho XXG 48 Unidades,XXG,descartavel,48,59.99,59.99,1.250,1.250,1
 2026-W52,Farmácia Indiana,177237,Fralda Descartável Personal Baby Premium Protection 3D Mega P 40 Unidades,P,descartavel,40,38.89,38.89,0.972,0.972,1
-2026-W52,Farmácia Indiana,177241,Fralda Descartável Personal Baby Premium Protection 3D Mega M 34 Unidades,M,descartavel,34,38.89,38.89,1.144,1.144,1
 2026-W52,Farmácia Indiana,177243,Fralda Descartável Personal Baby Premium Protection 3D Mega XG 26 Unidades,XG,descartavel,26,38.89,38.89,1.496,1.496,1
 2026-W52,Farmácia Indiana,177245,Fralda Descartável Personal Premium Protection 3D Mega G 30 Unidades,G,descartavel,30,38.89,38.89,1.296,1.296,1
 2026-W52,Farmácia Indiana,180701,Fralda Supersequinha Pampers M (6–10 kg) 90 Unidades,M,descartavel,90,108.99,108.99,1.211,1.211,1
@@ -179,8 +157,6 @@ period,store,product_id,title,size,kind,units,min_price,avg_price,min_ppu,avg_pp
 2026-W52,Farmácia Indiana,180727,Fralda Descartável Pampers Confort Sec Super M (6–10kg) 70 Unidades,M,descartavel,70,92.29,92.29,1.318,1.318,1
 2026-W52,Farmácia Indiana,180733,Fralda Descartável Pampers Confort Sec Super G 60 Unidades,G,descartavel,60,92.29,92.29,1.538,1.538,1
 2026-W52,Farmácia Indiana,180738,Fralda Descartável Pampers Confort Sec XXXG 44 Unidades,XXXG,descartavel,44,92.29,92.29,2.098,2.098,1
-2026-W52,Farmácia Indiana,180739,Fralda Descartável Pampers Confort Sec XXXG 74 Unidades,XXXG,descartavel,74,119.90,119.90,1.620,1.620,1
-2026-W52,Farmácia Indiana,180743,Fralda Descartável Pampers Premium Care XXXG 52 Unidades,XXXG,descartavel,52,160.39,160.39,3.084,3.084,1
 2026-W52,Farmácia Indiana,185415,Fralda Babysec Hiper Shortinho Premium G 48 Unidades,G,descartavel,48,79.90,79.90,1.665,1.665,1
 2026-W52,Farmácia Indiana,185418,Fralda Premium Hiper Babysec M 68 Unidades,M,descartavel,68,76.89,76.89,1.131,1.131,1
 2026-W52,Farmácia Indiana,185419,Fralda Babysec Hiper Premium G 60 Unidades,G,descartavel,60,76.89,76.89,1.282,1.282,1
@@ -191,20 +167,13 @@ period,store,product_id,title,size,kind,units,min_price,avg_price,min_ppu,avg_pp
 2026-W52,Farmácia Indiana,185921,Fralda Descartável Flock Baby Ultra Absorção G 42 Unidades,G,descartavel,42,36.99,36.99,0.881,0.881,1
 2026-W52,Farmácia Indiana,185928,Fralda Descartável Flock Baby Ultra Absorção XG 34 Unidades,XG,descartavel,34,36.99,36.99,1.088,1.088,1
 2026-W52,Farmácia Indiana,185930,Fralda Descartável Flock Baby Ultra Absorção XXG 32 Unidades,XXG,descartavel,32,36.99,36.99,1.156,1.156,1
-2026-W52,Farmácia Indiana,189003,Fralda Pampers Confort Sec Super XG 58 Unidades,XG,descartavel,58,92.29,92.29,1.591,1.591,1
 2026-W52,Farmácia Indiana,189037,Fralda Pampers Pants Ajuste Total XXXG 54 Unidades,XXXG,calca,54,145.90,145.90,2.702,2.702,1
 2026-W52,Farmácia Indiana,189046,Fralda Pampers Premium Care Pants XXXG 54 unidades,XXXG,calca,54,127.79,127.79,2.366,2.366,1
-2026-W52,Farmácia Indiana,189234,Fralda Descartável Huggies Máxima Proteção XXXG 42 Unidades,XXXG,descartavel,42,101.79,101.79,2.424,2.424,1
-2026-W52,Farmácia Indiana,189238,Fralda Descartável Huggies Máxima Proteção Tamanho G 92 Unidades,G,descartavel,92,114.29,114.29,1.242,1.242,1
 2026-W52,Farmácia Indiana,189242,Fralda Descartável Huggies Máxima Proteção M 104 Unidades,M,descartavel,104,114.29,114.29,1.099,1.099,1
 2026-W52,Farmácia Indiana,189244,Fralda Descartável Huggies Máxima Proteção Tamanho XG 82 Unidades,XG,descartavel,82,114.29,114.29,1.394,1.394,1
 2026-W52,Farmácia Indiana,189245,Fralda Descartável Máxima Proteção Huggies XXG 80 Unidades,XXG,descartavel,80,114.29,114.29,1.429,1.429,1
 2026-W52,Farmácia Indiana,189247,Fralda Huggies Máxima Proteção XXXG 70 unidades,XXXG,descartavel,70,114.29,114.29,1.633,1.633,1
-2026-W52,Farmácia Indiana,189249,Fralda Huggies Roupinha Proteção Acolchoada Pants G 88 Unidades,G,calca,88,134.59,134.59,1.529,1.529,1
-2026-W52,Farmácia Indiana,189250,Fralda Huggies Roupinha Proteção Acolchoada Pants M 100 Unidades,M,calca,100,134.59,134.59,1.346,1.346,1
-2026-W52,Farmácia Indiana,189253,Fralda Huggies Roupinha Proteção Acolchoada Pants XG 80 Unidades,XG,calca,80,134.59,134.59,1.682,1.682,1
 2026-W52,Farmácia Indiana,189255,Fralda Huggies Roupinha Proteção Acolchoada Pants XXG 72 Unidades,XXG,calca,72,134.59,134.59,1.869,1.869,1
-2026-W52,Farmácia Indiana,189930,Fralda Descartável Mamypoko Calça Superproteção G 28 Unidades,G,calca,28,39.89,39.89,1.425,1.425,1
 2026-W52,Farmácia Indiana,189940,Fralda Descartável Mamypoko Calça Superproteção XG 24 Unidades,XG,calca,24,39.89,39.89,1.662,1.662,1
 2026-W52,Farmácia Indiana,189945,Fralda Descartável Mamypoko Calça Superproteção XXG 22 Unidades,XXG,calca,22,39.89,39.89,1.813,1.813,1
 2026-W52,Farmácia Indiana,190810,Fralda Babysec Premium Shortinho Mega XG 22 Unidades,XG,descartavel,22,43.79,43.79,1.990,1.990,1
@@ -223,20 +192,16 @@ period,store,product_id,title,size,kind,units,min_price,avg_price,min_ppu,avg_pp
 2026-W52,Farmácia Indiana,194563,Fralda Descartável UltraSec Shortinho Babysec M 26 Unidades,M,descartavel,26,29.89,29.89,1.150,1.150,1
 2026-W52,Farmácia Indiana,194564,Fralda Descartável Babysec UltraSec Shortinho Mega Tamanho G 22 Unidades,G,descartavel,22,29.89,29.89,1.359,1.359,1
 2026-W52,Farmácia Indiana,194565,Fralda Descartável Babysec Ultrasec Shortinho Mega XXXG 16 Unidades,XXXG,descartavel,16,29.89,29.89,1.868,1.868,1
-2026-W52,Farmácia Indiana,194566,Fralda Descartável UltraSec Shortinho Mega Babysec XG 20 Unidades,XG,descartavel,20,29.89,29.89,1.494,1.494,1
 2026-W52,Farmácia Indiana,194567,Fralda Descartável Babysec UltraSec Shortinho Mega XXG 20 Unidades,XXG,descartavel,20,29.89,29.89,1.494,1.494,1
 2026-W52,Farmácia Indiana,194859,Huggies Fralda Descartável Premium Natural Care Hipoalergênica M - 78 UN,M,descartavel,78,124.89,124.89,1.601,1.601,1
 2026-W52,Farmácia Indiana,194860,Huggies Fralda Descartável Premium Natural Care Hipoalergênica G - 66 UN,G,descartavel,66,124.89,124.89,1.892,1.892,1
 2026-W52,Farmácia Indiana,195567,Fralda Descartável Babysec Ultrasec Hiper Galinha Pintadinha P 72 Unidades,P,descartavel,72,64.99,64.99,0.903,0.903,1
 2026-W52,Farmácia Indiana,195667,Fralda Descartável Sempre Sequinha Mega Flock Baby P 42 Unidades,P,descartavel,42,28.99,28.99,0.690,0.690,1
-2026-W52,Farmácia Indiana,195668,Fralda Descartável Flock Baby Sempre Sequinha Mega M 38 Unidades,M,descartavel,38,28.99,28.99,0.763,0.763,1
 2026-W52,Farmácia Indiana,195669,Fralda Descartável Flock Baby Sempre Sequinha Mega G 32 Unidades,G,descartavel,32,28.99,28.99,0.906,0.906,1
 2026-W52,Farmácia Indiana,195670,Fralda Descartável Flock Baby Sempre Sequinha Mega XG 30 Unidades,XG,descartavel,30,28.99,28.99,0.966,0.966,1
 2026-W52,Farmácia Indiana,195671,Fralda Descartável Flock Baby Sempre Sequinha Mega XXG 28 Unidades,XXG,descartavel,28,28.99,28.99,1.035,1.035,1
 2026-W52,Farmácia Indiana,195672,Fralda Descartável Flock Baby Sempre Sequinha Hiper P 76 Unidades,P,descartavel,76,65.90,65.90,0.867,0.867,1
 2026-W52,Farmácia Indiana,195673,Fralda Descartável Flock Baby Sempre Sequinha Hiper M 72 Unidades,M,descartavel,72,65.90,65.90,0.915,0.915,1
-2026-W52,Farmácia Indiana,195674,Fralda Descartável Flock Baby Sempre Sequinha Hiper G 64 Unidades,G,descartavel,64,65.90,65.90,1.030,1.030,1
-2026-W52,Farmácia Indiana,195675,Fralda Descartável Sempre Sequinha Hiper Flock Baby XG 60 Unidades,XG,descartavel,60,65.90,65.90,1.098,1.098,1
 2026-W52,Farmácia Indiana,195676,Fralda Descartável Flock Baby Sempre Sequinha Hiper XXG 52 Unidades,XXG,descartavel,52,65.90,65.90,1.267,1.267,1
 2026-W52,Farmácia Indiana,195827,Fralda Descartável Babysec Ultrasec Mega Galinha Pintadinha XXXG 24 Unidades,XXXG,descartavel,24,37.39,37.39,1.558,1.558,1
 2026-W52,Farmácia Indiana,195828,Fralda Descartável UltraSec Hiper Babysec Galinha Pintadinha XXXG 42 Unidades,XXXG,descartavel,42,64.99,64.99,1.547,1.547,1
@@ -252,9 +217,7 @@ period,store,product_id,title,size,kind,units,min_price,avg_price,min_ppu,avg_pp
 2026-W52,Farmácia Indiana,199221,Fralda Descartável Flock Baby Shortinho Maxxi Bag G 92 Unidades,G,descartavel,92,101.99,101.99,1.109,1.109,1
 2026-W52,Farmácia Indiana,199222,Fralda Descartável Flock Baby Calça Maxxi Bag xG 80 Unidades,,calca,80,101.99,101.99,1.275,1.275,1
 2026-W52,Farmácia Indiana,199223,Fralda Descartável Shortinho Flock Baby XXG 72 Unidades,XXG,descartavel,72,101.99,101.99,1.417,1.417,1
-2026-W52,Farmácia Indiana,199439,Fralda Descartável MamyPoko Calça Dia e Noite Giga M 68 Unidades,M,calca,68,109.89,109.89,1.616,1.616,1
 2026-W52,Farmácia Indiana,199440,Fralda Descartável Mamypoko Calça Dia e Noite Giga G 60 Unidades,G,calca,60,109.89,109.89,1.831,1.831,1
-2026-W52,Farmácia Indiana,199441,Fralda Descartável Mamypoko Calça Dia e Noite Giga XG 52 Unidades,XG,calca,52,109.89,109.89,2.113,2.113,1
 2026-W52,Farmácia Indiana,199442,Fralda Descartável Mamypoko Calça Dia e Noite Giga XXG 44 Unidades,XXG,calca,44,109.89,109.89,2.498,2.498,1
 2026-W52,Farmácia Indiana,199443,Fralda Descartável Mamypoko Calça Dia e Noite Giga XXXG 36 Unidades,XXXG,calca,36,109.89,109.89,3.053,3.053,1
 2026-W52,Farmácia Indiana,199452,Fralda Descartável Calça Superproteção Hiper Mamypoko M 54 Unidades,M,calca,54,69.90,69.90,1.294,1.294,1
@@ -275,16 +238,11 @@ period,store,product_id,title,size,kind,units,min_price,avg_price,min_ppu,avg_pp
 2026-W52,Farmácia Indiana,199951,Fralda Descartável Pampers Pants Ajuste Total XXG 74 Unidades,XXG,calca,74,119.90,119.90,1.620,1.620,1
 2026-W52,Farmácia Indiana,199952,Fralda Descartável Pampers Pants Ajuste Total XG 82 Unidades,XG,calca,82,119.90,119.90,1.462,1.462,1
 2026-W52,Farmácia Indiana,199953,Fralda Descartável Pampers Pants Ajuste Total G 90 Unidades,G,calca,90,119.90,119.90,1.332,1.332,1
-2026-W52,Farmácia Indiana,199954,Fralda Descartável Pampers Pants Ajuste Total M 108 Unidades,M,calca,108,119.90,119.90,1.110,1.110,1
 2026-W52,Farmácia Indiana,199955,Fralda Descartável Pampers Confort Sec M 108 Unidades,M,descartavel,108,149.99,149.99,1.389,1.389,1
-2026-W52,Farmácia Indiana,199956,Fralda Descartável Pampers Confort Sec G 92 Unidades,G,descartavel,92,149.99,149.99,1.630,1.630,1
 2026-W52,Farmácia Indiana,199957,Fralda Descartável Pampers Confort Sec XXXG 70 Unidades,XXXG,descartavel,70,149.99,149.99,2.143,2.143,1
-2026-W52,Farmácia Indiana,199958,Fralda Descartável Pampers Confort Sec XXG 82 Unidades,XXG,descartavel,82,149.99,149.99,1.829,1.829,1
 2026-W52,Farmácia Indiana,199959,Fralda Descartável Pampers Confort Sec XG 86 Unidades,XG,descartavel,86,149.99,149.99,1.744,1.744,1
 2026-W52,Farmácia Indiana,200021,Fralda Descartável Babysec Aqua Shortinho P/M 9 Unidades,P,descartavel,9,29.99,29.99,3.332,3.332,1
-2026-W52,Farmácia Indiana,200022,Fralda Descartável Aqua Shortinho Babysec M/G (11–14kg) 8 Unidades,M,descartavel,8,29.99,29.99,3.749,3.749,1
 2026-W52,Farmácia Indiana,200023,Fralda Descartável Babysec Aqua Shortinho XG 8 Unidades,XG,descartavel,8,29.99,29.99,3.749,3.749,1
-2026-W52,Farmácia Indiana,200586,Fralda Descartavel Huggies Proteção Acolchoada Max 64UN XXXG,XXXG,descartavel,64,134.59,134.59,2.103,2.103,1
 2026-W52,Farmácia Indiana,201337,Fralda Descartável Huggies Natural Care XXXG 50 Unidades,XXXG,descartavel,50,124.89,124.89,2.498,2.498,1
 2026-W52,Farmácia Indiana,201338,Fralda Descartável Huggies Natural Care XXG 54 Unidades,XXG,descartavel,54,124.89,124.89,2.313,2.313,1
 2026-W52,Farmácia Indiana,201340,Fralda Descartável Huggies Natural Care XG 58 Unidades,XG,descartavel,58,124.89,124.89,2.153,2.153,1
@@ -295,11 +253,8 @@ period,store,product_id,title,size,kind,units,min_price,avg_price,min_ppu,avg_pp
 2026-W52,Farmácia Indiana,203269,Fralda Descartável Pampers SuperSequinha XG 56 Unidades,XG,descartavel,56,69.90,69.90,1.248,1.248,1
 2026-W52,Farmácia Indiana,204752,Fralda-Calça MamyPoko +Seca Dia e Noite M 40 Unidades,M,calca,40,66.99,66.99,1.675,1.675,1
 2026-W52,Farmácia Indiana,84483,Fralda Descartável Flock Baby Tamanho M 46 Unidades,M,descartavel,46,29.73,29.73,0.646,0.646,1
-2026-W52,Farmácia Indiana,95525,Fralda Descartável Huggies Máxima Proteção XXG 26 Unidades,XXG,descartavel,26,57.89,57.89,2.227,2.227,1
 2026-W52,Farmácia Indiana,95526,Fralda Descartável Huggies Máxima Proteção XG 26 Unidades,XG,descartavel,26,57.89,57.89,2.227,2.227,1
-2026-W52,Farmácia Indiana,95527,Fralda Descartável Huggies Máxima Proteção M 40 Unidades,M,descartavel,40,57.89,57.89,1.447,1.447,1
 2026-W52,Farmácia Indiana,95528,Fralda Descartável Huggies Máxima Proteção G 32 Unidades,G,descartavel,32,57.89,57.89,1.809,1.809,1
-2026-W52,Farmácia Indiana,95529,Fralda Descartável Huggies Máxima Proteção P 48 Unidades,P,descartavel,48,57.89,57.89,1.206,1.206,1
 2026-W52,Farmácia Indiana,97460,Fralda Descartável Flock Baby XXG 34 Unidades,XXG,descartavel,34,31.90,31.90,0.938,0.938,1
 2026-W52,Pague Menos,100847,Fralda Descartável Pampers Confort Sec Tamanho G 60 Unidades,G,descartavel,60,99.99,99.99,1.666,1.666,1
 2026-W52,Pague Menos,124583,Kit 10 Fralda Descartável Pampers Supersec Pacotão G - 260 Tiras,G,descartavel,260,851.49,851.49,3.275,3.275,1

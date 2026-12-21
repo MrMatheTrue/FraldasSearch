@@ -1,6 +1,6 @@
 # Fraldas — relatório de 2026-12-21
 
-- Histórico: **1 dia(s)** (2026-12-21 → 2026-12-21) · produtos com preço hoje: **457**
+- Histórico: **1 dia(s)** (2026-12-21 → 2026-12-21) · produtos com preço hoje: **412**
 - Lojas hoje: Americanas, Farmácia Indiana, Pague Menos
 
 > Sinais de compra só a partir de 7 dias de histórico (faltam 6).
@@ -17,11 +17,11 @@
 | P | calca | Farmácia Indiana | Fralda Descartável Pampers Pants Ajuste Total P 32 Unidades | 49.90 | 1.56 | COLETANDO |
 | P | descartavel | Farmácia Indiana | Fralda Kind Baby Hiper P 81 Unidades | 36.99 | 0.46 | COLETANDO |
 | P | descartavel | Americanas | Fralda Descartável Hipoalergênica Basic+ Care P 20un Até 5kg | 12.99 | 0.65 | COLETANDO |
-| P | descartavel | Farmácia Indiana | Fralda Personal Baby Protect & Sec P 44 Unidades | 28.59 | 0.65 | COLETANDO |
+| P | descartavel | Farmácia Indiana | Fralda Descartável Sempre Sequinha Mega Flock Baby P 42 Unidades | 28.99 | 0.69 | COLETANDO |
 | P | noturna | Americanas | Fralda Descartável Noturna Huggies Supreme Care Máxima Proteção P 48un | 65.99 | 1.37 | COLETANDO |
 | M | calca | Americanas | Fralda Descartável Hipoalergênica Basic+ Care Pants M 20un | 20.99 | 1.05 | COLETANDO |
 | M | calca | Pague Menos | Fralda Amorável Pants Ultrapack M 84 Unidades | 89.99 | 1.07 | COLETANDO |
-| M | calca | Farmácia Indiana | Fralda Descartável Pampers Pants Ajuste Total M 108 Unidades | 119.90 | 1.11 | COLETANDO |
+| M | calca | Farmácia Indiana | Fralda Descartável Personal Baby Total Protect Pants M 52 Unidades | 59.89 | 1.15 | COLETANDO |
 | M | descartavel | Farmácia Indiana | Fralda Kind Baby Hiper M 70 Unidades | 34.58 | 0.49 | COLETANDO |
 | M | descartavel | Farmácia Indiana | Fralda Descartável Flock Baby Tamanho M 46 Unidades | 29.73 | 0.65 | COLETANDO |
 | M | descartavel | Farmácia Indiana | Fralda Protect & Sec Personal M 5–9,5 kg 40 Unidades | 28.59 | 0.71 | COLETANDO |
@@ -43,7 +43,7 @@
 | XXG | calca | Farmácia Indiana | Fralda Descartável Pampers Pants Ajuste Total XXG 74 Unidades | 119.90 | 1.62 | COLETANDO |
 | XXG | descartavel | Americanas | FRALDA INFANTIL BASIC CARE MEGA XXG - 8X20 | 24.99 | 0.16 | COLETANDO |
 | XXG | descartavel | Farmácia Indiana | Fralda Descartável Flock Baby XXG 34 Unidades | 31.90 | 0.94 | COLETANDO |
-| XXG | descartavel | Farmácia Indiana | Fralda Personal Baby Protect & Sec XXG 28 Unidades | 28.59 | 1.02 | COLETANDO |
+| XXG | descartavel | Farmácia Indiana | Fralda Descartável Flock Baby Sempre Sequinha Mega XXG 28 Unidades | 28.99 | 1.04 | COLETANDO |
 | XXXG | calca | Pague Menos | Fralda Amorável Pants Ultrabag XXXG 54 Unidades | 89.99 | 1.67 | COLETANDO |
 | XXXG | calca | Farmácia Indiana | Fralda Descartável Pampers Pants Ajuste Total XXXG 66 Unidades | 119.90 | 1.82 | COLETANDO |
 | XXXG | calca | Pague Menos | Fralda Pampers Pants Ajuste Total XXXG 66 Unidades | 148.99 | 2.26 | COLETANDO |
