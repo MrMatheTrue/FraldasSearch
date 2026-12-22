@@ -1,0 +1,15 @@
+{
+  "name": "Radar de Fraldas",
+  "short_name": "Radar de Fraldas",
+  "description": "Compare o preço por fralda e receba aviso quando baixar.",
+  "lang": "pt-BR",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#FFF8EF",
+  "theme_color": "#FFF8EF",
+  "icons": [
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}

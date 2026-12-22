@@ -1,11 +1,16 @@
 {
-  // Deploy: "npx wrangler deploy" (Workers Builds). O nome precisa ser igual ao do projeto no painel.
+  // Deploy: "npx wrangler deploy" (GitHub Actions: deploy.yml e daily.yml). O nome precisa ser igual ao do Worker no painel.
   "name": "fraldassearch",
   "main": "worker.js",
   "compatibility_date": "2025-01-01",
   "workers_dev": true,        // liga o endereço público *.workers.dev a cada deploy
   "preview_urls": false,
-  "assets": { "directory": "./site", "binding": "ASSETS" }
-  // Contagem de cliques (opcional): crie o D1 e descomente, trocando o database_id.
-  // , "d1_databases": [{ "binding": "DB", "database_name": "fraldas-clicks", "database_id": "COLE-O-ID" }]
+  "assets": { "directory": "./site", "binding": "ASSETS" },
+  "vars": {
+    "SITE_URL": "https://fraldassearch.mr-matheussantos12.workers.dev",   // troque ao ligar um domínio próprio (links dos e-mails)
+    "MAIL_FROM": "Radar de Fraldas <alertas@etomic.com.br>"               // o domínio precisa estar verificado no Resend
+  },
+  // Rotina de alertas, 09:15 e 11:15 em Brasília (a coleta + deploy terminam antes; o 2º horário cobre atrasos e não duplica envio)
+  "triggers": { "crons": ["15 12 * * *", "15 14 * * *"] }
+  /*@@D1@@*/   // o workflow "Ativar alertas" coloca aqui o banco D1 (binding DB)
 }

@@ -1,0 +1,64 @@
+name: Ativar alertas (banco, chaves e e-mail)
+
+# Rode uma vez (botão "Run workflow") e de novo sempre que trocar o secret RESEND_API_KEY.
+# Cria o banco D1 "fraldas", aplica as tabelas, gera as chaves de push DENTRO do Cloudflare (a privada nunca aparece aqui),
+# envia RESEND_API_KEY ao Worker e publica. É seguro repetir: nada é recriado nem apagado.
+on:
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: deploy-site
+  cancel-in-progress: false
+
+jobs:
+  setup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verifica credenciais
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$CLOUDFLARE_ACCOUNT_ID" ]; then
+            echo "::error::Faltam os secrets CLOUDFLARE_API_TOKEN e/ou CLOUDFLARE_ACCOUNT_ID."; exit 1; fi
+      - name: Banco D1 (cria se não existir)
+        run: |
+          find_id() { npx --yes wrangler@4 d1 list --json | jq -r '.[] | select(.name=="fraldas") | .uuid' | head -1; }
+          ID=$(find_id) || { echo "::error::O token do Cloudflare não consegue listar bancos D1. Em My Profile > API Tokens, edite o token e adicione a permissão Account > D1 > Edit."; exit 1; }
+          if [ -z "$ID" ]; then
+            npx --yes wrangler@4 d1 create fraldas || { echo "::error::Não consegui criar o banco D1. Adicione a permissão Account > D1 > Edit ao token do Cloudflare."; exit 1; }
+            ID=$(find_id)
+          fi
+          [ -n "$ID" ] || { echo "::error::Banco D1 'fraldas' não encontrado."; exit 1; }
+          node tools/setup_alerts.mjs bind "$ID"
+      - name: Tabelas
+        run: |
+          npx --yes wrangler@4 d1 execute DB --remote --yes --file db/alerts.sql
+          npx --yes wrangler@4 d1 execute DB --remote --yes --file db/clicks.sql
+      - name: Chaves de push (só se ainda não existem)
+        run: |
+          if npx --yes wrangler@4 secret list --format json | jq -e '.[] | select(.name=="VAPID_PRIVATE_JWK")' >/dev/null; then
+            echo "Chave de push já existe: mantida (trocar apagaria as assinaturas dos usuários)."
+          else
+            node tools/setup_alerts.mjs vapid "$RUNNER_TEMP/vapid.json"
+            npx --yes wrangler@4 secret put VAPID_PRIVATE_JWK < "$RUNNER_TEMP/vapid.json"
+            shred -u "$RUNNER_TEMP/vapid.json" 2>/dev/null || rm -f "$RUNNER_TEMP/vapid.json"
+          fi
+      - name: Chave do serviço de e-mail
+        run: |
+          if [ -n "$RESEND_API_KEY" ]; then printf %s "$RESEND_API_KEY" | npx --yes wrangler@4 secret put RESEND_API_KEY
+          else echo "::warning::Secret RESEND_API_KEY ausente: alertas por e-mail ficam desligados (push funciona). Veja docs/ALERTAS.md."; fi
+      - name: Publica
+        run: npx --yes wrangler@4 deploy
+      - name: Guarda a ligação do banco no repositório
+        run: |
+          if git diff --quiet wrangler.jsonc; then echo "wrangler.jsonc já estava atualizado."; exit 0; fi
+          git config user.name "radar-fraldas-bot"; git config user.email "radar-fraldas-bot@users.noreply.github.com"
+          git add wrangler.jsonc; git commit -m "Liga o banco D1 dos alertas (binding DB)"
+          for i in 1 2 3 4; do git pull --rebase -q origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && break; sleep $((i*3)); done

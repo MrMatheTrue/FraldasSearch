@@ -580,6 +580,7 @@ fetch("/data/deals.json").then(r => { if (!r.ok) throw 0; return r.json(); }).th
     $("shstats").replaceChildren(); $("shverd").textContent = ""; $("shchart").replaceChildren(h("div", "empty-c", "Carregando histórico…"));
     tPer.items([["dias", "Dias"], ["semanas", "Semanas"], ["meses", "Meses"], ["anos", "Anos"]], "dias");
     tMet.items([["u", "Por fralda"], ["p", "Pacote"]], "u");
+    if (window.Alerta) Alerta.mount($("shal"), d); else $("shal").hidden = true;
     if (!sheet.open) sheet.showModal();
     document.body.classList.add("lock"); if (location.hash !== "#p=" + d.x) location.hash = "p=" + d.x;
     [tPer, tMet].forEach(t => t.refresh());
