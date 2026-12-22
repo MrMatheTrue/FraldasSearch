@@ -28,6 +28,7 @@
     <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
     <symbol id="i-chev" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
     <symbol id="i-cal" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
     <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
     <symbol id="i-diaper" viewBox="0 0 64 64"><path d="M8 14h48a3 3 0 0 1 3 3c0 19-10 33-27 33S5 36 5 17a3 3 0 0 1 3-3z" fill="#fff" stroke="#15304A" stroke-width="2.5" stroke-linejoin="round"/><path d="M5 22q27 10 54 0" fill="none" stroke="#15304A" stroke-width="2" opacity=".3"/></symbol>
     <symbol id="i-heart" viewBox="0 0 24 24">
@@ -68,6 +69,7 @@
 </div></section>
 
 <main class="wrap">
+  <section class="perfil" id="perfil" aria-label="Perfil de quem usa a fralda"></section>
   <div class="aud-wrap"><div class="tabs aud" id="audt" role="tablist" aria-label="Tipo de fralda"><span class="tab-pill"></span></div></div>
   <div class="sec-h"><div><h2>Menor preço por tamanho</h2><p>Toque para ver as ofertas.</p></div></div>
   <div class="car" id="car" aria-label="Menor preço por fralda em cada tamanho"></div>
@@ -115,8 +117,44 @@
   <div><h4>Transparência</h4><p>Alguns links são de afiliado: podemos receber uma comissão, sem custo extra para você. Isso não altera preços nem a ordem das ofertas.</p><p>Preços atualizados diariamente. Confira o valor final na loja.</p><p><a href="/privacidade.html">Privacidade</a></p></div>
 </div></footer>
 
+<dialog class="sheet" id="sheet" aria-label="Detalhes do produto">
+  <div class="sh-in" id="shin">
+    <div class="sh-hd"><span class="sh-grab" aria-hidden="true"></span><button class="icon-btn" id="shx" type="button" aria-label="Fechar"><svg class="ic"><use href="#i-x"/></svg></button></div>
+    <div class="sh-top" id="shtop"></div>
+    <div class="sh-buy" id="shbuy"></div>
+    <h3 class="sh-h">Histórico de preço</h3>
+    <div class="tabs" id="shper" role="tablist" aria-label="Período"><span class="tab-pill"></span></div>
+    <div class="tabs" id="shmet" role="tablist" aria-label="Valor mostrado"><span class="tab-pill"></span></div>
+    <div class="chart" id="shchart"></div>
+    <div class="stats4" id="shstats"></div>
+    <p class="tip" id="shverd"></p>
+    <div class="ft" id="shft"></div>
+  </div>
+</dialog>
+
+<dialog class="sheet" id="pf" aria-label="Perfil de quem usa a fralda">
+  <form class="sh-in" id="pff" novalidate>
+    <div class="sh-hd"><span class="sh-grab" aria-hidden="true"></span><button class="icon-btn" id="pfx" type="button" aria-label="Fechar"><svg class="ic"><use href="#i-x"/></svg></button></div>
+    <h2 class="sh-t">Quem usa a fralda?</h2>
+    <p class="tip">Mostramos só o tamanho certo e avisamos quando for hora de trocar. Fica salvo <b>apenas neste aparelho</b>: não pedimos nome nem e-mail.</p>
+    <div class="tabs aud" id="pftabs" role="tablist" aria-label="Tipo"><span class="tab-pill"></span></div>
+    <div class="fm">
+      <div class="fm2" id="pfbaby">
+        <label>Mês de nascimento<select id="pfmes" aria-label="Mês de nascimento"></select></label>
+        <label>Ano<select id="pfano" aria-label="Ano de nascimento"></select></label>
+        <label class="fm-w">Sexo (opcional)<select id="pfsex"><option value="">Prefiro não informar</option><option value="f">Menina</option><option value="m">Menino</option></select></label>
+      </div>
+      <label>Peso atual (kg)<input id="pfkg" type="text" inputmode="decimal" maxlength="5" placeholder="ex.: 6,4" autocomplete="off"></label>
+      <label id="pfcw" hidden>Cintura (cm, opcional)<input id="pfcint" type="text" inputmode="numeric" maxlength="3" placeholder="ex.: 95" autocomplete="off"></label>
+      <p class="tip" id="pferr" role="alert" hidden></p>
+      <div class="fm-act"><button class="btn pop" type="submit"><span>Salvar</span></button><button class="btn ghost" id="pfdel" type="button" hidden><span>Remover perfil</span></button></div>
+    </div>
+  </form>
+</dialog>
+
 <div class="menu" id="menu" role="listbox" aria-label="Opções"></div>
 <script src="/cep.js" defer></script>
+<script src="/perfil.js" defer></script>
 <script src="/app.js" defer></script>
 </body>
 </html>

@@ -150,3 +150,10 @@ def test_probe_registra_retirada_gratis(monkeypatch):
     monkeypatch.setattr(shipping.time, "sleep", lambda s: None)
     o = shipping.Opts([(9.0, "4bd")]); o.pickup = True
     assert shipping.probe_uf("https://x", ("1", "1", 30.0), "SP", lambda *a: o)["pickup"] is True
+
+
+def test_norm_image():
+    from images import norm_image
+    assert norm_image("https://paguemenos.vteximg.com.br/arquivos/ids/1178054/a_1.jpg?v=1") == "https://paguemenos.vteximg.com.br/arquivos/ids/1178054-300-300/a_1.jpg"
+    assert norm_image("http://http2.mlstatic.com/D_1-I.jpg") == "https://http2.mlstatic.com/D_1-I.jpg"
+    assert norm_image("javascript:alert(1)") is None and norm_image(None) is None and norm_image("data:image/png;base64,AA") is None

@@ -9,6 +9,7 @@ Formato novo (baseado no Google): id, title, link, price, sale_price, availabili
 """
 import csv, gzip, io, os, re, urllib.request, urllib.error, zipfile
 from ml_auth import MissingCredentials
+from images import norm_image
 
 UA = "RadarDeFraldas/1.0 (+comparador de precos; feed de afiliado)"
 MAX_BYTES = 300 * 1024 * 1024   # teto de segurança do download (descompactado é lido em fluxo)
@@ -80,7 +81,8 @@ def parse(text):
             continue
         seen.add(pid)
         yield {"id": str(pid), "title": title, "brand": row.get("brand_name") or row.get("brand", ""),
-               "price": price, "list_price": max(regular or price, price), "available": _in_stock(row), "url": url}
+               "price": price, "list_price": max(regular or price, price), "available": _in_stock(row), "url": url,
+               "image": norm_image(next((row[k] for k in ("merchant_image_url", "aw_image_url", "large_image", "image_link", "image_url") if row.get(k)), None))}
 
 def records(src):
     url = os.environ.get(src.get("feed_env", ""), "").strip()

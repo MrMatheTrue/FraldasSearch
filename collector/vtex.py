@@ -1,5 +1,6 @@
 """Coleta via API pública de catálogo VTEX (sem login). Uma fonte falhar não derruba as outras."""
 import json, time, urllib.request, urllib.error, urllib.parse
+from images import norm_image
 
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/124 Safari/537.36"
 PAGE = 50
@@ -53,4 +54,5 @@ def records(src):
                 seen.add(pid)
                 yield {"id": pid, "title": p.get("productName", ""),
                        "brand": p.get("brand", ""), "price": offer[0], "list_price": offer[1],
-                       "available": offer[2], "url": p.get("link", "")}
+                       "available": offer[2], "url": p.get("link", ""),
+                       "image": norm_image(((p.get("items") or [{}])[0].get("images") or [{}])[0].get("imageUrl"))}

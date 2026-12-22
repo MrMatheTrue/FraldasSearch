@@ -267,37 +267,65 @@ function heartBtn(d) {
   });
   return b;
 }
-function card(d, i) {
-  const c = h("article", "card"); c.style.setProperty("--i", Math.min(i, 12));
-  const hd = h("div", "hd"), ico = h("div", "ico"), info = h("div");
-  const sl = szLabel(d.sz, isAdult(d));
+/* ---------- blocos reutilizados no cartão e na página do produto ---------- */
+function iconEl(d) {
+  const ico = h("div", "ico"), sl = szLabel(d.sz, isAdult(d));
   ico.appendChild(svgUse("i-diaper", null, "0 0 64 64")); ico.appendChild(h("b", sl.length > 3 ? "long" : null, sl));
-  info.appendChild(h("h3", null, d.t));
+  if (d.i) {   // imagem direto da loja (só a URL é nossa); sem referrer; se falhar, volta o ícone
+    const im = h("img", "pimg", null, { src: d.i, alt: "", loading: "lazy", decoding: "async", referrerpolicy: "no-referrer", width: 52, height: 52 });
+    im.addEventListener("load", () => ico.classList.add("has"));
+    im.addEventListener("error", () => im.remove());
+    ico.appendChild(im);
+  }
+  return ico;
+}
+function chipsEl(d) {
   const ch = h("div", "chips"); ch.appendChild(h("span", "chip", d.s)); if (!isAdult(d)) ch.appendChild(h("span", "chip", KN[d.k] || d.k));
   if (d.kg) ch.appendChild(h("span", "chip w", kgText(d), d.ke ? { title: "Média do tamanho; confira na embalagem" } : null));
   const sg = signal(d); if (sg) ch.appendChild(sg);
   if (d.off > 0) ch.appendChild(h("span", "chip", "−" + d.off + "% de desconto"));
-  info.appendChild(ch); hd.append(ico, info);
-
+  return ch;
+}
+function pricesEl(d) {
   const pr = h("div", "prices"), a = h("div", "pbox"), b = h("div", "pbox main");
   a.append(h("small", null, "Pacote"), h("strong", null, brl(d.p)), h("em", null, d.u + " fraldas"));
   b.append(h("small", null, "Por fralda"), h("strong", null, unit(d.ppu)), h("em", null, "valor unitário"));
-  pr.append(a, b);
+  pr.append(a, b); return pr;
+}
+function duraEl(d) {
+  const nd = dias(d); if (!nd) return null;
+  const el = h("div", "dura", null, { title: "Estimativa: média de trocas por dia do tamanho. Varia de criança para criança." });
+  const tx = h("span"); tx.append(h("b", null, "Dura cerca de " + duraTxt(nd)), h("small", null, " · " + tpd(d) + (tpd(d) === 1 ? " troca" : " trocas") + " por dia · " + brlN(d.p / nd) + " por dia"));
+  el.append(svgUse("i-cal", "ic"), tx); return el;
+}
+function freteEl(d) {
+  if (!(S.uf && FR)) return null;
+  const fr = frete(d), f = h("div", "frt");
+  if (fr.k === "free") { f.append(h("span", "chip k", "Frete grátis"), h("small", null, "para " + S.uf + (fr.days ? " · " + fr.days : ""))); }
+  else if (fr.k === "paid") f.append(h("span", null, "Frete a partir de " + brlN(fr.fee)), h("small", null, [fr.min != null ? "grátis a partir de " + brlN(fr.min) : "", fr.days || "", fr.pickup ? "retirada grátis em loja" : ""].filter(Boolean).join(" · ")));
+  else f.append(h("small", null, "Frete: consulte na loja"));
+  return f;
+}
+function goBtn(d) {
+  const go = h("a", "btn pop sm");
+  go.href = "/go?u=" + encodeURIComponent(d.url); go.target = "_blank"; go.rel = "sponsored nofollow noopener";
+  go.append(h("span", null, "Ver na " + d.s), svgUse("i-arrow", "ic arr"), h("span", "fill"), h("span", "lab-2", "Abrindo loja…"));
+  go.addEventListener("click", () => { go.style.setProperty("--dur", "1100ms"); go.classList.remove("loading"); void go.offsetWidth; go.classList.add("loading");
+    go.querySelector(".fill").addEventListener("animationend", () => go.classList.remove("loading"), { once: true }); });
+  return go;
+}
+function openOnKey(el, fn) {   // área clicável acessível (Enter/Espaço)
+  el.tabIndex = 0; el.setAttribute("role", "button"); el.classList.add("tap");
+  el.addEventListener("click", fn);
+  el.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); fn(); } });
+}
+let openProduct = () => {};   // definido depois que os dados carregam
+function card(d, i) {
+  const c = h("article", "card"); c.style.setProperty("--i", Math.min(i, 12));
+  const hd = h("div", "hd"), info = h("div");
+  info.append(h("h3", null, d.t), chipsEl(d)); hd.append(iconEl(d), info);
+  openOnKey(hd, () => openProduct(d)); hd.setAttribute("aria-label", "Ver histórico de preço: " + d.t);
 
-  let duEl = null; const nd = dias(d);
-  if (nd) {
-    duEl = h("div", "dura", null, { title: "Estimativa: média de trocas por dia do tamanho. Varia de criança para criança." });
-    const tx = h("span"); tx.append(h("b", null, "Dura cerca de " + duraTxt(nd)), h("small", null, " · " + tpd(d) + (tpd(d) === 1 ? " troca" : " trocas") + " por dia · " + brlN(d.p / nd) + " por dia"));
-    duEl.append(svgUse("i-cal", "ic"), tx);
-  }
-  let frEl = null;
-  if (S.uf && FR) {
-    const fr = frete(d), f = h("div", "frt");
-    if (fr.k === "free") { f.append(h("span", "chip k", "Frete grátis"), h("small", null, "para " + S.uf + (fr.days ? " · " + fr.days : ""))); }
-    else if (fr.k === "paid") f.append(h("span", null, "Frete a partir de " + brlN(fr.fee)), h("small", null, [fr.min != null ? "grátis a partir de " + brlN(fr.min) : "", fr.days || "", fr.pickup ? "retirada grátis em loja" : ""].filter(Boolean).join(" · ")));
-    else f.append(h("small", null, "Frete: consulte na loja"));
-    frEl = f;
-  }
   const hi = h("div", "hist");
   const sp = spark(d.h); if (sp) hi.appendChild(sp);
   if (d.n >= 2) hi.appendChild(h("span", null, "Menor já visto: " + unit(d.lo) + " em " + dmy(d.lod).slice(0, 5)));
@@ -306,14 +334,10 @@ function card(d, i) {
     for (let k = 0; k < 7; k++) pg.appendChild(h("i", k < d.n ? "on" : ""));
     hi.append(pg, h("span", null, "Acompanhando o preço"));
   }
+  hi.append(h("span", "more-l", "Ver gráfico ›")); openOnKey(hi, () => openProduct(d)); hi.setAttribute("aria-label", "Ver gráfico de preço: " + d.t);
 
-  const ft = h("div", "ft"), go = h("a", "btn pop sm");
-  go.href = "/go?u=" + encodeURIComponent(d.url); go.target = "_blank"; go.rel = "sponsored nofollow noopener";
-  go.append(h("span", null, "Ver na " + d.s), svgUse("i-arrow", "ic arr"), h("span", "fill"), h("span", "lab-2", "Abrindo loja…"));
-  go.addEventListener("click", () => { go.style.setProperty("--dur", "1100ms"); go.classList.remove("loading"); void go.offsetWidth; go.classList.add("loading");
-    go.querySelector(".fill").addEventListener("animationend", () => go.classList.remove("loading"), { once: true }); });
-  ft.append(heartBtn(d), go);
-  c.append(hd, pr); if (duEl) c.append(duEl); if (frEl) c.append(frEl); c.append(hi, ft);
+  const ft = h("div", "ft"); ft.append(heartBtn(d), goBtn(d));
+  c.append(hd, pricesEl(d)); const du = duraEl(d), fr = freteEl(d); if (du) c.append(du); if (fr) c.append(fr); c.append(hi, ft);
   return c;
 }
 
@@ -399,13 +423,16 @@ fetch("/data/deals.json").then(r => { if (!r.ok) throw 0; return r.json(); }).th
     D.filter(d => inAud(d) && d.kg).forEach(d => (by[d.sz] = by[d.sz] || []).push(d.kg));
     return SZ.filter(z => by[z]).map(z => ({ z, lo: med(by[z].map(k => k[0])), hi: med(by[z].map(k => k[1] ?? 999)), lab: szLabel(z, adult) }));
   }
+  function pickSize(w) {   // tamanhos cuja faixa cobre w, do mais indicado (meio da faixa mais perto) ao menos
+    const adult = S.aud === "adulto", cap = adult ? 60 : 6, mid = r => (r.lo + Math.min(r.hi, r.lo + cap)) / 2;
+    const rs = sizeRanges().filter(r => r.lo <= w && w <= r.hi).sort((a, b) => Math.abs(w - mid(a)) - Math.abs(w - mid(b)));
+    return { rs, best: rs[0] || null };
+  }
   function kgTip() {
     kgtip.replaceChildren(); kgtip.hidden = S.kgx == null;
     if (S.kgx == null) return;
-    const w = S.kgx, adult = S.aud === "adulto", cap = adult ? 60 : 6;
-    const rs = sizeRanges().filter(r => r.lo <= w && w <= r.hi).sort((a, b) => Math.abs(w - (a.lo + Math.min(a.hi, a.lo + cap)) / 2) - Math.abs(w - (b.lo + Math.min(b.hi, b.lo + cap)) / 2));
-    if (!rs.length) { kgtip.textContent = "Nenhum tamanho cobre " + kgN(w) + " kg. Tente outro peso."; return; }
-    const best = rs[0];
+    const w = S.kgx, { rs, best } = pickSize(w);
+    if (!best) { kgtip.textContent = "Nenhum tamanho cobre " + kgN(w) + " kg. Tente outro peso."; return; }
     kgtip.append("Para " + kgN(w) + " kg: tamanho ", h("b", null, best.lab), " (" + kgRange(best) + ").");
     const more = rs.slice(1).map(r => r.lab + (r.lo < best.lo ? " (até " + kgN(r.hi) + " kg)" : " (a partir de " + kgN(r.lo) + " kg)"));
     if (more.length) kgtip.append(" Também serve " + more.join(" e ") + ".");
@@ -481,10 +508,189 @@ fetch("/data/deals.json").then(r => { if (!r.ok) throw 0; return r.json(); }).th
     $("good").setAttribute("aria-checked", "false"); $("favbtn").setAttribute("aria-pressed", "false"); render();
   });
 
+
+  /* ---------- página do produto: gráfico de preço por dia, semana, mês e ano ---------- */
+  const sheet = $("sheet"), histCache = new Map();
+  const MES = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"];
+  const ymd = t => t.getFullYear() + "-" + String(t.getMonth() + 1).padStart(2, "0") + "-" + String(t.getDate()).padStart(2, "0");
+  const dd = t => String(t.getDate()).padStart(2, "0") + "/" + String(t.getMonth() + 1).padStart(2, "0");
+  const wk = t => { const x = new Date(t); x.setDate(x.getDate() - (x.getDay() + 6) % 7); return x; };
+  const GROUPS = {
+    dias: { n: 30, key: t => ymd(t), lab: dd },
+    semanas: { n: 26, key: t => ymd(wk(t)), lab: t => dd(wk(t)) },
+    meses: { n: 24, key: t => ymd(t).slice(0, 7), lab: t => MES[t.getMonth()] + "/" + String(t.getFullYear()).slice(2) },
+    anos: { n: 10, key: t => String(t.getFullYear()), lab: t => String(t.getFullYear()) }
+  };
+  function aggregate(pts, mode) {
+    const g = GROUPS[mode], m = new Map();
+    pts.forEach(p => { const k = g.key(p.t), e = m.get(k) || { t: p.t, sp: 0, su: 0, n: 0 }; e.sp += p.p; e.su += p.u; e.n++; m.set(k, e); });
+    return [...m.values()].slice(-g.n).map(e => ({ t: e.t, p: e.sp / e.n, u: e.su / e.n, lab: g.lab(e.t) }));
+  }
+  function loadHist(d) {
+    if (!histCache.has(d.x)) {
+      const fb = () => d.h.map(([i, pp]) => ({ t: new Date(M.hist[i] + "T12:00:00"), p: +(pp * d.u).toFixed(2), u: pp }));   // plano B: série curta do deals.json
+      histCache.set(d.x, fetch("/data/h/" + d.x + ".json").then(r => r.ok ? r.json() : Promise.reject())
+        .then(j => j.d.map(([t, p, u]) => ({ t: new Date(t + "T12:00:00"), p, u }))).catch(fb));
+    }
+    return histCache.get(d.x);
+  }
+  const SVGN = (tag, attrs) => { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); return e; };
+  function drawChart(host, pts, metric) {
+    host.replaceChildren();
+    if (pts.length < 2) { host.appendChild(h("div", "empty-c", "Ainda não há pontos suficientes neste período. O gráfico aparece a partir do 2º dia de acompanhamento.")); return; }
+    const W = 600, H = 230, L = 58, R = 14, T = 14, B = 30, val = p => metric === "u" ? p.u : p.p, fmt = v => metric === "u" ? unit(v) : brl(v);
+    const vs = pts.map(val); let lo = Math.min(...vs), hi = Math.max(...vs); if (hi - lo < hi * 0.02) { lo *= 0.97; hi *= 1.03; }
+    const pad = (hi - lo) * 0.12; lo -= pad; hi += pad;
+    const x = i => L + (W - L - R) * i / (pts.length - 1), y = v => T + (H - T - B) * (1 - (v - lo) / (hi - lo));
+    const s = SVGN("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": "Gráfico do histórico de preço" });
+    [lo + pad, (lo + hi) / 2, hi - pad].forEach(v => { s.append(SVGN("line", { class: "grid", x1: L, x2: W - R, y1: y(v), y2: y(v) })); const t = SVGN("text", { x: L - 8, y: y(v) + 4, "text-anchor": "end" }); t.textContent = fmt(v).replace("R$", "").trim(); s.append(t); });
+    const line = pts.map((p, i) => (i ? "L" : "M") + x(i).toFixed(1) + " " + y(val(p)).toFixed(1)).join(" ");
+    s.append(SVGN("path", { class: "ar", d: line + ` L${x(pts.length - 1)} ${H - B} L${x(0)} ${H - B} Z` }), SVGN("path", { class: "ln", d: line }));
+    const labs = pts.length > 4 ? [0, Math.floor((pts.length - 1) / 2), pts.length - 1] : [0, pts.length - 1];
+    labs.forEach((i, k) => { const t = SVGN("text", { x: x(i), y: H - 8, "text-anchor": k === 0 ? "start" : i === pts.length - 1 ? "end" : "middle" }); t.textContent = pts[i].lab; s.append(t); });
+    if (pts.length <= 31) pts.forEach((p, i) => s.append(SVGN("circle", { class: "dot", cx: x(i), cy: y(val(p)), r: i === pts.length - 1 ? 5 : 3 })));
+    const tip = SVGN("g", { visibility: "hidden" }), tb = SVGN("rect", { class: "tipb", rx: 8, height: 24 }), tt = SVGN("text", { class: "tipt", y: 16 }), tc = SVGN("circle", { class: "dot", r: 6 });
+    tip.append(tb, tt); s.append(tc, tip); tc.setAttribute("visibility", "hidden");
+    const hit = SVGN("rect", { x: L, y: T, width: W - L - R, height: H - T - B, fill: "transparent" });
+    const move = ev => {
+      const r = s.getBoundingClientRect(), px = (ev.clientX - r.left) / r.width * W, i = Math.max(0, Math.min(pts.length - 1, Math.round((px - L) / (W - L - R) * (pts.length - 1))));
+      tt.textContent = pts[i].lab + " · " + fmt(val(pts[i])); const w = tt.getComputedTextLength() + 16;
+      const tx = Math.max(L, Math.min(W - R - w, x(i) - w / 2)); tb.setAttribute("width", w); tb.setAttribute("x", tx); tt.setAttribute("x", tx + 8);
+      const ty = Math.max(0, y(val(pts[i])) - 36); tb.setAttribute("y", ty); tt.setAttribute("y", ty + 16);
+      tc.setAttribute("cx", x(i)); tc.setAttribute("cy", y(val(pts[i]))); tc.removeAttribute("visibility"); tip.removeAttribute("visibility");
+    };
+    hit.addEventListener("pointermove", move); hit.addEventListener("pointerdown", move);
+    hit.addEventListener("pointerleave", () => { tip.setAttribute("visibility", "hidden"); tc.setAttribute("visibility", "hidden"); });
+    s.append(hit); host.appendChild(s);
+  }
+  const tPer = Tabs($("shper"), () => paint()), tMet = Tabs($("shmet"), () => paint());
+  let cur = null;   // { d, pts }
+  function paint() {
+    if (!cur) return;
+    const mode = $("shper").querySelector("[aria-selected=true]").dataset.v, metric = $("shmet").querySelector("[aria-selected=true]").dataset.v;
+    drawChart($("shchart"), aggregate(cur.pts, mode), metric);
+  }
+  openProduct = async d => {
+    cur = null;
+    const top = $("shtop"), buy = $("shbuy"), ft = $("shft");
+    const info = h("div", "sh-info"); info.append(h("h2", null, d.t), chipsEl(d));
+    top.replaceChildren(iconEl(d), info);
+    buy.replaceChildren(pricesEl(d)); [duraEl(d), freteEl(d)].forEach(e => e && buy.appendChild(e));
+    ft.replaceChildren(heartBtn(d), goBtn(d)); sheet.setAttribute("aria-label", d.t);
+    $("shstats").replaceChildren(); $("shverd").textContent = ""; $("shchart").replaceChildren(h("div", "empty-c", "Carregando histórico…"));
+    tPer.items([["dias", "Dias"], ["semanas", "Semanas"], ["meses", "Meses"], ["anos", "Anos"]], "dias");
+    tMet.items([["u", "Por fralda"], ["p", "Pacote"]], "u");
+    if (!sheet.open) sheet.showModal();
+    document.body.classList.add("lock"); if (location.hash !== "#p=" + d.x) location.hash = "p=" + d.x;
+    [tPer, tMet].forEach(t => t.refresh());
+    const pts = await loadHist(d); cur = { d, pts };
+    [["dias", "dias"], ["semanas", "semanas"], ["meses", "meses"], ["anos", "anos"]].forEach(([m]) => {
+      const b = $("shper").querySelector(`[data-v=${m}]`); b.disabled = aggregate(pts, m).length < 2;
+    });
+    paint();
+    const us = pts.map(p => p.u), n = us.length, avg = us.reduce((a, b) => a + b, 0) / n, cu = us[n - 1];
+    const mn = pts.reduce((a, b) => (b.u < a.u ? b : a)), mx = pts.reduce((a, b) => (b.u > a.u ? b : a));
+    const stat = (l, v, e) => { const s = h("div", "stat"); s.append(h("small", null, l), h("strong", null, v)); if (e) s.append(h("em", null, e)); return s; };
+    $("shstats").replaceChildren(stat("Hoje", unit(cu), brl(pts[n - 1].p) + " o pacote"), stat("Menor já visto", unit(mn.u), dmy(ymd(mn.t))),
+      stat("Média do período", unit(avg), n + (n === 1 ? " dia" : " dias") + " de histórico"), stat("Maior já visto", unit(mx.u), dmy(ymd(mx.t))));
+    const df = (cu - avg) / avg * 100;
+    $("shverd").textContent = n < 2 ? "Estamos acompanhando este produto desde hoje. Quanto mais dias, mais confiável a comparação." :
+      Math.abs(df) < 2 ? "O preço de hoje está na média do período." : "O preço de hoje está " + Math.abs(df).toFixed(0).replace(".", ",") + "% " + (df < 0 ? "abaixo" : "acima") + " da média do período.";
+  };
+  const closeSheet = () => { if (sheet.open) sheet.close(); };
+  sheet.addEventListener("close", () => { document.body.classList.remove("lock"); if (location.hash.startsWith("#p=")) history.replaceState(null, "", location.pathname + location.search); });
+  sheet.addEventListener("click", e => { if (e.target === sheet) closeSheet(); });
+  $("shx").addEventListener("click", closeSheet);
+  addEventListener("hashchange", () => {
+    if (!location.hash.startsWith("#p=")) { closeSheet(); return; }
+    const d = D.find(x => x.x === location.hash.slice(3)); if (d && !sheet.open) openProduct(d);
+  });
+
+  /* ---------- perfil de quem usa a fralda (fica só no navegador) ---------- */
+  const PF_KEY = "rf:perfil", pfBox = $("perfil"), pf = $("pf");
+  let perfil = null; try { perfil = JSON.parse(localStorage.getItem(PF_KEY) || "null"); } catch (e) { /* ignora */ }
+  const savePerfil = p => { perfil = p; try { p ? localStorage.setItem(PF_KEY, JSON.stringify(p)) : localStorage.removeItem(PF_KEY); } catch (e) { /* ignora */ } };
+  const tPf = Tabs($("pftabs"), v => pfMode(v));
+  let pfT = "infantil";
+  const ageTxt = m => m < 24 ? m + (m === 1 ? " mês" : " meses") : Math.floor(m / 12) + " anos" + (m % 12 ? " e " + (m % 12) + (m % 12 === 1 ? " mês" : " meses") : "");
+  function pfMode(v) {
+    pfT = v; $("pfbaby").hidden = v !== "infantil"; $("pfcw").hidden = v !== "adulto"; $("pferr").hidden = true;
+  }
+  (() => {   // opções de mês e ano
+    const ms = $("pfmes"), as = $("pfano"), y = new Date().getFullYear();
+    ms.append(h("option", null, "Selecione", { value: "" })); MES.forEach((m, i) => ms.append(h("option", null, m.charAt(0).toUpperCase() + m.slice(1), { value: String(i + 1).padStart(2, "0") })));
+    as.append(h("option", null, "Ano", { value: "" })); for (let a = y; a >= y - 4; a--) as.append(h("option", null, String(a), { value: String(a) }));
+  })();
+  function pfKg(p) {
+    if (p.kg) return { kg: p.kg, est: false };
+    const m = p.t === "infantil" && p.nasc ? Perfil.ageMonths(p.nasc) : null;
+    return m == null ? null : { kg: Math.round(Perfil.medianKg(m, p.sex) * 10) / 10, est: true };
+  }
+  function renderPerfil() {
+    pfBox.replaceChildren();
+    if (!perfil) {
+      const c = h("div", "pf-cta"), tx = h("div"); tx.append(h("b", null, "Quem usa a fralda?"), h("small", null, "Informe a idade e o peso e mostramos só o tamanho certo. Fica salvo só neste aparelho."));
+      const b = h("button", "btn pop sm", null, { type: "button" }); b.append(h("span", null, "Informar")); b.addEventListener("click", () => openPerfil());
+      c.append(tx, b); pfBox.appendChild(c); return;
+    }
+    const w = pfKg(perfil), c = h("div", "pf-sum"), tx = h("div"), adult = perfil.t === "adulto";
+    const m = !adult && perfil.nasc ? Perfil.ageMonths(perfil.nasc) : null;
+    tx.append(h("b", null, (adult ? "Adulto" : "Bebê") + (m != null ? " · " + ageTxt(m) : "") + (w ? " · " + kgN(w.kg) + " kg" + (w.est ? " (estimado)" : "") : "")));
+    let sub = "";
+    if (w && S.aud === perfil.t) {
+      const { best } = pickSize(w.kg);
+      if (best) {
+        sub = "Tamanho indicado: " + best.lab + " (" + kgRange(best) + ").";
+        if (!adult && m != null && best.hi < 99) {
+          const mu = Perfil.monthsUntil(w.kg, m, perfil.sex, best.hi), nx = sizeRanges().find(r => r.lo > best.lo);
+          if (mu === 0) sub += " Já está no limite do tamanho: veja o próximo.";
+          else if (mu != null && nx) { const wks = Math.round(mu * 4.345); sub += " Deve passar para o " + nx.lab + " em cerca de " + (wks >= 13 ? Math.round(mu) + " meses" : Math.max(wks, 1) + (wks <= 1 ? " semana" : " semanas")) + "."; }
+        }
+      }
+      if (!w.est && Date.now() - (perfil.ts || 0) > 30 * 864e5) sub += " Atualize o peso para uma sugestão melhor.";
+    }
+    if (sub) tx.append(h("small", null, sub));
+    const b = h("button", "btn ghost sm", null, { type: "button" }); b.append(h("span", null, "Editar")); b.addEventListener("click", () => openPerfil());
+    c.append(tx, b); pfBox.appendChild(c);
+  }
+  function applyPerfil() {   // aplica o perfil nos filtros: público e peso
+    if (!perfil) { renderPerfil(); return; }
+    const w = pfKg(perfil); S.aud = perfil.t; taud.set(S.aud); buildAudience();
+    if (w) { S.kgx = w.kg; kgx.value = kgN(w.kg); S.kg = ""; setKg("Peso: " + kgN(w.kg) + " kg"); kgTip(); }
+    render(); renderPerfil();
+  }
+  function openPerfil() {
+    const p = perfil || { t: S.aud };
+    tPf.items([["infantil", "Bebê ou criança"], ["adulto", "Adulto"]], p.t); pfMode(p.t);
+    const [yy, mm] = (p.nasc || "").split("-"); $("pfano").value = yy || ""; $("pfmes").value = mm || ""; $("pfsex").value = p.sex || "";
+    $("pfkg").value = p.kg ? kgN(p.kg) : ""; $("pfcint").value = p.cint || ""; $("pfdel").hidden = !perfil; $("pferr").hidden = true;
+    pf.showModal(); document.body.classList.add("lock"); tPf.refresh();
+  }
+  $("pff").addEventListener("submit", e => {
+    e.preventDefault();
+    const err = m => { $("pferr").textContent = m; $("pferr").hidden = false; };
+    const kg = parseFloat($("pfkg").value.replace(",", ".")) || null, adult = pfT === "adulto";
+    let nasc = null;
+    if (!adult) {
+      if ($("pfano").value && $("pfmes").value) nasc = $("pfano").value + "-" + $("pfmes").value;
+      if (nasc && Perfil.ageMonths(nasc) == null) return err("Confira o mês e o ano de nascimento (até 4 anos).");
+      if (!nasc && !kg) return err("Informe o mês e ano de nascimento ou o peso.");
+      if (kg && (kg < 1.5 || kg > 40)) return err("Peso de bebê ou criança entre 1,5 e 40 kg.");
+    } else if (!kg || kg < 25 || kg > 250) return err("Informe o peso do adulto (25 a 250 kg).");
+    const cint = parseInt($("pfcint").value, 10);
+    savePerfil({ t: pfT, nasc, kg, sex: $("pfsex").value, cint: adult && cint >= 40 && cint <= 250 ? cint : null, ts: Date.now() });
+    pf.close(); applyPerfil();
+  });
+  $("pfdel").addEventListener("click", () => { savePerfil(null); pf.close(); S.kgx = null; kgx.value = ""; kgTip(); setKg("Peso: qualquer"); render(); renderPerfil(); });
+  $("pfx").addEventListener("click", () => pf.close());
+  pf.addEventListener("close", () => document.body.classList.remove("lock"));
+  pf.addEventListener("click", e => { if (e.target === pf) pf.close(); });
+
   let saved = ""; try { saved = localStorage.getItem("rf:uf") || ""; } catch (e) { /* ignora */ }
   if (Cep.NOMES[saved]) { setUF(saved); loadFR().then(() => { if (!FR) cepTipSet("Dados de frete indisponíveis agora."); freeState(); render(); }); }
 
   buildAudience();
+  if (perfil) applyPerfil(); else renderPerfil();
   // handoff skeleton → cards reais
   $("list").classList.add("swap");
   setTimeout(render, calm ? 0 : 280);

@@ -1,6 +1,7 @@
 """Busca de fraldas na API oficial do Mercado Livre (MLB). Requer ml_auth (OAuth)."""
 import json, time, urllib.parse, urllib.request, urllib.error
 import ml_auth
+from images import norm_image
 
 API = "https://api.mercadolibre.com/sites/MLB/search"
 PAGE = 50  # limite da API
@@ -37,7 +38,8 @@ def to_record(it):
         return None
     return {"id": it["id"], "title": it.get("title", ""), "brand": "", "price": float(price),
             "list_price": float(it.get("original_price") or price),
-            "available": _available(it.get("available_quantity")), "url": it.get("permalink", "")}
+            "available": _available(it.get("available_quantity")), "url": it.get("permalink", ""),
+            "image": norm_image(it.get("thumbnail"))}
 
 def records(src, pause=0.5):
     token = ml_auth.access_token()

@@ -9,6 +9,7 @@ import vtex, mercadolivre, ml_auth, awin_feed
 
 COLS = ["date", "store", "product_id", "title", "brand", "line", "size", "kind",
         "units", "price", "list_price", "available", "url"]
+IMAGES = {}   # "loja|id" -> URL da imagem (gravado em data/catalog.json)
 HANDLERS = {"vtex": vtex.records, "mercadolivre": mercadolivre.records, "awin": awin_feed.records}
 
 def keep_title(title, cfg):
@@ -26,11 +27,20 @@ def collect_source(src, cfg, today):
         if p["id"] in seen:
             continue
         seen.add(p["id"])
+        if p.get("image"):
+            IMAGES[f"{src['store']}|{p['id']}"] = p["image"]
         parsed = parse_title(title)
         rows.append([today, src["store"], p["id"], title, parsed.brand or p.get("brand", ""),
                      parsed.line or "", parsed.size or "", parsed.kind, parsed.units or "",
                      f"{p['price']:.2f}", f"{p['list_price']:.2f}", int(p["available"]), p["url"]])
     return rows
+
+def save_catalog():
+    """Junta as imagens de hoje às já conhecidas (a imagem de um produto quase nunca muda) em data/catalog.json."""
+    p = ROOT / "data/catalog.json"
+    old = json.loads(p.read_text(encoding="utf-8")) if p.exists() else {}
+    old.update(IMAGES)
+    p.write_text(json.dumps(dict(sorted(old.items())), ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
 def previous_counts(today):
     """Produtos por loja no último dia anterior (de data/runs), para detectar coleta truncada."""
@@ -81,6 +91,7 @@ def main():
         w = csv.writer(f); w.writerow(COLS); w.writerows(all_rows)
     (ROOT / "data/runs").mkdir(parents=True, exist_ok=True)
     (ROOT / "data/runs" / f"{today}.json").write_text(json.dumps(run, ensure_ascii=False, indent=1))
+    save_catalog()
     for s, r in run["stores"].items():
         print(f"{s}: " + ("PULADA " + r["skipped"] if r["ok"] is None else
               "OK " + str(r["products"]) + (" ⚠ " + r["warning"] if r.get("warning") else "") if r["ok"] else "FALHA " + r["error"]))
