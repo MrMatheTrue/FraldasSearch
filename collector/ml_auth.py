@@ -32,7 +32,10 @@ def save_state(refresh_token: str, path=STATE):
 def load_state(path=STATE):
     if not path.exists():
         return None
-    return json.loads(_openssl(["-d", "-a"], path.read_bytes()))["refresh_token"]
+    try:
+        return json.loads(_openssl(["-d", "-a"], path.read_bytes()))["refresh_token"]
+    except (ValueError, KeyError, TypeError) as e:   # chave errada pode "decifrar" lixo com padding válido
+        raise RuntimeError("ML_TOKEN_KEY não abre o token salvo (chave errada ou arquivo corrompido)") from e
 
 def _post(data: dict) -> dict:
     req = urllib.request.Request(TOKEN_URL, urllib.parse.urlencode(data).encode(),

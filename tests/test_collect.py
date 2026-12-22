@@ -157,3 +157,14 @@ def test_norm_image():
     assert norm_image("https://paguemenos.vteximg.com.br/arquivos/ids/1178054/a_1.jpg?v=1") == "https://paguemenos.vteximg.com.br/arquivos/ids/1178054-300-300/a_1.jpg"
     assert norm_image("http://http2.mlstatic.com/D_1-I.jpg") == "https://http2.mlstatic.com/D_1-I.jpg"
     assert norm_image("javascript:alert(1)") is None and norm_image(None) is None and norm_image("data:image/png;base64,AA") is None
+
+
+def test_merge_uf_nao_perde_dado():
+    from shipping import merge_uf
+    full = {"base": 10.0, "days": "7 dias úteis", "free_min": None, "tested_to": 400}
+    part = {"base": 11.0, "partial": True}
+    assert merge_uf({"SP": None}, {"SP": full})["SP"] == full           # sem resposta: mantém
+    assert merge_uf({"SP": part}, {"SP": full})["SP"] == full           # parcial não troca completo
+    assert merge_uf({"SP": full}, {"SP": part})["SP"] == full           # completo novo vence
+    assert merge_uf({"SP": part}, {"SP": None})["SP"] == part           # parcial é melhor que nada
+    assert merge_uf({"RJ": None}, {}) == {"RJ": None}

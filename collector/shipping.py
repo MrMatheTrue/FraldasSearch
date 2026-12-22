@@ -10,7 +10,7 @@ import vtex
 OUT = ROOT / "site/data/frete.json"
 QTYS = [1, 2, 3, 4, 5, 6, 8, 10, 12, 15, 20, 25, 30]   # sobe até o frete zerar; passos finos para achar o mínimo
 CAP = 400.0      # não simula carrinhos acima disso (frete grátis por valor costuma ficar bem abaixo)
-PAUSE = 1.0      # as lojas limitam chamadas seguidas (HTTP 429)
+PAUSE = 1.5      # as lojas limitam chamadas seguidas (HTTP 429)
 
 # CEPs de referência por UF (capital); o primeiro que a loja aceitar é usado.
 UF_CEPS = {
@@ -118,6 +118,17 @@ def probe_uf(base, sku, uf, sim=simulate):
             break
     return res
 
+def merge_uf(new, old):
+    """Por estado: não perde dado bom. Sem resposta nova, ou resposta parcial (429) quando já havia uma completa,
+    mantém a anterior. Resposta completa nova sempre vence."""
+    out = {}
+    for uf in set(new) | set(old):
+        n, o = new.get(uf), old.get(uf)
+        if n and not n.get("partial"): out[uf] = n
+        elif o and (not n or not o.get("partial")): out[uf] = o
+        else: out[uf] = n or o
+    return {k: out[k] for k in new if k in out} | {k: v for k, v in out.items() if k not in new}
+
 def run(stores, sim=simulate, prev=None):
     out = {}
     for name, base in stores:
@@ -135,6 +146,7 @@ def run(stores, sim=simulate, prev=None):
             misses = 0 if r else misses + 1
             if len(data) == misses == 4:   # 4 primeiras UFs sem nada: a loja não expõe frete por aqui
                 break
+        data = merge_uf(data, (prev or {}).get(name, {}).get("uf", {}))
         got = {k: v for k, v in data.items() if v}
         print(f"{name}: {len(got)} UFs com frete" + (f" (ref. R$ {sku[2]:.2f})" if got else " — pulada"))
         if got:
