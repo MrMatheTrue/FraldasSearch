@@ -34,3 +34,8 @@ Para trocar: substitua esses arquivos mantendo os nomes. Versão vetorial (SVG) 
 - Site: `site/cep.js` converte CEP→UF no navegador (faixas dos Correios; teste em `tests/cep.test.mjs`); só a UF fica em `localStorage` (`rf:uf`). Selo na oferta, filtro "Só com frete grátis" (só liga se alguma loja tem grátis na UF) e ordenação "Menor preço com frete".
 - Campo "Peso": faixa do menu ou valor exato; recomenda o tamanho (mais próximo do meio da faixa) e avisa o tamanho vizinho.
 - Limites assumidos: estimativa por capital; produto de referência; carrinho com 1 item.
+
+## Quanto dura (estimativa)
+- Fonte única: `normalizer/usage.py::TROCAS` (trocas por dia por tamanho; noturna = 1/noite; geriátrica = 4). `build_site.py` envia em `meta.uso`; o site calcula `dias = fraldas do pacote ÷ trocas` e `R$/dia = pacote ÷ dias`.
+- Menu "Uso" no site permite forçar 3–10 trocas/dia (não afeta noturna); "Menor custo por dia" ordena (noturna vai depois, pois não substitui a fralda de dia).
+- Melhorar: ajustar os números da tabela; próximo passo é usar idade/peso exatos informados pelo usuário.

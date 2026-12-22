@@ -3,6 +3,7 @@ import json, pathlib, statistics
 import sys
 sys.path.insert(0, str(pathlib.Path(__file__).parent / "normalizer"))
 from parse import parse_weight
+from usage import TROCAS
 from analyze import load, series, signal, PPU_RANGE
 
 HIST_DAYS = 120
@@ -48,7 +49,7 @@ def main(data="data", out="site/data/deals.json"):
     deals = [d for d in deals if d not in suspect]
     deals.sort(key=lambda d: d["ppu"])
     meta = {"updated": today, "days": len(days), "from": days[0], "n": len(deals),
-            "stores": sorted({d["s"] for d in deals}), "suspect": len(suspect), "hist": days[-HIST_DAYS:]}
+            "stores": sorted({d["s"] for d in deals}), "suspect": len(suspect), "hist": days[-HIST_DAYS:], "uso": TROCAS}
     p = pathlib.Path(out); p.parent.mkdir(parents=True, exist_ok=True)
     p.write_text(json.dumps({"meta": meta, "deals": deals}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print(f"ok: {out} ({len(deals)} ofertas, {p.stat().st_size // 1024} KB)")

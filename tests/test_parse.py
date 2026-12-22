@@ -52,3 +52,15 @@ def test_peso_implausivel_e_ignorado():
     # 10 kg de pacote não é faixa de bebê adulto; "2 a 3 kg" em geriátrica também não
     assert parse_weight("Fralda Geriátrica Plenitud G 2 a 3 kg 8un", adult=True)[2] is True
     assert parse_weight("Fralda Kit 30 a 60 kg G", adult=False)[2] is True
+
+
+# ---- uso (trocas por dia) ----
+from usage import TROCAS
+
+def test_trocas_cobrem_todos_os_tamanhos_e_diminuem_com_a_idade():
+    inf = TROCAS["infantil"]
+    ordem = ["RN", "P", "M", "G", "XG", "XXG", "XXXG"]
+    assert all(z in inf for z in ordem)
+    assert all(inf[a] >= inf[b] for a, b in zip(ordem, ordem[1:]))      # bebê maior usa menos fraldas por dia
+    assert inf["noturna"] == 1 and TROCAS["adulto"]["*"] >= 1
+    assert 86 / inf["XG"] == 17.2                                      # exemplo da Pague Menos: ~17 dias

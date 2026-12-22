@@ -9,7 +9,7 @@ const kgBand = ([a, b]) => a === 0 ? "Até " + b + " kg" : b >= 99 ? "Acima de "
 const kgText = d => (d.ke ? "≈ " : "") + (d.kg[0] === 0 ? "até " + kgN(d.kg[1]) + " kg" : d.kg[1] == null ? "acima de " + kgN(d.kg[0]) + " kg" : kgN(d.kg[0]) + "–" + kgN(d.kg[1]) + " kg");
 const kgFits = (d, band) => !!d.kg && d.kg[0] < band[1] && (d.kg[1] ?? 999) > band[0];
 const KN = { descartavel: "Descartável", calca: "Calça", noturna: "Noturna" };
-const SORTS = [["ppu", "Menor preço por fralda", "Menor por fralda"], ["p", "Menor preço do pacote", "Menor pacote"], ["off", "Maior desconto", "Maior desconto"], ["gap", "Melhor vs. histórico", "Vs. histórico"], ["frt", "Menor preço com frete", "Com frete"]];
+const SORTS = [["ppu", "Menor preço por fralda", "Menor por fralda"], ["p", "Menor preço do pacote", "Menor pacote"], ["off", "Maior desconto", "Maior desconto"], ["gap", "Melhor vs. histórico", "Vs. histórico"], ["frt", "Menor preço com frete", "Com frete"], ["dia", "Menor custo por dia", "Por dia"]];
 const PAGE = 24, NS = "http://www.w3.org/2000/svg";
 const fine = matchMedia("(pointer:fine)").matches, calm = matchMedia("(prefers-reduced-motion:reduce)").matches;
 const brl = (n, mx = 2) => n.toLocaleString("pt-BR", { style: "currency", currency: "BRL", minimumFractionDigits: 2, maximumFractionDigits: mx });
@@ -36,13 +36,28 @@ function svgUse(id, cls, vb) {
 
 /* ---------- estado ---------- */
 let D = [], M = {}, shown = 0, view = [];
-const S = { uf: "", free: false, kgx: null, kg: "", aud: "infantil", sz: "", kd: "", st: "", so: "ppu", good: false, fav: false, q: "" };
+const S = { tpd: "", uf: "", free: false, kgx: null, kg: "", aud: "infantil", sz: "", kd: "", st: "", so: "ppu", good: false, fav: false, q: "" };
 const isAdult = d => d.k === "geriatrica";
 const inAud = d => (S.aud === "adulto") === isAdult(d);
 const szLabel = (z, adult) => adult && z === "XG" ? "EG/XG" : z;
 let favs = new Set();
 try { favs = new Set(JSON.parse(localStorage.getItem("rf:fav") || "[]")); } catch (e) { /* sem storage: favoritos só na sessão */ }
 const saveFavs = () => { try { localStorage.setItem("rf:fav", JSON.stringify([...favs])); } catch (e) { /* ignora */ } };
+
+/* ---------- duração estimada: fraldas do pacote ÷ trocas por dia (tabela em meta.uso, vinda de normalizer/usage.py) ---------- */
+const TPD_OPTS = ["3", "4", "5", "6", "7", "8", "10"];
+function tpd(d) {
+  const t = M.uso && M.uso[isAdult(d) ? "adulto" : "infantil"]; if (!t) return null;
+  if (!isAdult(d) && d.k === "noturna") return t.noturna ?? null;       // noturna: 1 por noite, não segue o ajuste
+  return S.tpd ? +S.tpd : (t[d.sz] ?? t["*"] ?? null);
+}
+const dias = d => { const t = tpd(d); return t ? d.u / t : null; };
+const custoDia = d => { const n = dias(d); return n ? d.p / n + (d.k === "noturna" ? 1e6 : 0) : 1e9; };   // noturna (1/noite) não substitui a fralda de dia: vai depois
+function duraTxt(n) {
+  if (n < 1.5) return "1 dia";
+  if (n >= 60) { const m = Math.round(n / 30 * 2) / 2; return String(m).replace(".", ",") + " meses"; }
+  return Math.round(n) + " dias";
+}
 
 /* ---------- frete por estado (CEP -> UF só no navegador; guardamos apenas a UF) ---------- */
 let FR = null, frP = null;
@@ -269,6 +284,12 @@ function card(d, i) {
   b.append(h("small", null, "Por fralda"), h("strong", null, unit(d.ppu)), h("em", null, "valor unitário"));
   pr.append(a, b);
 
+  let duEl = null; const nd = dias(d);
+  if (nd) {
+    duEl = h("div", "dura", null, { title: "Estimativa: média de trocas por dia do tamanho. Varia de criança para criança." });
+    const tx = h("span"); tx.append(h("b", null, "Dura cerca de " + duraTxt(nd)), h("small", null, " · " + tpd(d) + (tpd(d) === 1 ? " troca" : " trocas") + " por dia · " + brlN(d.p / nd) + " por dia"));
+    duEl.append(svgUse("i-cal", "ic"), tx);
+  }
   let frEl = null;
   if (S.uf && FR) {
     const fr = frete(d), f = h("div", "frt");
@@ -292,7 +313,7 @@ function card(d, i) {
   go.addEventListener("click", () => { go.style.setProperty("--dur", "1100ms"); go.classList.remove("loading"); void go.offsetWidth; go.classList.add("loading");
     go.querySelector(".fill").addEventListener("animationend", () => go.classList.remove("loading"), { once: true }); });
   ft.append(heartBtn(d), go);
-  c.append(hd, pr); if (frEl) c.append(frEl); c.append(hi, ft);
+  c.append(hd, pr); if (duEl) c.append(duEl); if (frEl) c.append(frEl); c.append(hi, ft);
   return c;
 }
 
@@ -302,10 +323,10 @@ function filtered() {
   const r = D.filter(d => inAud(d) && (!S.sz || d.sz === S.sz) && (S.kgx != null ? (!!d.kg && d.kg[0] <= S.kgx && S.kgx <= (d.kg[1] ?? 999)) : (!S.kg || kgFits(d, S.kg.split("-").map(Number)))) && (!S.free || (frete(d) || {}).k === "free") && (!S.kd || d.k === S.kd) && (!S.st || d.s === S.st) &&
     (!S.good || d.sig === "COMPRE" || d.sig === "BOM") && (!S.fav || favs.has(d.url)) &&
     words.every(w => d.t.toLowerCase().includes(w) || d.s.toLowerCase().includes(w)));
-  const key = { ppu: d => d.ppu, p: d => d.p, off: d => -d.off, gap: d => -(d.gap ?? -999), frt: comFrete }[S.so];
+  const key = { ppu: d => d.ppu, p: d => d.p, off: d => -d.off, gap: d => -(d.gap ?? -999), frt: comFrete, dia: custoDia }[S.so];
   return r.sort((a, b) => key(a) - key(b) || a.ppu - b.ppu);
 }
-function active() { return !!(S.kgx != null || S.free || S.kg || S.sz || S.kd || S.st || S.good || S.fav || S.q.trim() || S.so !== "ppu"); }
+function active() { return !!(S.tpd || S.kgx != null || S.free || S.kg || S.sz || S.kd || S.st || S.good || S.fav || S.q.trim() || S.so !== "ppu"); }
 function render() {
   view = filtered(); shown = 0;
   const L = $("list"); L.replaceChildren(); L.removeAttribute("aria-busy"); L.classList.remove("swap");
@@ -367,6 +388,9 @@ fetch("/data/deals.json").then(r => { if (!r.ok) throw 0; return r.json(); }).th
   const kgOpts = () => [["", "Qualquer peso"], ...KG_BANDS[S.aud].map(b => [b.join("-"), kgBand(b)])];
   const setKg = Menu($("mkg"), kgOpts, () => S.kg, (v, t) => { S.kg = v; S.kgx = null; kgx.value = ""; kgTip(); setKg("Peso: " + (v ? t.toLowerCase() : "qualquer")); render(); });
 
+  const setTr = Menu($("mtr"), () => [["", "Automático (por tamanho)"], ...TPD_OPTS.map(n => [n, n + " trocas por dia"])], () => S.tpd,
+    (v, t) => { S.tpd = v; setTr(v ? "Uso: " + v + "/dia" : "Uso: auto"); render(); });
+
   // peso exato: recomenda o tamanho e avisa quando o bebê está perto da troca
   const kgx = $("kgx"), kgtip = $("kgtip"), cepIn = $("cep"), ceptip = $("ceptip"), freeBtn = $("free");
   const kgRange = r => r.lo === 0 ? "até " + kgN(r.hi) + " kg" : r.hi >= 99 ? "acima de " + kgN(r.lo) + " kg" : kgN(r.lo) + "–" + kgN(r.hi) + " kg";
@@ -424,7 +448,7 @@ fetch("/data/deals.json").then(r => { if (!r.ok) throw 0; return r.json(); }).th
   function buildAudience() {
     const adult = S.aud === "adulto", pool = D.filter(inAud);
     const sizes = SZ.filter(z => pool.some(d => d.sz === z));
-    S.sz = ""; S.kd = ""; S.kg = ""; S.kgx = null; kgx.value = ""; kgTip(); setKg("Peso: qualquer");
+    S.sz = ""; S.kd = ""; S.kg = ""; S.kgx = null; kgx.value = ""; kgTip(); setKg("Peso: qualquer"); S.tpd = ""; setTr("Uso: auto");
     tsz.items([["", "Todos"], ...sizes.map(z => [z, szLabel(z, adult), "Tamanho " + szLabel(z, adult)])]);
     $("kdrow").hidden = adult; if (!adult) tkd.set("", true);
     car.replaceChildren(); cards = [];
@@ -451,8 +475,8 @@ fetch("/data/deals.json").then(r => { if (!r.ok) throw 0; return r.json(); }).th
   if (!sigs) { const g = $("good"); g.disabled = true; $("goodh").textContent = "disponível em breve"; }
 
   holdToConfirm($("clr"), 700, () => {
-    Object.assign(S, { kgx: null, free: false, kg: "", sz: "", kd: "", st: "", so: "ppu", good: false, fav: false, q: "" });
-    q.value = ""; closeS(); tsz.set(""); tkd.set(""); setSt("Todas as lojas"); setSo(SORTS[0][2]); setKg("Peso: qualquer");
+    Object.assign(S, { tpd: "", kgx: null, free: false, kg: "", sz: "", kd: "", st: "", so: "ppu", good: false, fav: false, q: "" });
+    q.value = ""; closeS(); tsz.set(""); tkd.set(""); setSt("Todas as lojas"); setSo(SORTS[0][2]); setKg("Peso: qualquer"); setTr("Uso: auto");
     kgx.value = ""; kgTip(); freeBtn.setAttribute("aria-checked", "false");
     $("good").setAttribute("aria-checked", "false"); $("favbtn").setAttribute("aria-pressed", "false"); render();
   });
