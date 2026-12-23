@@ -1,0 +1,37 @@
+{
+ "date": "2026-12-23",
+ "stores": {
+  "Pague Menos": {
+   "ok": false,
+   "error": "https://www.paguemenos.com.br/api/catalog_system/pub/products/search?ft=fralda&_from=150&_to=199: HTTP Error 500: Internal Server Error"
+  },
+  "Americanas": {
+   "ok": true,
+   "products": 111
+  },
+  "Farmácia Indiana": {
+   "ok": true,
+   "products": 447
+  },
+  "Mercado Livre": {
+   "ok": null,
+   "skipped": "variável ML_CLIENT_ID não definida"
+  },
+  "Panvel": {
+   "ok": null,
+   "skipped": "secret AWIN_FEED_PANVEL ausente (crie o feed na Awin e cadastre a URL no GitHub)"
+  },
+  "Drogal": {
+   "ok": null,
+   "skipped": "secret AWIN_FEED_DROGAL ausente (crie o feed na Awin e cadastre a URL no GitHub)"
+  },
+  "Drogaria Catarinense": {
+   "ok": null,
+   "skipped": "secret AWIN_FEED_CATARINENSE ausente (crie o feed na Awin e cadastre a URL no GitHub)"
+  },
+  "Farmácia Preço Popular": {
+   "ok": null,
+   "skipped": "secret AWIN_FEED_PRECO_POPULAR ausente (crie o feed na Awin e cadastre a URL no GitHub)"
+  }
+ }
+}
