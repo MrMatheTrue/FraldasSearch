@@ -11,6 +11,7 @@ OUT = ROOT / "site/data/frete.json"
 QTYS = [1, 2, 3, 4, 5, 6, 8, 10, 12, 15, 20, 25, 30]   # sobe até o frete zerar; passos finos para achar o mínimo
 CAP = 400.0      # não simula carrinhos acima disso (frete grátis por valor costuma ficar bem abaixo)
 PAUSE = 1.5      # as lojas limitam chamadas seguidas (HTTP 429)
+BUDGET = 600.0   # segundos no total para o frete (o que não der fica com o dado anterior e entra no dia seguinte)
 
 # CEPs de referência por UF (capital); o primeiro que a loja aceitar é usado.
 UF_CEPS = {
@@ -129,9 +130,14 @@ def merge_uf(new, old):
         else: out[uf] = n or o
     return {k: out[k] for k in new if k in out} | {k: v for k, v in out.items() if k not in new}
 
-def run(stores, sim=simulate, prev=None):
+def run(stores, sim=simulate, prev=None, budget=BUDGET, clock=time.monotonic, today=None):
     out = {}
-    for name, base in stores:
+    start = clock()
+    ufs = list(UF_CEPS)
+    k = (today or dt.date.today()).toordinal() % len(ufs)    # começa em um estado diferente a cada dia: ninguém fica sem atualizar
+    ufs = ufs[k:] + ufs[:k]
+    for n, (name, base) in enumerate(stores):
+        deadline = start + budget * (n + 1) / len(stores)   # cada loja tem a sua fatia do tempo
         try:
             sku = reference_sku(base)
         except Exception as e:
@@ -140,7 +146,9 @@ def run(stores, sim=simulate, prev=None):
             if prev and name in prev: out[name] = prev[name]
             continue
         data, misses = {}, 0
-        for uf in UF_CEPS:
+        for uf in ufs:
+            if clock() > deadline:
+                print(f"{name}: tempo esgotado em {len(data)} UFs; o resto mantém o dado anterior"); break
             r = probe_uf(base, sku, uf, sim)
             data[uf] = r
             misses = 0 if r else misses + 1

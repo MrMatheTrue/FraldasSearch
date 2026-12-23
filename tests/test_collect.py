@@ -168,3 +168,17 @@ def test_merge_uf_nao_perde_dado():
     assert merge_uf({"SP": full}, {"SP": part})["SP"] == full           # completo novo vence
     assert merge_uf({"SP": part}, {"SP": None})["SP"] == part           # parcial é melhor que nada
     assert merge_uf({"RJ": None}, {}) == {"RJ": None}
+
+
+def test_frete_respeita_orcamento_de_tempo(monkeypatch):
+    import datetime, shipping
+    monkeypatch.setattr(shipping, "reference_sku", lambda base: ("1", "1", 30.0))
+    ticks = iter(range(0, 10000, 10))                  # cada leitura do relógio avança 10 s
+    calls = []
+    def fake_probe(base, sku, uf, sim):
+        calls.append(uf); return {"base": 9.9, "days": "5 dias úteis", "free_min": None, "tested_to": 400}
+    monkeypatch.setattr(shipping, "probe_uf", fake_probe)
+    out = shipping.run([("L", "https://x")], prev={}, budget=100, clock=lambda: next(ticks), today=datetime.date(2026, 12, 23))
+    assert 0 < len(calls) < 27                          # parou por tempo
+    assert calls[0] == list(shipping.UF_CEPS)[datetime.date(2026, 12, 23).toordinal() % 27]   # rodízio diário
+    assert set(out["L"]["uf"]) == set(calls)
