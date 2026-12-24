@@ -182,3 +182,18 @@ def test_frete_respeita_orcamento_de_tempo(monkeypatch):
     assert 0 < len(calls) < 27                          # parou por tempo
     assert calls[0] == list(shipping.UF_CEPS)[datetime.date(2026, 12, 23).toordinal() % 27]   # rodízio diário
     assert set(out["L"]["uf"]) == set(calls)
+
+
+def test_vtex_tenta_de_novo_em_500(monkeypatch):
+    import io, urllib.error, urllib.request, vtex
+    monkeypatch.setattr(vtex.time, "sleep", lambda s: None)
+    n = {"c": 0}
+    def fake(req, timeout=0):
+        n["c"] += 1
+        if n["c"] < 5: raise urllib.error.HTTPError("u", 500, "err", {}, io.BytesIO(b""))
+        return io.BytesIO(b"[]")
+    monkeypatch.setattr(urllib.request, "urlopen", fake)
+    assert vtex._get("https://x/api") == [] and n["c"] == 5       # 4 falhas e sucesso na 5ª
+    n["c"] = -99
+    import pytest
+    with pytest.raises(RuntimeError): vtex._get("https://x/api")

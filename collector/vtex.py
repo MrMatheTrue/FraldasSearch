@@ -5,7 +5,9 @@ from images import norm_image
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/124 Safari/537.36"
 PAGE = 50
 
-def _get(url, retries=3):
+BACKOFF = (3, 8, 20, 45)   # HTTP 500 da VTEX costuma passar em segundos; em 23/12 três tentativas rápidas não bastaram
+
+def _get(url, retries=5):
     for i in range(retries):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json"})
@@ -14,7 +16,7 @@ def _get(url, retries=3):
         except (urllib.error.URLError, TimeoutError, ValueError) as e:
             if i == retries - 1:
                 raise RuntimeError(f"{url}: {e}")
-            time.sleep(2 * (i + 1))
+            time.sleep(BACKOFF[min(i, len(BACKOFF) - 1)])
 
 def best_offer(product):
     """Melhor oferta disponível do 1º SKU (menor preço). Retorna (price, list_price, available)."""
