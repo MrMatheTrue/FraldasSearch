@@ -1,428 +1,705 @@
 store,title,size,kind,units,price_today,ppu_today,lowest_ppu,lowest_date,signal,obs_days
-Americanas,FRALDA INFANTIL BASIC CARE MEGA XXG - 8X20,XXG,descartavel,160,24.99,0.156,0.156,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Kind Baby Hiper P 81 Unidades,P,descartavel,81,36.99,0.457,0.457,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Kind Baby Hiper M 70 Unidades,M,descartavel,70,34.58,0.494,0.494,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Flock Baby Tamanho M 46 Unidades,M,descartavel,46,29.73,0.646,0.646,2026-12-21,COLETANDO,3
-Americanas,Fralda Descartável Hipoalergênica Basic+ Care P 20un Até 5kg,P,descartavel,20,12.99,0.649,0.649,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Sempre Sequinha Mega Flock Baby P 42 Unidades,P,descartavel,42,28.99,0.690,0.690,2026-12-21,COLETANDO,3
-Americanas,Fralda Descartável Basic+ Care M 18un 5 a 9kg,M,descartavel,18,12.99,0.722,0.722,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Personal Baby Protect & Sec P 44 Unidades,P,descartavel,44,31.79,0.723,0.650,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Flock Baby Ultra Absorção P 50 Unidades,P,descartavel,50,36.99,0.740,0.740,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Turma da Mônica Baby M 80 Unidades,M,descartavel,80,59.80,0.747,0.747,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Flock Baby Sempre Sequinha Mega M 38 Unidades,M,descartavel,38,28.99,0.763,0.763,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Flock Baby Ultra Absorção M 48 Unidades,M,descartavel,48,36.99,0.771,0.771,2026-12-21,COLETANDO,3
-Farmácia Indiana,"Fralda Protect & Sec Personal M 5–9,5 kg 40 Unidades",M,descartavel,40,31.79,0.795,0.715,2026-12-21,COLETANDO,3
-Americanas,Fralda Descartável Basic+ Care G 16un 9 a 12kg,G,descartavel,16,12.99,0.812,0.812,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Personal Baby Protect & Sec Personal M 70 Unidades,M,descartavel,70,56.99,0.814,0.814,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Flock Baby Shortinho M 72 Unidades,M,descartavel,72,59.99,0.833,0.833,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartavel Kind Baby Xxg 38 Unidades,,descartavel,38,32.87,0.865,0.865,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Flock Baby Sempre Sequinha Hiper P 76 Unidades,P,descartavel,76,65.90,0.867,0.697,2026-12-22,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Turma da Mônica Baby Mega P 62 Unidades,P,descartavel,62,53.99,0.871,0.693,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Turma da Mônica Baby G 68 Unidades,G,descartavel,68,59.80,0.879,0.879,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Flock Baby Ultra Absorção G 42 Unidades,G,descartavel,42,36.99,0.881,0.881,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Ultrasec Galinha Pintadinha Babysec P 42 Unidades,P,descartavel,42,37.39,0.890,0.890,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Ultrasec Babysec Giga M 92 Unidades,M,descartavel,92,82.90,0.901,0.901,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Babysec Ultrasec Hiper Galinha Pintadinha P 72 Unidades,P,descartavel,72,64.99,0.903,0.903,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Flock Baby Sempre Sequinha Mega G 32 Unidades,G,descartavel,32,28.99,0.906,0.906,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Flock Baby Sempre Sequinha Hiper M 72 Unidades,M,descartavel,72,65.90,0.915,0.736,2026-12-22,COLETANDO,3
-Americanas,Fralda Descartável Dermatologicamente Testada Personal Protect & Sec P 44un,P,descartavel,44,40.99,0.932,0.932,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Personal Baby Protect & Sec Personal G 34 Unidades,G,descartavel,34,31.79,0.935,0.841,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Flock Baby XXG 34 Unidades,XXG,descartavel,34,31.90,0.938,0.938,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Personal Baby Protect & Sec Personal G 60 Unidades,G,descartavel,60,56.99,0.950,0.950,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Babysec Ultrasec Hiper Galinha Pintadinha M 68 Unidades,M,descartavel,68,64.99,0.956,0.956,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Flock Baby Sempre Sequinha Mega XG 30 Unidades,XG,descartavel,30,28.99,0.966,0.966,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Flock Baby Premium Jumbo RN 36 Unidades,RN,descartavel,36,34.90,0.969,0.969,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Personal Baby Premium Protection 3D Mega P 40 Unidades,P,descartavel,40,38.89,0.972,0.972,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Babysec Ultrasec Galinha Pintadinha M 38 Unidades,M,descartavel,38,37.39,0.984,0.984,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Turma da Mônica Baby XG 60 Unidades,XG,descartavel,60,59.80,0.997,0.997,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Shortinho Flock Baby G 60 Unidades,G,descartavel,60,59.99,1.000,1.000,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Flock Baby Shortinho M 100 Unidades,M,descartavel,100,101.99,1.020,0.790,2026-12-22,COLETANDO,3
-Americanas,Fralda Descartável Personal Protect & Sec M 40un 5 a 9kg,M,descartavel,40,40.99,1.025,1.025,2026-12-22,COLETANDO,2
-Farmácia Indiana,Fralda Descartável Pampers SuperSequinha M 68 Unidades,M,descartavel,68,69.90,1.028,1.028,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Flock Baby Sempre Sequinha Hiper G 64 Unidades,G,descartavel,64,65.90,1.030,0.828,2026-12-22,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Flock Baby Sempre Sequinha Mega XXG 28 Unidades,XXG,descartavel,28,28.99,1.035,1.035,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Infantil Babysec Ultrasec G 80 Unidades,G,descartavel,80,82.90,1.036,1.036,2026-12-21,COLETANDO,3
-Americanas,Fralda Descartável Hipoalergênica Basic+ Care Pants M 20un,M,calca,20,20.99,1.049,1.049,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Baby Mega Turma da Mônica M 50 Unidades,M,descartavel,50,53.99,1.080,0.860,2026-12-21,COLETANDO,3
-Americanas,Fralda Descartável Basic+ Care XXG 12un,XXG,descartavel,12,12.99,1.083,1.083,2026-12-21,COLETANDO,3
-Americanas,Fralda Descartável Basic+ Care XG 12un 12 a 15kg,XG,descartavel,12,12.99,1.083,1.083,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Babysec Ultrasec Hiper G 60 Unidades,G,descartavel,60,64.99,1.083,1.083,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Premium Mega Babysec Tamanho P 34 Unidades,P,descartavel,34,36.90,1.085,1.085,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Flock Baby Ultra Absorção XG 34 Unidades,XG,descartavel,34,36.99,1.088,1.088,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Babysec Ultrasec Giga XG 76 Unidades,XG,descartavel,76,82.90,1.091,1.091,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Sempre Sequinha Hiper Flock Baby XG 60 Unidades,XG,descartavel,60,65.90,1.098,0.883,2026-12-22,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Flock Baby Shortinho Maxxi Bag G 92 Unidades,G,descartavel,92,101.99,1.109,0.859,2026-12-22,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Pampers Pants Ajuste Total M 108 Unidades,M,calca,108,119.90,1.110,1.110,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Personal Baby Protect & Sec XXG 28 Unidades,XXG,descartavel,28,31.79,1.135,1.021,2026-12-21,COLETANDO,3
-Farmácia Indiana,"Fralda Personal Baby Protect & Sec Personal XG (11,5–15 kg) 28 Unidades",XG,descartavel,28,31.79,1.135,1.021,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Personal Baby Protect & Sec XXG 50 Unidades,XXG,descartavel,50,56.99,1.140,1.140,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Personal Baby Protect & Sec Personal XG 50 Unidades,XG,descartavel,50,56.99,1.140,1.140,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Personal Baby Premium Protection 3D Mega M 34 Unidades,M,descartavel,34,38.89,1.144,1.144,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Premium Hiper Babysec M 68 Unidades,M,descartavel,68,77.89,1.145,1.131,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável UltraSec Shortinho Babysec M 26 Unidades,M,descartavel,26,29.89,1.150,1.150,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Personal Baby Total Protect Pants M 52 Unidades,M,calca,52,59.89,1.152,1.152,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Premium Mega Babysec Tamanho M 32 Unidades,M,descartavel,32,36.90,1.153,1.153,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Flock Baby Ultra Absorção XXG 32 Unidades,XXG,descartavel,32,36.99,1.156,1.156,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Babysec Ultrasec Hiper XG 56 Unidades,XG,descartavel,56,64.99,1.161,1.161,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Pampers SuperSequinha G 60 Unidades,G,descartavel,60,69.90,1.165,1.165,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Supersequinha Pampers M (6–10 kg) 90 Unidades,M,descartavel,90,104.89,1.165,1.165,2026-12-23,COLETANDO,3
-Americanas,Fralda Descartável Hipoalergênica Basic+ Care Pants Jumbinho M 18un,M,calca,18,20.99,1.166,1.166,2026-12-21,COLETANDO,3
-Farmácia Indiana,"Fralda Descartável Babysec Ultrasec G (8,5–12 kg) 32 Unidades",G,descartavel,32,37.39,1.168,1.168,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda-Calça Mamypoko Superproteção M 34 Unidades,M,calca,34,39.89,1.173,1.173,2026-12-21,COLETANDO,3
-Americanas,Fraldas Huggies Rápida Absorção Mega P com 46 unidades,P,descartavel,46,53.99,1.174,1.174,2026-12-21,COLETANDO,3
-Americanas,Fralda Descartável Babysec Galinha Pintadinha Ultrasec P 28un,P,descartavel,28,32.99,1.178,1.178,2026-12-21,COLETANDO,3
-Americanas,Fralda Descartável Pampers Supersequinha P 42 Unidades,P,descartavel,42,49.99,1.190,1.190,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Turma da Mônica Baby XXG 50 Unidades,XXG,descartavel,50,59.80,1.196,1.196,2026-12-21,COLETANDO,3
-Americanas,Fralda 30 Unidades P Pom Pom Derma Protek Proteção Antiassaduras,P,descartavel,30,35.99,1.200,1.200,2026-12-22,COLETANDO,2
-Americanas,Fralda Descartável Personal Protect & Sec G 34un,G,descartavel,34,40.99,1.206,1.206,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Huggies Máxima Proteção P 48 Unidades,P,descartavel,48,57.89,1.206,1.206,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Babysec Ultrasec Giga XXG 68 Unidades,XXG,descartavel,68,82.90,1.219,1.219,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Huggies Roupinha Proteção Acolchoada Pants M 100 Unidades,M,calca,100,122.19,1.222,1.222,2026-12-23,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Turma da Mônica Baby Mega G (7–11 kg) 44 Unidades,G,descartavel,44,53.99,1.227,0.977,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Babysec Ultrasec Galinha Pintadinha XG 30 Unidades,XG,descartavel,30,37.39,1.246,1.246,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Pampers SuperSequinha XG 56 Unidades,XG,descartavel,56,69.90,1.248,1.248,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Huggies Máxima Proteção M 104 Unidades,M,descartavel,104,129.89,1.249,1.099,2026-12-21,COLETANDO,3
-Americanas,Fralda Descartável Pampers Supersequinha M 40 unidades,M,descartavel,40,49.99,1.250,1.250,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Flock Baby Shortinho XXG 48 Unidades,XXG,descartavel,48,59.99,1.250,1.250,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Flock Baby Shortinho XG 48 Unidades,XG,descartavel,48,59.99,1.250,1.250,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Huggies Descartável Premium Natural Care RN 34 Unidades,RN,descartavel,34,42.89,1.261,1.261,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Flock Baby Sempre Sequinha Hiper XXG 52 Unidades,XXG,descartavel,52,65.90,1.267,1.019,2026-12-22,COLETANDO,3
-Americanas,Fralda Descartável Babysec Galinha Pintadinha Jumbo M 26un,M,descartavel,26,32.99,1.269,1.269,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Flock Baby Calça Maxxi Bag xG 80 Unidades,,calca,80,101.99,1.275,0.987,2026-12-22,COLETANDO,3
-Farmácia Indiana,Fralda Pampers Pants Ajuste Total Max G (9-13kg) 94 Unidades,G,calca,94,119.90,1.276,1.276,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Pampers Confort Sec Super P 5–8 kg 72 Unidades,P,descartavel,72,92.09,1.279,1.279,2026-12-23,COLETANDO,3
-Americanas,Fralda Descartável Pompom Derma Protek M 28un,M,descartavel,28,35.99,1.285,1.285,2026-12-21,COLETANDO,3
-Americanas,Fraldas Huggies Rápida Absorção Mega M com 42 unidades,M,descartavel,42,53.99,1.285,1.285,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Turma da Mônica Baby Mega XG 42 Unidades,XG,descartavel,42,53.99,1.285,1.024,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Calça Superproteção Hiper Mamypoko M 54 Unidades,M,calca,54,69.90,1.294,1.294,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Babysec Ultrasec Giga XXXG 64 Unidades,XXXG,descartavel,64,82.90,1.295,1.295,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Personal Premium Protection 3D Mega G 30 Unidades,G,descartavel,30,38.89,1.296,1.296,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Babysec Hiper Premium G 60 Unidades,G,descartavel,60,77.89,1.298,1.282,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Calça Dia e Noite Mamypoko P 46 Unidades,P,calca,46,59.90,1.302,1.302,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Shortinho Flock Baby M 36 Unidades,M,descartavel,36,46.90,1.303,1.111,2026-12-22,COLETANDO,3
-Farmácia Indiana,Fralda Pampers SuperSequinha G 80 Unidades,G,descartavel,80,104.89,1.311,1.311,2026-12-23,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Pampers Confort Sec Super M (6–10kg) 70 Unidades,M,descartavel,70,92.09,1.316,1.316,2026-12-23,COLETANDO,3
-Americanas,Fralda Calça Dermatologicamente Testada Personal Baby Total Protect M 28un,M,calca,28,36.99,1.321,1.321,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Pampers Pants Ajuste Total G 90 Unidades,G,calca,90,119.90,1.332,1.332,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Babysec Ultrasec Galinha Pintadinha XXG (acima de 18 kg) 28 Unidades,XXG,descartavel,28,37.39,1.335,1.335,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Babysec Ultrasec Hiper Galinha Pintadinha XXG 48 Unidades,XXG,descartavel,48,64.99,1.354,1.354,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Babysec UltraSec Shortinho Mega Tamanho G 22 Unidades,G,descartavel,22,29.89,1.359,1.359,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Personal Baby Total Protect Pants Personal G 44 Unidades,G,calca,44,59.89,1.361,1.361,2026-12-21,COLETANDO,3
-Americanas,Fralda Descartável Noturna Huggies Supreme Care Máxima Proteção P 48un,P,noturna,48,65.99,1.375,1.375,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Huggies Máxima Proteção M 72 Unidades,M,descartavel,72,99.39,1.380,1.380,2026-12-23,COLETANDO,3
-Farmácia Indiana,Fralda Huggies Roupinha Proteção Acolchoada Pants G 88 Unidades,G,calca,88,122.19,1.389,1.389,2026-12-23,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Pampers Confort Sec M 108 Unidades,M,descartavel,108,149.99,1.389,1.389,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Babysec Premium Hiper XG 56 Unidades,XG,descartavel,56,77.89,1.391,1.373,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Pampers SuperSequinha XXG 50 Unidades,XXG,descartavel,50,69.90,1.398,1.398,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Huggies Máxima Proteção Tamanho G 92 Unidades,G,descartavel,92,129.89,1.412,1.242,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Shortinho Flock Baby XXG 72 Unidades,XXG,descartavel,72,101.99,1.417,1.097,2026-12-22,COLETANDO,3
-Farmácia Indiana,Fralda Babysec Premium Mega Tamanho G 26 Unidades,G,descartavel,26,36.90,1.419,1.419,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Mamypoko Calça Superproteção G 28 Unidades,G,calca,28,39.89,1.425,1.425,2026-12-21,COLETANDO,3
-Farmácia Indiana,Huggies Fralda Descartável Premium Natural Care Hipoalergênica M - 78 UN,M,descartavel,78,111.39,1.428,1.428,2026-12-23,COLETANDO,3
-Farmácia Indiana,Huggies Fralda Descartável Premium Natural Hipoalergênica Care P - 36UN,P,descartavel,36,51.59,1.433,1.433,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Huggies Máxima Proteção M 40 Unidades,M,descartavel,40,57.89,1.447,1.447,2026-12-21,COLETANDO,3
-Farmácia Indiana,"Fralda Premium Shortinho Babysec M (5–9,5 kg) 30 Unidades",M,descartavel,30,43.69,1.456,1.456,2026-12-23,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Pampers Pants Ajuste Total XG 82 Unidades,XG,calca,82,119.90,1.462,1.462,2026-12-21,COLETANDO,3
-Americanas,Fralda Descartável Dermatologicamente Testada Personal Protect & Sec XG 28un,XG,descartavel,28,40.99,1.464,1.464,2026-12-21,COLETANDO,3
-Americanas,Fralda Descartável Personal Baby Protect & Sec 28un XXG 14 a 18kg,XXG,descartavel,28,40.99,1.464,1.464,2026-12-21,COLETANDO,3
-Americanas,Fralda Descartável Pampers Supersequinha G 34 Unidades,G,descartavel,34,49.99,1.470,1.470,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável UltraSec Shortinho Mega Babysec XG 20 Unidades,XG,descartavel,20,29.89,1.494,1.494,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Babysec UltraSec Shortinho Mega XXG 20 Unidades,XXG,descartavel,20,29.89,1.494,1.494,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Personal Baby Premium Protection 3D Mega XG 26 Unidades,XG,descartavel,26,38.89,1.496,1.496,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Personal Baby Total Protect Pants XG 40 Unidades,XG,calca,40,59.89,1.497,1.497,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Babysec Premium Hiper XXG 52 Unidades,XXG,descartavel,52,77.89,1.498,1.479,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Pampers Supersequinha XG 70 Unidades,XG,descartavel,70,104.89,1.498,1.498,2026-12-23,COLETANDO,3
-Americanas,Fralda Descartável Hipoalergênica Basic+ Care Pants XXG 14un,XXG,calca,14,20.99,1.499,1.499,2026-12-21,COLETANDO,3
-Americanas,Fralda Descartável Hipoalergênica Basic+ Care Pants XG 14un,XG,calca,14,20.99,1.499,1.499,2026-12-21,COLETANDO,3
-Americanas,Fralda Infantil Babysec UltraSec Galinha Pintadinha G 22un,G,descartavel,22,32.99,1.500,1.500,2026-12-22,COLETANDO,2
-Americanas,Fralda Descartável Dermatologicamente Testada Pompom Derma Protek G 24un,G,descartavel,24,35.99,1.500,1.500,2026-12-21,COLETANDO,3
-Americanas,Fraldas Huggies Rápida Absorção Mega G com 36 unidades,G,descartavel,36,53.99,1.500,1.500,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Turma da Mônica Baby Mega XXG 36 Unidades,XXG,descartavel,36,53.99,1.500,1.194,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Huggies Máxima Proteção G 66 Unidades,G,descartavel,66,99.39,1.506,1.506,2026-12-23,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Mamypoko Calça SuperProteção Hiper G 46 Unidades,G,calca,46,69.90,1.520,1.520,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Huggies Roupinha Proteção Acolchoada Pants XG 80 Unidades,XG,calca,80,122.19,1.527,1.527,2026-12-23,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Pampers Confort Sec Super G 60 Unidades,G,descartavel,60,92.09,1.535,1.535,2026-12-23,COLETANDO,3
-Farmácia Indiana,Fralda Babysec Premium Mega XXG 24 Unidades,XXG,descartavel,24,36.90,1.537,1.537,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Babysec Premium Mega Tamanho XG 11-14 kg 24 Unidades,XG,descartavel,24,36.90,1.537,1.537,2026-12-21,COLETANDO,3
-Americanas,Fralda Descartável Dermatologicamente Testada Personal Total Protect Pants G 24un,G,calca,24,36.99,1.541,1.541,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Pampers Confort Sec P 50 Unidades,P,descartavel,50,77.19,1.544,1.544,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável UltraSec Hiper Babysec Galinha Pintadinha XXXG 42 Unidades,XXXG,descartavel,42,64.99,1.547,1.547,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Pampers Recém Nascido Premium Care RN 36 Unidades,RN,descartavel,36,55.90,1.553,1.553,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Babysec Ultrasec Mega Galinha Pintadinha XXXG 24 Unidades,XXXG,descartavel,24,37.39,1.558,1.558,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Pampers Pants Ajuste Total P 32 Unidades,P,calca,32,49.90,1.559,1.559,2026-12-21,COLETANDO,3
-Americanas,Fralda Descartável Hipoalergênica Pampers Confort Sec P 50 unidades,P,descartavel,50,77.99,1.560,1.140,2026-12-21,COLETANDO,3
-Americanas,Fralda Descartável Pampers Supersequinha XG 32 unidades,XG,descartavel,32,49.99,1.562,1.562,2026-12-21,COLETANDO,3
-Farmácia Indiana,"Fralda Roupinha Proteção Acolchoada Pants Huggies M (5,5–9,5 kg) 72 Unidades",M,calca,72,112.49,1.562,1.562,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Calça Flock Baby G 30 Unidades,G,calca,30,46.90,1.563,1.333,2026-12-22,COLETANDO,3
-Farmácia Indiana,Fralda Babysec Hiper Shortinho Premium G 48 Unidades,G,descartavel,48,75.89,1.581,1.581,2026-12-23,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Huggies Máxima Proteção Tamanho XG 82 Unidades,XG,descartavel,82,129.89,1.584,1.394,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável MamyPoko Calça Dia e Noite Giga M 68 Unidades,M,calca,68,107.89,1.587,1.587,2026-12-23,COLETANDO,3
-Farmácia Indiana,Fralda Pampers Confort Sec Super XG 58 Unidades,XG,descartavel,58,92.09,1.588,1.588,2026-12-23,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Pampers Supersequinha XXG 66 Unidades,XXG,descartavel,66,104.89,1.589,1.589,2026-12-23,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Pampers Confort Sec XXXG 74 Unidades,XXXG,descartavel,74,119.90,1.620,1.620,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Pampers Pants Ajuste Total XXG 74 Unidades,XXG,calca,74,119.90,1.620,1.620,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Máxima Proteção Huggies XXG 80 Unidades,XXG,descartavel,80,129.89,1.624,1.429,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Pampers Confort Sec G 92 Unidades,G,descartavel,92,149.99,1.630,1.630,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Pampers Premium Care Pants M (6–10 kg) 78 Unidades,M,calca,78,127.89,1.640,1.638,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fraldas Pampers Confort Sec XXG 56 Unidades,XXG,descartavel,56,92.09,1.644,1.644,2026-12-23,COLETANDO,3
-Farmácia Indiana,Fralda Huggies Roupinha Proteção Acolchoada Pants M 36 Unidades,M,calca,36,59.29,1.647,1.647,2026-12-23,COLETANDO,3
-Americanas,Fralda Descartável Huggies Máxima Proteção 40un Tamanho M 5 a 9kg,M,descartavel,40,65.99,1.650,1.650,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Mamypoko Calça Superproteção XG 24 Unidades,XG,calca,24,39.89,1.662,1.662,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Pampers Pants Ajuste Total M 30 Unidades,M,calca,30,49.90,1.663,1.663,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Total Protect Pants Personal Super XXG 36 Unidades,XXG,calca,36,59.89,1.664,1.664,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Mamypoko Calça Superproteção Hiper XG 42 Unidades,XG,calca,42,69.90,1.664,1.664,2026-12-21,COLETANDO,3
-Americanas,Fralda Descartável Pampers Supersequinha XXG 30 unidades,XXG,descartavel,30,49.99,1.666,1.666,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda-Calça MamyPoko +Seca Dia e Noite M 40 Unidades,M,calca,40,66.99,1.675,1.675,2026-12-21,COLETANDO,3
-Americanas,Fralda Descartável Dermatologicamente Testada Personal Baby Total Protect Pants XG 22un,XG,calca,22,36.99,1.681,1.681,2026-12-22,COLETANDO,2
-Americanas,Fralda Descartável Huggies Tripla Proteção Xtra-Protect 32un XG,XG,descartavel,32,53.99,1.687,1.687,2026-12-21,COLETANDO,3
-Americanas,Fraldas Huggies Rápida Absorção Mega XXG com 32 unidades,XXG,descartavel,32,53.99,1.687,1.687,2026-12-21,COLETANDO,3
-Farmácia Indiana,Huggies Fralda Descartável Premium Natural Care Hipoalergênica G - 66 UN,G,descartavel,66,111.39,1.688,1.688,2026-12-23,COLETANDO,3
-Farmácia Indiana,Fralda Huggies Roupinha Proteção Acolchoada Pants XXG 72 Unidades,XXG,calca,72,122.19,1.697,1.697,2026-12-23,COLETANDO,3
-Farmácia Indiana,Fralda Geriátrica Qualifral Regular P 10 Unidades,P,geriatrica,10,16.99,1.699,1.699,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Huggies Máxima Proteção XG 58 Unidades,XG,descartavel,58,99.39,1.714,1.714,2026-12-23,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Huggies Máxima Proteção XXG 58 Unidades,XXG,descartavel,58,99.39,1.714,1.714,2026-12-23,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Pampers Premium Care P 40 Unidades,P,descartavel,40,68.89,1.722,1.722,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Pampers Ajuste Total Top M 84 Unidades,M,descartavel,84,145.90,1.737,1.737,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Pampers Confort Sec XG 86 Unidades,XG,descartavel,86,149.99,1.744,1.744,2026-12-21,COLETANDO,3
-Americanas,Fralda Roupinha Huggies Supreme Care M 36un 5 a 9kg,M,calca,36,62.99,1.750,1.750,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Calça Mamypoko Dia e Noite M 34 Unidades,M,calca,34,59.90,1.762,1.762,2026-12-21,COLETANDO,3
-Americanas,Fralda Descartável Hipoalergênica Pampers Confort Sec M 44 unidades,M,descartavel,44,77.99,1.772,1.295,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Pampers Pants Ajuste Total G 28 Unidades,G,calca,28,49.90,1.782,1.782,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Mamypoko Calça Dia e Noite Giga G 60 Unidades,G,calca,60,107.89,1.798,1.798,2026-12-23,COLETANDO,3
-Americanas,Fralda Descartável Pompom Derma Protek XG 20un 12 a 15kg,XG,descartavel,20,35.99,1.800,1.800,2026-12-21,COLETANDO,3
-Americanas,FRALDA PAMPERS HIPOALERGNICA RN+ 36UN,RN,descartavel,36,64.99,1.805,1.805,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Babysec Premium Shortinho Hiper XXG 42 Unidades,XXG,descartavel,42,75.89,1.807,1.807,2026-12-23,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Huggies Máxima Proteção G 32 Unidades,G,descartavel,32,57.89,1.809,1.809,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Mamypoko Calça Superproteção XXG 22 Unidades,XXG,calca,22,39.89,1.813,1.813,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Pampers Pants Ajuste Total XXXG 66 Unidades,XXXG,calca,66,119.90,1.817,1.817,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Babysec Premium Shortinho Mega G 24 Unidades,G,descartavel,24,43.69,1.820,1.820,2026-12-23,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Pampers Confort Sec XXG 82 Unidades,XXG,descartavel,82,149.99,1.829,1.829,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Pampers Premium Care Max G 94 Unidades,G,descartavel,94,173.29,1.844,1.844,2026-12-23,COLETANDO,3
-Americanas,Fralda Descartável Dermatologicamente Testada Personal Baby Total Protect Pants XXG 20un,XXG,calca,20,36.99,1.850,1.850,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Huggies Máxima Proteção XXXG 70 unidades,XXXG,descartavel,70,129.89,1.856,1.633,2026-12-21,COLETANDO,3
-Americanas,Fralda Descartável Hipoalergênica Pampers Premium Care RN 36un,RN,descartavel,36,66.99,1.861,1.861,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Babysec Ultrasec Shortinho Mega XXXG 16 Unidades,XXXG,descartavel,16,29.89,1.868,1.868,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Pants Roupinha Huggies Proteção Acolchoada G - 60 Un,G,calca,60,112.49,1.875,1.875,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Pampers Premium Care Pants G 68 Unidades,G,calca,68,127.89,1.881,1.879,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Pampers Primeiros Dias RN+ 36 Unidades,RN,descartavel,36,67.90,1.886,1.886,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Calça Descartável Mamypoko Cuidado Real M 68 Unidades,M,calca,68,128.89,1.895,1.895,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartavel Huggies Proteção Acolchoada Max 64UN XXXG,XXXG,descartavel,64,122.19,1.909,1.909,2026-12-23,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Huggies Natural Care XG 58 Unidades,XG,descartavel,58,111.39,1.921,1.921,2026-12-23,COLETANDO,3
-Americanas,Fralda Descartável Hipoalergênica Pampers Premium Care P 40un 5 a 9kg,P,descartavel,40,76.99,1.925,1.925,2026-12-22,COLETANDO,2
-Farmácia Indiana,Fralda Descartável Huggies Pants Natural Care Roupinha G 60 Unidades,G,calca,60,115.90,1.932,1.915,2026-12-21,COLETANDO,3
-Americanas,Fralda Descartável Ajuste Total Pampers Pants Mega P 32un,P,calca,32,61.99,1.937,1.250,2026-12-21,COLETANDO,3
-Farmácia Indiana,Roupa Íntima Descartável Classic Pants P/M Qualifral 32 Unidades,P,geriatrica,32,61.99,1.937,1.937,2026-12-21,COLETANDO,3
-Farmácia Indiana,Roupa Íntima Descartável Qualifral Classic Pants G/XG Unissex Alta Absorção Antiodor 32 Unidades,G,geriatrica,32,61.99,1.937,1.937,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Mamypoko Calça Superproteção Hiper XXG 36 Unidades,XXG,calca,36,69.90,1.942,1.942,2026-12-21,COLETANDO,3
-Americanas,Fralda Descartável Hipoalergênica Huggies Premium Natural Care 36un Tamanho P,P,descartavel,36,69.99,1.944,1.944,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Flock Baby Calça XG 24 Unidades,XG,calca,24,46.90,1.954,1.666,2026-12-22,COLETANDO,3
-Farmácia Indiana,Fralda Calça Flock Baby XXG 24 Unidades,XXG,calca,24,46.90,1.954,1.666,2026-12-22,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Pampers Premium Care Max XG 88 Unidades,XG,descartavel,88,173.29,1.969,1.969,2026-12-23,COLETANDO,3
-Farmácia Indiana,Fralda Roupinha Proteção Acolchoada Pants Huggies G 30 Unidades,G,calca,30,59.29,1.976,1.976,2026-12-23,COLETANDO,3
-Farmácia Indiana,Fralda Babysec Premium Shortinho Mega XG 22 Unidades,XG,descartavel,22,43.69,1.986,1.986,2026-12-23,COLETANDO,3
-Farmácia Indiana,Fralda Calça Mamypoko Dia e Noite Mamypoko G 30 Unidades,G,calca,30,59.90,1.997,1.997,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Pampers Premium Care Pants XG 64 Unidades,XG,calca,64,127.89,1.998,1.997,2026-12-21,COLETANDO,3
-Americanas,Fralda Descartável Pompom Derma Protek XXG 18un,XXG,descartavel,18,35.99,1.999,1.999,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Pampers Ajuste Total G 72 Unidades,G,descartavel,72,145.90,2.026,2.026,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Pampers Premium Care M 80 Unidades,M,descartavel,80,162.49,2.031,2.005,2026-12-21,COLETANDO,3
-Americanas,Fralda Geriátrica Hipoalergênica Confort Master Econômica 30un M,M,geriatrica,30,60.99,2.033,2.033,2026-12-21,COLETANDO,3
-Americanas,Fralda Geriátrica Hipoalergênica Confort Master Econômica 30un Tamanho G,G,geriatrica,30,60.99,2.033,2.033,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Geriátrica Masterfral Confort Unissex M 20 Unidades,M,geriatrica,20,40.79,2.039,2.039,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Geriátrica MASTERFRAL Confort Unissex G 20 Unidades,G,geriatrica,20,40.79,2.039,2.039,2026-12-21,COLETANDO,3
-Americanas,Fralda Hipoalergênica Pampers Confort Sec G 38un,G,descartavel,38,77.99,2.052,1.500,2026-12-21,COLETANDO,3
-Americanas,Fralda Descartável Hipoalergênica Huggies Natural Care RN 34un,RN,descartavel,34,69.99,2.059,2.059,2026-12-21,COLETANDO,3
-Americanas,Fralda com Aloe Vera Huggies Supreme Care G 32un 9 a 12kg,G,descartavel,32,65.99,2.062,2.062,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Huggies Natural Care XXG 54 Unidades,XXG,descartavel,54,111.39,2.063,2.063,2026-12-23,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Pampers Premium Care Max XXG 84 Unidades,XXG,descartavel,84,173.29,2.063,2.063,2026-12-23,COLETANDO,3
-Americanas,Fralda Descartável Pampers Pants Mega M 30un,M,calca,30,61.99,2.066,1.333,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Huggies Pants Natural Care Roupinha XG 56 Unidades,XG,calca,56,115.90,2.070,2.052,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Mamypoko Calça Dia e Noite Giga XG 52 Unidades,XG,calca,52,107.89,2.075,2.075,2026-12-23,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Pampers Confort Sec XXXG 44 Unidades,XXXG,descartavel,44,92.09,2.093,2.093,2026-12-23,COLETANDO,3
-Americanas,Fralda Descartável Noturna Huggies Supreme Care Pants Roupinha G 30un,G,noturna,30,62.99,2.100,2.100,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Calça Geriátrica Qualifral Regular M 8 Unidades,M,geriatrica,8,16.99,2.124,2.124,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Pampers Premium Care Pants XXG 60 Unidades,XXG,calca,60,127.89,2.131,2.130,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Pampers Confort Sec XXXG 70 Unidades,XXXG,descartavel,70,149.99,2.143,2.143,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Mamypoko Calça Cuidado Real G 60 Unidades,G,calca,60,128.89,2.148,2.148,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Babysec Premium Shortinho Mega XXG 13kg+ 20 Unidades,XXG,descartavel,20,43.69,2.184,2.184,2026-12-23,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Pampers Pants Ajuste Total XG 66 Unidades,XG,calca,66,145.90,2.211,2.211,2026-12-21,COLETANDO,3
-Americanas,Fralda Descartável Ajuste Total Pampers Pants Mega G 28un,G,calca,28,61.99,2.214,1.428,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Huggies Máxima Proteção XXG 26 Unidades,XXG,descartavel,26,57.89,2.227,2.227,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Huggies Máxima Proteção XG 26 Unidades,XG,descartavel,26,57.89,2.227,2.227,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Geriátrica Clássica Tamanho M Bigfral 7 Unidades,M,geriatrica,7,15.59,2.227,2.227,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Geriátrica Clássica Tamanho G Alta Absorção Bigfral 7 Unidades,G,geriatrica,7,15.59,2.227,2.227,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Huggies Natural Care XXXG 50 Unidades,XXXG,descartavel,50,111.39,2.228,2.228,2026-12-23,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Huggies Pants Natural Care Roupinha Hiper XXG 52 Unidades,XXG,calca,52,115.90,2.229,2.209,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Geriátrica Vitafral Confort M 20 Unidades,M,geriatrica,20,44.90,2.245,2.245,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Geriátrica Confort XG Vitafral 20 Unidades,XG,geriatrica,20,44.90,2.245,2.245,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Geriátrica Vitafral Confort G 20 Unidades,G,geriatrica,20,44.90,2.245,2.245,2026-12-21,COLETANDO,3
-Americanas,Fralda Descartável Hipoalergênica Pampers Premium Care M 34un,M,descartavel,34,76.99,2.264,1.970,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Geriátrica Confort Unissex XG MASTERFRAL 18 Unidades,XG,geriatrica,18,40.79,2.266,2.266,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Pampers Pants Ajuste Total XG 22 Unidades,XG,calca,22,49.90,2.268,2.268,2026-12-21,COLETANDO,3
-Americanas,Fralda Descartável Hipoalergênica Pampers Confort Sec XG 34 unidades,XG,descartavel,34,77.99,2.294,2.294,2026-12-22,COLETANDO,2
-Farmácia Indiana,Fralda Calça Descartável Mamypoko Cuidado Real XG 56 Unidades,XG,calca,56,128.89,2.302,2.302,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Adulto Tena Confort M 26 Unidades,M,geriatrica,26,59.89,2.303,2.303,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Mamypoko Dia e Noite Calça XG 26 Unidades,XG,calca,26,59.90,2.304,2.304,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Huggies Proteção Acolchoada Pants XG 48 Unidades,XG,calca,48,112.49,2.344,2.344,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Huggies Roupinha Proteção Acolchoada Pants XXG 48 Unidades,XXG,calca,48,112.49,2.344,2.344,2026-12-21,COLETANDO,3
-Americanas,Fralda Geriátrica Hipoalergênica Confort Master Econômica 26un XG,XG,geriatrica,26,60.99,2.346,2.346,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Geriátrica Confort Unissex M Masterfral 8 Unidades,M,geriatrica,8,18.91,2.364,2.364,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Huggies Máxima Proteção XXXG 42 Unidades,XXXG,descartavel,42,99.39,2.366,2.366,2026-12-23,COLETANDO,3
-Farmácia Indiana,Fralda Pampers Premium Care Pants XXXG 54 unidades,XXXG,calca,54,127.89,2.368,2.366,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Shortinho Premium Hiper Babysec XXXG 32 Unidades,XXXG,descartavel,32,75.89,2.372,2.372,2026-12-23,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Pampers Premium Care G 68 Unidades,G,descartavel,68,162.49,2.390,2.359,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Pampers Premium Care Max XXXG 72 Unidades,XXXG,descartavel,72,173.29,2.407,2.407,2026-12-23,COLETANDO,3
-Farmácia Indiana,Fralda Geriátrica Regular EG Alta Absorção Unissex Qualifral 7 Unidades,XG,geriatrica,7,16.99,2.427,2.427,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Pants Ajuste Total Pampers XXG 60 Unidades,XXG,calca,60,145.90,2.432,2.432,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Geriátrica Regular Plus Incontinência Intensa Unissex Bigfral 9 Unidades,,geriatrica,9,21.89,2.432,2.432,2026-12-23,COLETANDO,3
-Farmácia Indiana,Fralda Geriátrica Descartável Qualifral Comfort M 8 Unidades,M,geriatrica,8,19.49,2.436,2.436,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Geriátrica Descartável Qualifral Comfort G 8 Unidades,G,geriatrica,8,19.49,2.436,2.436,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Mamypoko Calça Dia e Noite Giga XXG 44 Unidades,XXG,calca,44,107.89,2.452,2.452,2026-12-23,COLETANDO,3
-Farmácia Indiana,Fralda Roupinha Proteção Acolchoada Pants Huggies XG 24 Unidades,XG,calca,24,59.29,2.470,2.470,2026-12-23,COLETANDO,3
-Farmácia Indiana,Fralda Huggies Roupinha Proteção Acolchoada Pants XXG 24 Unidades,XXG,calca,24,59.29,2.470,2.470,2026-12-23,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Pampers Pants Ajuste Total XXXG 20 Unidades,XXXG,calca,20,49.90,2.495,2.495,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Pampers Pants Ajuste Total XXG 20 Unidades,XXG,calca,20,49.90,2.495,2.495,2026-12-21,COLETANDO,3
-Americanas,Fralda Descartável Extra Absorção Huggies Máxima Proteção 26un XXG,XXG,descartavel,26,65.99,2.538,2.538,2026-12-21,COLETANDO,3
-Americanas,Fralda Descartável Máxima Proteção Huggies Xtra-Flex 26un XG 12 a 15kg,XG,descartavel,26,65.99,2.538,2.538,2026-12-22,COLETANDO,2
-Americanas,Fralda Descartável Hipoalergênica Pampers Premium Care 30un Tamanho G,G,descartavel,30,76.99,2.566,2.233,2026-12-21,COLETANDO,3
-Americanas,Fralda Descartável Hipoalergênica Huggies Natural Care Roupinha G 24un,G,calca,24,61.99,2.583,2.583,2026-12-22,COLETANDO,2
-Americanas,Fralda Descartável Hipoalergênica Pampers Confort Sec XXG 30 unidades,XXG,descartavel,30,77.99,2.600,1.900,2026-12-21,COLETANDO,3
-Americanas,Roupa Íntima Descartável Feminina Bigfral Moviment G/XG 8un,G,geriatrica,8,20.99,2.624,2.624,2026-12-21,COLETANDO,3
-Americanas,Roupa Íntima Descartável Moviment Feminina - p/m 8 Unidades,,geriatrica,8,20.99,2.624,2.624,2026-12-21,COLETANDO,3
-Americanas,Fralda Roupinha Huggies Supreme Care 24un XXG,XXG,calca,24,62.99,2.625,2.625,2026-12-21,COLETANDO,3
-Americanas,Fralda Roupinha Huggies Supreme Care Pants XG 24un 12 a 15kg,XG,calca,24,62.99,2.625,2.625,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Geriátrica Qualifral Econômico M 30 Unidades,M,geriatrica,30,79.90,2.663,2.100,2026-12-22,COLETANDO,3
-Farmácia Indiana,Fralda calça geriátrica Qualifral Econômico G 30 Unidades,G,geriatrica,30,79.90,2.663,2.100,2026-12-22,COLETANDO,3
-Farmácia Indiana,Fralda Geriátrica Masterfral Confort Unissex XG 7 Unidades,XG,geriatrica,7,18.91,2.701,2.701,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Geriátrica Confort Unissex G Masterfral 7 Unidades,G,geriatrica,7,18.91,2.701,2.701,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Pampers Pants Ajuste Total XXXG 54 Unidades,XXXG,calca,54,145.90,2.702,2.702,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Pampers Premium Care XG 60 Unidades,XG,descartavel,60,162.49,2.708,2.673,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Calça Mamypoko Dia e Noite XXG  22 Unidades,XXG,calca,22,59.90,2.723,2.723,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Babysec Shortinho Premium Mega XXXG 16 Unidades,XXXG,descartavel,16,43.69,2.731,2.731,2026-12-23,COLETANDO,3
-Farmácia Indiana,Fralda Geriátrica Bigfral Plus Incontinência Intensa Unissex M 8 Unidades,M,geriatrica,8,21.89,2.736,2.736,2026-12-23,COLETANDO,3
-Americanas,Fralda Descartável Hipoalergênica Huggies Natural Care Roupinha XG 22un,XG,calca,22,61.99,2.818,2.818,2026-12-21,COLETANDO,3
-Americanas,Fralda Descartável Dermatologicamente Testada Pampers Pants Mega XG 22un 12 a 15kg,XG,calca,22,61.99,2.818,1.818,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda calça geriátrica Bigfral Plus Incontinência Intensa M 20 Unidades,M,geriatrica,20,56.90,2.845,2.845,2026-12-21,COLETANDO,3
-Americanas,Fralda Descartável Hipoalergênica Confort Master Pants P/M 16un,P,geriatrica,16,45.99,2.874,2.874,2026-12-21,COLETANDO,3
-Americanas,Fralda Geriátrica Hipoalergênica Confort Master Pants 16un G/XG,G,geriatrica,16,45.99,2.874,2.874,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Pampers Premium Care XXG 56 Unidades,XXG,descartavel,56,162.49,2.902,2.864,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Calça Descartável Mamypoko Cuidado Real XXG 15-26 kg 44 Unidades,XXG,calca,44,128.89,2.929,2.929,2026-12-21,COLETANDO,3
-Americanas,Fralda Hipoalergênica Pampers Premium Care XG 26un 12 a 15kg,XG,descartavel,26,76.99,2.961,2.961,2026-12-22,COLETANDO,2
-Farmácia Indiana,Fralda Adulto Tena Confort G 20 Unidades,G,geriatrica,20,59.89,2.994,2.994,2026-12-22,COLETANDO,2
-Farmácia Indiana,Fralda Descartável Mamypoko Calça Dia e Noite Giga XXXG 36 Unidades,XXXG,calca,36,107.89,2.997,2.997,2026-12-23,COLETANDO,3
-Farmácia Indiana,Fralda Geriátrica Pacote Econômico Extra Unissex Idosos Qualifral 26 Unidades,,geriatrica,26,79.90,3.073,2.423,2026-12-22,COLETANDO,3
-Farmácia Indiana,Fralda Geriátrica Qualifral Premium Qualifral P Alta Absorvência 10 Unidades,P,geriatrica,10,30.99,3.099,3.099,2026-12-21,COLETANDO,3
-Americanas,Fralda Descartável Ajuste Total Pampers Pants Mega XXG 20un,XXG,calca,20,61.99,3.099,2.000,2026-12-21,COLETANDO,3
-Americanas,Fralda Descartável Noturna Pampers Pants Mega XXXG 20un 18kg a 27kg,XXXG,noturna,20,61.99,3.099,3.099,2026-12-22,COLETANDO,2
-Americanas,Fralda Descartável Hipoalergênica Huggies Natural Care Roupinha XXG 20un,XXG,calca,20,61.99,3.099,3.099,2026-12-22,COLETANDO,2
-Farmácia Indiana,Roupa Íntima Descartável Classic Pants P/M Qualifral 16 Unidades,P,geriatrica,16,49.90,3.119,3.119,2026-12-21,COLETANDO,3
-Farmácia Indiana,Roupa Íntima Descartável Qualifral Classic Pants G/XG 16 Unidades,G,geriatrica,16,49.90,3.119,3.119,2026-12-21,COLETANDO,3
-Americanas,Roupa Íntima Descartável Unissex Bigfral Moviment 8un P/M,P,geriatrica,8,24.99,3.124,3.124,2026-12-21,COLETANDO,3
-Americanas,Roupa Íntima Descartável Unissex Bigfral Moviment P/M 16un,P,geriatrica,16,49.99,3.124,3.124,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Pampers Premium Care XXXG 52 Unidades,XXXG,descartavel,52,162.49,3.125,3.084,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Geriátrica Bigfral Plus Unissex Extra XG 7 Unidades,XG,geriatrica,7,21.89,3.127,3.127,2026-12-23,COLETANDO,3
-Farmácia Indiana,Fralda Geriátrica Bigfral Plus Extra Unissex G 7 Unidades,G,geriatrica,7,21.89,3.127,3.127,2026-12-23,COLETANDO,3
-Farmácia Indiana,Fralda Geriátrica Bigfral Plus Incontinência Intensa G 18 Unidades,G,geriatrica,18,56.90,3.161,3.161,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Geriátrica Bigfral DermaPlus Incontinência Severa P 9 Unidades,P,geriatrica,9,28.49,3.166,3.154,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Geriátrica Roupa Íntima Bigfral Moviment P/M 16 Unidades,P,geriatrica,16,51.19,3.199,3.199,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Geriátrica Roupa Íntima Moviment G/XG Incontinência Moderada a Intensa Bigfral 16 Unidades,G,geriatrica,16,51.19,3.199,3.199,2026-12-22,COLETANDO,2
-Americanas,Fralda Descartável Pampers Premium Care XXG 24un,XXG,descartavel,24,76.99,3.208,2.791,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Pampers Splashers P/M 6–10 kg 12 Unidades,P,descartavel,12,38.90,3.242,3.242,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Geriátrica Roupa Íntima Bigfral Moviment Alta Absorção Unissex G/XG 32 Unidades,G,geriatrica,32,104.89,3.278,3.278,2026-12-23,COLETANDO,3
-Farmácia Indiana,Fralda Geriátrica Bigfral Roupa Íntima Moviment P/M 32 Unidades,P,geriatrica,32,104.89,3.278,3.278,2026-12-23,COLETANDO,3
-Farmácia Indiana,Roupa Íntima Descartável Tena Pants Confort P/M 32 Unidades,P,geriatrica,32,105.39,3.293,3.209,2026-12-21,COLETANDO,3
-Americanas,Fralda Bigfral Pants Premium p/ M 8unidades,M,geriatrica,8,26.49,3.311,2.749,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Adulto Tena Confort EG 18 Unidades,XG,geriatrica,18,59.89,3.327,3.327,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Babysec Aqua Shortinho P/M 9 Unidades,P,descartavel,9,29.99,3.332,3.332,2026-12-21,COLETANDO,3
-Farmácia Indiana,Roupa Íntima Plenitud Frescor Diário G/XG 32 Unidades,G,geriatrica,32,107.29,3.353,3.353,2026-12-21,COLETANDO,3
-Farmácia Indiana,Roupa Íntima Plenitud Frescor Diário P/M 32 Unidades,P,geriatrica,32,107.29,3.353,3.353,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Geriátrica Roupa Íntima Moviment Feminino G/XG Bigfral 7 Unidades,G,geriatrica,7,23.89,3.413,3.370,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Geriátrica Roupa Íntima Moviment Feminino P/M Bigfral 7 Unidades,P,geriatrica,7,23.89,3.413,3.370,2026-12-21,COLETANDO,3
-Farmácia Indiana,Roupa Íntima Descartável Qualifral Femme Pants P/M Feminino 16 Unidades,P,geriatrica,16,54.90,3.431,3.431,2026-12-21,COLETANDO,3
-Farmácia Indiana,Roupa Íntima Descartável Femme Pants G/XG Alta Absorção Qualifral 16 Unidades,G,geriatrica,16,54.90,3.431,3.431,2026-12-21,COLETANDO,3
-Farmácia Indiana,Roupa Íntima Descartável P/M Alta Absorção Qualifral 24 Unidades,P,geriatrica,24,82.55,3.440,3.440,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda calça geriátrica Derma Plus Incontinência Severa M Bigfral 18 Unidades,M,geriatrica,18,63.09,3.505,3.455,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Splashers Pampers M/G (9–15 kg) 11 Unidades,M,descartavel,11,38.90,3.536,3.536,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Geriátrica Unissex Incontinência Intensa Bigfral XG 16 Unidades,XG,geriatrica,16,56.90,3.556,3.556,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Geriátrica Bigfral DermaPlus Incontinência Severa Unissex M 8 Unidades,M,geriatrica,8,28.49,3.561,3.549,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Huggies Little Swimmers Praia e Piscina P/M 11 Unidades,P,descartavel,11,39.39,3.581,3.517,2026-12-21,COLETANDO,3
-Farmácia Indiana,Roupa Íntima Descartável Pants Qualifral G/XG 24 Unidades,G,geriatrica,24,86.90,3.621,3.621,2026-12-21,COLETANDO,3
-Americanas,Roupa Íntima Descartável Adulto Bigfral Pants Premium 8un G/XG,G,geriatrica,8,28.99,3.624,2.749,2026-12-21,COLETANDO,3
-Farmácia Indiana,Roupa Íntima Tena Pants Confort G/EG Leve 32 Pague 29 unidades,G,geriatrica,29,105.39,3.634,3.541,2026-12-21,COLETANDO,3
-Farmácia Indiana,Roupa Íntima Descartável Bigfral DermaPlus Incontinência Moderada a Intensa G/XG 16 Unidades,G,geriatrica,16,59.09,3.693,3.687,2026-12-21,COLETANDO,3
-Farmácia Indiana,Roupa Íntima DermaPlus Incontinência Moderada a Intensa P/M Bigfral 16 Unidades,P,geriatrica,16,59.09,3.693,3.687,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Pants Adulto P/M Qualifral 16 Unidades,P,geriatrica,16,59.90,3.744,3.744,2026-12-21,COLETANDO,3
-Farmácia Indiana,Roupa Íntima Descartável Pants Adulto Unissex G/XG Moderada Qualifral 16 Unidades,G,geriatrica,16,59.90,3.744,3.744,2026-12-21,COLETANDO,3
-Farmácia Indiana,Roupa Íntima Descartável Bigfral Derma Plus Unissex P/M 24 Unidades,P,geriatrica,24,89.90,3.746,3.746,2026-12-21,COLETANDO,3
-Farmácia Indiana,Roupa Íntima Descartável Bigfral Derma Plus Unissex G/XG 24 Unidades,G,geriatrica,24,89.90,3.746,3.746,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Babysec Aqua Shortinho XG 8 Unidades,XG,descartavel,8,29.99,3.749,3.749,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Descartável Aqua Shortinho Babysec M/G (11–14kg) 8 Unidades,M,descartavel,8,29.99,3.749,3.749,2026-12-21,COLETANDO,3
-Americanas,ROUPA INTIMA FEMME C/16 G/XG,G,geriatrica,16,59.99,3.749,3.749,2026-12-21,COLETANDO,3
-Americanas,Roupa Íntima Descartável Incontinência Moderada a Intensa Bigfral Pants Premium 16un G/XG,G,geriatrica,16,59.99,3.749,3.749,2026-12-21,COLETANDO,3
-Americanas,Fralda Geriátrica com Extratos Naturais Bigfral Derma Plus P 9un,P,geriatrica,9,33.99,3.777,3.777,2026-12-21,COLETANDO,3
-Farmácia Indiana,Roupa Íntima Descartável Bigfral Derma Plus Econômico G 32 Unidades,G,geriatrica,32,121.90,3.809,3.809,2026-12-21,COLETANDO,3
-Americanas,Roupa Íntima Descartável Hipoalergênica Bigfral Moviment 7un G/XG,G,geriatrica,7,26.99,3.856,3.856,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Geriátrica Premium M Qualifral 8 Unidades,M,geriatrica,8,30.99,3.874,3.874,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Calça Geriátrica Qualifral Premium G 8 Unidades,G,geriatrica,8,30.99,3.874,3.874,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Pampers Splashers XG 10 Unidades,XG,descartavel,10,38.90,3.890,3.890,2026-12-21,COLETANDO,3
-Farmácia Indiana,Roupa Íntima Noturna G/XG Plenitud 32 Unidades,G,geriatrica,32,124.89,3.903,3.856,2026-12-21,COLETANDO,3
-Farmácia Indiana,Roupa Íntima Plenitud Noturna P/M 32 Unidades,P,geriatrica,32,124.89,3.903,3.856,2026-12-21,COLETANDO,3
-Farmácia Indiana,Roupa Íntima Plenitud Frescor Diário G/XG 24 Unidades,G,geriatrica,24,93.89,3.912,3.912,2026-12-21,COLETANDO,3
-Farmácia Indiana,Roupa Íntima Plenitud Frescor Diário P/M 24 Unidades,P,geriatrica,24,93.89,3.912,3.912,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Huggies Little Swimmers G/XG 10 Unidades,G,descartavel,10,39.39,3.939,3.869,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Geriátrica Derma Plus Incontinência Severa G Bigfral 16 Unidades,G,geriatrica,16,63.09,3.943,3.887,2026-12-21,COLETANDO,3
-Farmácia Indiana,Roupa Íntima Descartável Tena Pants Noturna G/EG 32 Unidades,G,geriatrica,32,128.89,4.028,4.028,2026-12-23,COLETANDO,3
-Farmácia Indiana,Roupa Íntima Descartável Noturna P/M Tena Pants 32 Unidades,P,geriatrica,32,128.89,4.028,4.028,2026-12-23,COLETANDO,3
-Farmácia Indiana,Roupa Íntima Descartável Tena Pants Mulher Nude P/M 16 Unidades,P,geriatrica,16,64.99,4.062,4.062,2026-12-21,COLETANDO,3
-Farmácia Indiana,Roupa Íntima Descartável Tena Pants Mulher Nude G/EG 16 Unidades,G,geriatrica,16,64.99,4.062,4.062,2026-12-22,COLETANDO,2
-Farmácia Indiana,Fralda calça geriátrica Bigfral Derma Plus Incontinência Severa XG 7 Unidades,XG,geriatrica,7,28.49,4.070,4.056,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Geriátrica DermaPlus Incontinência Severa G Bigfral 7 Unidades,G,geriatrica,7,28.49,4.070,4.056,2026-12-21,COLETANDO,3
-Farmácia Indiana,Roupa Íntima Plenitud Frescor Diário P/M 16 Unidades,P,geriatrica,16,65.79,4.112,4.112,2026-12-21,COLETANDO,3
-Farmácia Indiana,Roupa Íntima Plenitud Frescor Diário G/XG 16 Unidades,G,geriatrica,16,65.79,4.112,4.112,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Geriátrica Bigfral DermaPlus Noturna Unissex Incontinência Severa G 16 Unidades,G,geriatrica,16,65.90,4.119,4.119,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Geriátrica Unissex Bigfral Derma Plus Noturna M 16 Unidades,M,geriatrica,16,65.90,4.119,4.119,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Geriátrica DermaPlus Noturna Incontinência Severa XG Bigfral 16 unidades,XG,geriatrica,16,65.90,4.119,4.119,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Calça Geriátrica Qualifral Pants Noturna P/M 16 Unidades,P,geriatrica,16,66.40,4.150,3.744,2026-12-22,COLETANDO,3
-Farmácia Indiana,Roupa Íntima Descartável Qualifral Pants Noturna G/XG 16 Unidades,G,geriatrica,16,66.40,4.150,3.744,2026-12-22,COLETANDO,3
-Farmácia Indiana,Roupa Íntima para Mulheres Plenitud Protect Plus Fit G/XG 24 Unidades,G,geriatrica,24,101.29,4.220,4.220,2026-12-23,COLETANDO,3
-Farmácia Indiana,Roupa Íntima para Mulheres Plenitud Protect Plus Fit P/M 24 Unidades,P,geriatrica,24,101.29,4.220,4.220,2026-12-23,COLETANDO,3
-Farmácia Indiana,Roupa Íntima Descartável Bigfral Noturna Unissex Pants P/M 16 Unidades,P,geriatrica,16,68.89,4.306,4.174,2026-12-21,COLETANDO,3
-Farmácia Indiana,Roupa Íntima Descartável Noturna Pants G/XG Incontinência Severa Unissex Bigfral 16 Unidades,G,geriatrica,16,68.89,4.306,4.174,2026-12-21,COLETANDO,3
-Farmácia Indiana,Roupa íntima descartável Derma Plus 10h proteção Unissex XG Bigfral 28 Unidades,XG,geriatrica,28,121.90,4.354,4.354,2026-12-21,COLETANDO,3
-Farmácia Indiana,Roupa Íntima Descartável Tena Pants Men G/EG 16 Unidades,G,geriatrica,16,69.99,4.374,4.374,2026-12-22,COLETANDO,2
-Farmácia Indiana,Roupa Íntima Pants Men P/M Tena 16 Unidades,P,geriatrica,16,69.99,4.374,4.374,2026-12-22,COLETANDO,2
-Farmácia Indiana,Fralda Calça Qualifral Premium EG 7 Unidades,XG,geriatrica,7,30.99,4.427,4.427,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Geriátrica Tena Slip Noturna EG 24 Unidades,XG,geriatrica,24,107.49,4.479,4.479,2026-12-23,COLETANDO,3
-Farmácia Indiana,Fralda Geriátrica Tena Slip Noturna M 24 Unidades,M,geriatrica,24,107.49,4.479,4.479,2026-12-23,COLETANDO,3
-Farmácia Indiana,Fralda Geriátrica Slip Noturna G Unissex Tena 24 Unidades,G,geriatrica,24,107.49,4.479,4.479,2026-12-23,COLETANDO,3
-Farmácia Indiana,Fralda calça geriátrica Bigfral Derma Plus Incontinência Severa XG 14 Unidades,XG,geriatrica,14,63.09,4.506,4.442,2026-12-21,COLETANDO,3
-Farmácia Indiana,Roupa Íntima Descartável Plenitud Noturna Máxima Absorção P/M 24 Unidades,P,geriatrica,24,109.89,4.579,4.579,2026-12-21,COLETANDO,3
-Farmácia Indiana,Roupa Íntima Descartável Plenitud Noturna Máxima Absorção G/XG 24 Unidades,G,geriatrica,24,109.89,4.579,4.579,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda calça geriátrica Dermacare Slip EG Tena 24 Unidades,XG,geriatrica,24,109.99,4.583,4.583,2026-12-21,COLETANDO,3
-Farmácia Indiana,Fralda Calça Geriátrica Dermacare Extra Unissex g Tena Slip 24 Unidades,,geriatrica,24,109.99,4.583,4.583,2026-12-21,COLETANDO,3
-Farmácia Indiana,Roupa Íntima Descartável Tena Pants Noturna G/EG 24 Unidades,G,geriatrica,24,109.99,4.583,4.583,2026-12-21,COLETANDO,3
-Farmácia Indiana,Roupa Íntima Descartável Tena Pants Noturna P/M 24 Unidades,P,geriatrica,24,109.99,4.583,4.583,2026-12-21,COLETANDO,3
-Farmácia Indiana,Roupa Íntima Descartável Plenitud Femme Ideal para o Pós-Parto G/XG 16 Unidades,G,geriatrica,16,75.90,4.744,4.744,2026-12-21,COLETANDO,3
-Farmácia Indiana,Roupa Íntima Descartável Plenitud Femme Ideal para o Pós-Parto P/M 16 Unidades,P,geriatrica,16,75.90,4.744,4.744,2026-12-21,COLETANDO,3
-Farmácia Indiana,Roupa Íntima Plenitud Femme  Ideal para o Pós-Parto G/XG 8 Unidades,G,geriatrica,8,38.79,4.849,4.849,2026-12-21,COLETANDO,3
-Farmácia Indiana,Roupa Íntima Plenitud Frescor Diário P/M 8 Unidades,P,geriatrica,8,38.85,4.856,4.856,2026-12-21,COLETANDO,3
-Farmácia Indiana,Roupa Íntima Plenitud Frescor Diário G/XG 8 Unidades,G,geriatrica,8,38.85,4.856,4.856,2026-12-21,COLETANDO,3
-Americanas,Fralda Geriátrica Hipoalergênica Bigfral Plus M 9un,M,geriatrica,9,43.99,4.888,4.888,2026-12-21,COLETANDO,3
-Americanas,Fralda de Piscina Huggies Little Swimmers M 11un 9 a 12kg,M,descartavel,11,54.99,4.999,4.999,2026-12-22,COLETANDO,2
-Americanas,Roupa Íntima para Incontinência Plenitud Plus G/XG 16 Unidades Azul,G,geriatrica,16,80.99,5.062,5.062,2026-12-21,COLETANDO,3
-Americanas,Roupa Íntima para Incontinência Plenitud Plus P/M 16 Unidades,P,geriatrica,16,80.99,5.062,5.062,2026-12-21,COLETANDO,3
-Americanas,ROUPA INTIMA PLUS FIT C/8 G/XG,G,geriatrica,8,41.99,5.249,5.249,2026-12-21,COLETANDO,3
-Americanas,ROUPA INTIMA PLUS FIT C/8 P/M,P,geriatrica,8,41.99,5.249,5.249,2026-12-21,COLETANDO,3
-Farmácia Indiana,Roupa íntima descartável Plenitud Noturna Incontinência Severa M 14 Unidades,M,geriatrica,14,73.49,5.249,5.035,2026-12-21,COLETANDO,3
-Farmácia Indiana,Roupa íntima descartável Plenitud Noturna Incontinência Severa XG 14 Unidades,XG,geriatrica,14,73.49,5.249,5.035,2026-12-21,COLETANDO,3
-Farmácia Indiana,Roupa Íntima Descartável Absorção Extra Incontinência Severa Plenitud G/XG 16 Unidades,G,geriatrica,16,85.90,5.369,5.369,2026-12-21,COLETANDO,3
-Farmácia Indiana,Roupa Íntima Plenitud Plus Incontinência Severa P/M 16 Unidades,P,geriatrica,16,85.90,5.369,5.369,2026-12-21,COLETANDO,3
-Farmácia Indiana,Roupa Íntima Descartável Plenitud Plus Men P/M 16 Unidades,P,geriatrica,16,85.90,5.369,5.369,2026-12-21,COLETANDO,3
-Farmácia Indiana,Roupa Íntima Descartável Plenitud Plus Men G/XG Masculina Moderada 16 Unidades,G,geriatrica,16,85.90,5.369,5.369,2026-12-21,COLETANDO,3
-Americanas,ROUPA INTIMA FRESCOR DIARIO C/8 G/XG,G,geriatrica,8,42.99,5.374,5.374,2026-12-21,COLETANDO,3
-Americanas,ROUPA INTIMA FRESCOR DIARIO C/8 P/M,P,geriatrica,8,42.99,5.374,5.374,2026-12-21,COLETANDO,3
-Americanas,ROUPA INTIMA FEMME C/8 P/M,P,geriatrica,8,42.99,5.374,5.374,2026-12-21,COLETANDO,3
-Americanas,ROUPA INTIMA FEMME C/8 G/XG,G,geriatrica,8,42.99,5.374,5.374,2026-12-21,COLETANDO,3
-Americanas,Fralda Geriátrica Hipoalergênica Bigfral Plus 8un Tamanho G,G,geriatrica,8,43.99,5.499,5.499,2026-12-21,COLETANDO,3
-Americanas,Fralda Geriátrica Noturna Hipoalergênica Bigfral Plus 8un Tamanho M,M,geriatrica,8,43.99,5.499,5.499,2026-12-21,COLETANDO,3
-Americanas,Fralda de Piscina Huggies Little Swimmers G 10un,G,descartavel,10,54.99,5.499,5.499,2026-12-21,COLETANDO,3
-Americanas,Fralda Geriátrica Noturna Hipoalergênica Bigfral G 7un,G,geriatrica,7,39.99,5.713,5.713,2026-12-21,COLETANDO,3
+Americanas,FRALDA INFANTIL BASIC CARE MEGA XXG - 8X20,XXG,descartavel,160,24.99,0.156,0.156,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Kind Baby Hiper P 81 Unidades,P,descartavel,81,36.99,0.457,0.457,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Kind Baby Hiper M 70 Unidades,M,descartavel,70,34.58,0.494,0.494,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Flock Baby Tamanho M 46 Unidades,M,descartavel,46,29.73,0.646,0.646,2026-12-21,COLETANDO,4
+Americanas,Fralda Descartável Hipoalergênica Basic+ Care P 20un Até 5kg,P,descartavel,20,12.99,0.649,0.649,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Sempre Sequinha Mega Flock Baby P 42 Unidades,P,descartavel,42,28.99,0.690,0.690,2026-12-21,COLETANDO,4
+Americanas,Fralda Descartável Basic+ Care M 18un 5 a 9kg,M,descartavel,18,12.99,0.722,0.722,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Personal Baby Protect & Sec P 44 Unidades,P,descartavel,44,31.79,0.723,0.650,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Flock Baby Ultra Absorção P 50 Unidades,P,descartavel,50,36.99,0.740,0.740,2026-12-21,COLETANDO,4
+Pague Menos,Fralda Turma da Mônica Baby Jumbo Tamanho RN - 36 Unidades,RN,descartavel,36,26.90,0.747,0.747,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Turma da Mônica Baby M 80 Unidades,M,descartavel,80,59.80,0.747,0.747,2026-12-21,COLETANDO,4
+Pague Menos,Fralda Amoravel Basic M 70 Unidades,M,descartavel,70,52.99,0.757,0.757,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Descartável Flock Baby Sempre Sequinha Mega M 38 Unidades,M,descartavel,38,28.99,0.763,0.763,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Flock Baby Ultra Absorção M 48 Unidades,M,descartavel,48,36.99,0.771,0.771,2026-12-21,COLETANDO,4
+Farmácia Indiana,"Fralda Protect & Sec Personal M 5–9,5 kg 40 Unidades",M,descartavel,40,31.79,0.795,0.715,2026-12-21,COLETANDO,4
+Americanas,Fralda Descartável Basic+ Care G 16un 9 a 12kg,G,descartavel,16,12.99,0.812,0.812,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Personal Baby Protect & Sec Personal M 70 Unidades,M,descartavel,70,56.99,0.814,0.814,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Flock Baby Shortinho M 72 Unidades,M,descartavel,72,59.99,0.833,0.833,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartavel Kind Baby Xxg 38 Unidades,,descartavel,38,32.87,0.865,0.865,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Flock Baby Sempre Sequinha Hiper P 76 Unidades,P,descartavel,76,65.90,0.867,0.697,2026-12-22,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Turma da Mônica Baby Mega P 62 Unidades,P,descartavel,62,53.99,0.871,0.693,2026-12-21,COLETANDO,4
+Pague Menos,Fralda Amoravel Basic Jumbinho P 24 Unidades,P,descartavel,24,20.99,0.875,0.875,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Turma da Mônica Baby G 68 Unidades,G,descartavel,68,59.80,0.879,0.879,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Flock Baby Ultra Absorção G 42 Unidades,G,descartavel,42,36.99,0.881,0.881,2026-12-21,COLETANDO,4
+Pague Menos,Fralda Amoravel Basic G 60 Unidades,G,descartavel,60,52.99,0.883,0.883,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Descartável Ultrasec Galinha Pintadinha Babysec P 42 Unidades,P,descartavel,42,37.39,0.890,0.890,2026-12-21,COLETANDO,4
+Pague Menos,Fralda Turma da Mônica Baby Jumbo P - pacote com 30 unidades,P,descartavel,30,26.90,0.897,0.897,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Ultrasec Babysec Giga M 92 Unidades,M,descartavel,92,82.90,0.901,0.901,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Babysec Ultrasec Hiper Galinha Pintadinha P 72 Unidades,P,descartavel,72,64.99,0.903,0.903,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Flock Baby Sempre Sequinha Mega G 32 Unidades,G,descartavel,32,28.99,0.906,0.906,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Flock Baby Sempre Sequinha Hiper M 72 Unidades,M,descartavel,72,65.90,0.915,0.736,2026-12-22,COLETANDO,4
+Americanas,Fralda Descartável Dermatologicamente Testada Personal Protect & Sec P 44un,P,descartavel,44,40.99,0.932,0.932,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Personal Baby Protect & Sec Personal G 34 Unidades,G,descartavel,34,31.79,0.935,0.841,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Flock Baby XXG 34 Unidades,XXG,descartavel,34,31.90,0.938,0.938,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Personal Baby Protect & Sec Personal G 60 Unidades,G,descartavel,60,56.99,0.950,0.950,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Babysec Ultrasec Hiper Galinha Pintadinha M 68 Unidades,M,descartavel,68,64.99,0.956,0.956,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Flock Baby Sempre Sequinha Mega XG 30 Unidades,XG,descartavel,30,28.99,0.966,0.966,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Flock Baby Premium Jumbo RN 36 Unidades,RN,descartavel,36,34.90,0.969,0.969,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Personal Baby Premium Protection 3D Mega P 40 Unidades,P,descartavel,40,38.89,0.972,0.972,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Babysec Ultrasec Galinha Pintadinha M 38 Unidades,M,descartavel,38,37.39,0.984,0.984,2026-12-21,COLETANDO,4
+Pague Menos,Fralda Amorável Premium Ultrapack G 96 Unidades,G,descartavel,96,94.99,0.989,0.989,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Turma da Mônica Baby Jumbo Tamanho M - 28 Unidades,M,descartavel,28,27.90,0.996,0.996,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Turma da Mônica Baby XG 60 Unidades,XG,descartavel,60,59.80,0.997,0.997,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Shortinho Flock Baby G 60 Unidades,G,descartavel,60,59.99,1.000,1.000,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Flock Baby Shortinho M 100 Unidades,M,descartavel,100,101.99,1.020,0.790,2026-12-22,COLETANDO,4
+Americanas,Fralda Descartável Personal Protect & Sec M 40un 5 a 9kg,M,descartavel,40,40.99,1.025,1.025,2026-12-22,COLETANDO,3
+Farmácia Indiana,Fralda Descartável Pampers SuperSequinha M 68 Unidades,M,descartavel,68,69.90,1.028,1.028,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Flock Baby Sempre Sequinha Hiper G 64 Unidades,G,descartavel,64,65.90,1.030,0.828,2026-12-22,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Flock Baby Sempre Sequinha Mega XXG 28 Unidades,XXG,descartavel,28,28.99,1.035,1.035,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Infantil Babysec Ultrasec G 80 Unidades,G,descartavel,80,82.90,1.036,1.036,2026-12-21,COLETANDO,4
+Americanas,Fralda Descartável Hipoalergênica Basic+ Care Pants M 20un,M,calca,20,20.99,1.049,1.049,2026-12-21,COLETANDO,4
+Pague Menos,Fralda Amorável Premium P 74 Unidades,P,descartavel,74,77.99,1.054,1.054,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Amoravel Basic Hiper XG 50 Unidades,XG,descartavel,50,52.99,1.060,1.060,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Amorável Pants Ultrapack M 84 Unidades,M,calca,84,89.99,1.071,1.071,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Turma da Mônica Baby Jumbo Tamanho G - 24 Unidades,G,descartavel,24,25.90,1.079,1.079,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Descartável Baby Mega Turma da Mônica M 50 Unidades,M,descartavel,50,53.99,1.080,0.860,2026-12-21,COLETANDO,4
+Americanas,Fralda Descartável Basic+ Care XXG 12un,XXG,descartavel,12,12.99,1.083,1.083,2026-12-21,COLETANDO,4
+Americanas,Fralda Descartável Basic+ Care XG 12un 12 a 15kg,XG,descartavel,12,12.99,1.083,1.083,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Babysec Ultrasec Hiper G 60 Unidades,G,descartavel,60,64.99,1.083,1.083,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Premium Mega Babysec Tamanho P 34 Unidades,P,descartavel,34,36.90,1.085,1.085,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Flock Baby Ultra Absorção XG 34 Unidades,XG,descartavel,34,36.99,1.088,1.088,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Babysec Ultrasec Giga XG 76 Unidades,XG,descartavel,76,82.90,1.091,1.091,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Sempre Sequinha Hiper Flock Baby XG 60 Unidades,XG,descartavel,60,65.90,1.098,0.883,2026-12-22,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Flock Baby Shortinho Maxxi Bag G 92 Unidades,G,descartavel,92,101.99,1.109,0.859,2026-12-22,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Pampers Pants Ajuste Total M 108 Unidades,M,calca,108,119.90,1.110,1.110,2026-12-21,COLETANDO,4
+Pague Menos,Fralda Amorável Premium Ultrapack XG 84 Unidades,XG,descartavel,84,94.99,1.131,1.131,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Personal Baby Protect & Sec XXG 28 Unidades,XXG,descartavel,28,31.79,1.135,1.021,2026-12-21,COLETANDO,4
+Farmácia Indiana,"Fralda Personal Baby Protect & Sec Personal XG (11,5–15 kg) 28 Unidades",XG,descartavel,28,31.79,1.135,1.021,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Personal Baby Protect & Sec XXG 50 Unidades,XXG,descartavel,50,56.99,1.140,1.140,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Personal Baby Protect & Sec Personal XG 50 Unidades,XG,descartavel,50,56.99,1.140,1.140,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Personal Baby Premium Protection 3D Mega M 34 Unidades,M,descartavel,34,38.89,1.144,1.144,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Premium Hiper Babysec M 68 Unidades,M,descartavel,68,77.89,1.145,1.131,2026-12-21,COLETANDO,4
+Pague Menos,Fralda Amorável Premium M 68 Unidades,M,descartavel,68,77.99,1.147,1.147,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Descartável UltraSec Shortinho Babysec M 26 Unidades,M,descartavel,26,29.89,1.150,1.150,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Personal Baby Total Protect Pants M 52 Unidades,M,calca,52,59.89,1.152,1.152,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Premium Mega Babysec Tamanho M 32 Unidades,M,descartavel,32,36.90,1.153,1.153,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Flock Baby Ultra Absorção XXG 32 Unidades,XXG,descartavel,32,36.99,1.156,1.156,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Babysec Ultrasec Hiper XG 56 Unidades,XG,descartavel,56,64.99,1.161,1.161,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Pampers SuperSequinha G 60 Unidades,G,descartavel,60,69.90,1.165,1.165,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Supersequinha Pampers M (6–10 kg) 90 Unidades,M,descartavel,90,104.89,1.165,1.165,2026-12-23,COLETANDO,4
+Americanas,Fralda Descartável Hipoalergênica Basic+ Care Pants Jumbinho M 18un,M,calca,18,20.99,1.166,1.166,2026-12-21,COLETANDO,4
+Farmácia Indiana,"Fralda Descartável Babysec Ultrasec G (8,5–12 kg) 32 Unidades",G,descartavel,32,37.39,1.168,1.168,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda-Calça Mamypoko Superproteção M 34 Unidades,M,calca,34,39.89,1.173,1.173,2026-12-21,COLETANDO,4
+Americanas,Fraldas Huggies Rápida Absorção Mega P com 46 unidades,P,descartavel,46,53.99,1.174,1.174,2026-12-21,COLETANDO,4
+Pague Menos,Fralda-Calça MamyPoko Superproteção M 34 Unidades,M,calca,34,39.99,1.176,1.176,2026-12-21,COLETANDO,3
+Americanas,Fralda Descartável Babysec Galinha Pintadinha Ultrasec P 28un,P,descartavel,28,32.99,1.178,1.178,2026-12-21,COLETANDO,4
+Pague Menos,Fralda Amorável Premium Ultrapack XXG 80 Unidades,XXG,descartavel,80,94.99,1.187,1.187,2026-12-21,COLETANDO,3
+Americanas,Fralda Descartável Pampers Supersequinha P 42 Unidades,P,descartavel,42,49.99,1.190,1.190,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Turma da Mônica Baby XXG 50 Unidades,XXG,descartavel,50,59.80,1.196,1.196,2026-12-21,COLETANDO,4
+Americanas,Fralda 30 Unidades P Pom Pom Derma Protek Proteção Antiassaduras,P,descartavel,30,35.99,1.200,1.200,2026-12-22,COLETANDO,3
+Americanas,Fralda Descartável Personal Protect & Sec G 34un,G,descartavel,34,40.99,1.206,1.206,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Huggies Máxima Proteção P 48 Unidades,P,descartavel,48,57.89,1.206,1.206,2026-12-21,COLETANDO,4
+Pague Menos,Fralda Descartável Huggies Máxima Proteção P 48 unidades,P,descartavel,48,57.99,1.208,1.208,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Babysec Ultrasec Giga XXG 68 Unidades,XXG,descartavel,68,82.90,1.219,1.219,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Huggies Roupinha Proteção Acolchoada Pants M 100 Unidades,M,calca,100,122.19,1.222,1.222,2026-12-23,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Turma da Mônica Baby Mega G (7–11 kg) 44 Unidades,G,descartavel,44,53.99,1.227,0.977,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Babysec Ultrasec Galinha Pintadinha XG 30 Unidades,XG,descartavel,30,37.39,1.246,1.246,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Pampers SuperSequinha XG 56 Unidades,XG,descartavel,56,69.90,1.248,1.248,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Huggies Máxima Proteção M 104 Unidades,M,descartavel,104,129.89,1.249,1.099,2026-12-21,COLETANDO,4
+Americanas,Fralda Descartável Pampers Supersequinha M 40 unidades,M,descartavel,40,49.99,1.250,1.250,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Flock Baby Shortinho XXG 48 Unidades,XXG,descartavel,48,59.99,1.250,1.250,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Flock Baby Shortinho XG 48 Unidades,XG,descartavel,48,59.99,1.250,1.250,2026-12-21,COLETANDO,4
+Pague Menos,Fralda Amorável Pants Ultrabag G 72 Unidades,G,calca,72,89.99,1.250,1.250,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Descartável Huggies Máxima Proteção M 104 Unidades,M,descartavel,104,130.99,1.260,1.260,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Huggies Descartável Premium Natural Care RN 34 Unidades,RN,descartavel,34,42.89,1.261,1.261,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Flock Baby Sempre Sequinha Hiper XXG 52 Unidades,XXG,descartavel,52,65.90,1.267,1.019,2026-12-22,COLETANDO,4
+Americanas,Fralda Descartável Babysec Galinha Pintadinha Jumbo M 26un,M,descartavel,26,32.99,1.269,1.269,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Flock Baby Calça Maxxi Bag xG 80 Unidades,,calca,80,101.99,1.275,0.987,2026-12-22,COLETANDO,4
+Farmácia Indiana,Fralda Pampers Pants Ajuste Total Max G (9-13kg) 94 Unidades,G,calca,94,119.90,1.276,1.276,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Pampers Confort Sec Super P 5–8 kg 72 Unidades,P,descartavel,72,92.09,1.279,1.279,2026-12-23,COLETANDO,4
+Americanas,Fralda Descartável Pompom Derma Protek M 28un,M,descartavel,28,35.99,1.285,1.285,2026-12-21,COLETANDO,4
+Americanas,Fraldas Huggies Rápida Absorção Mega M com 42 unidades,M,descartavel,42,53.99,1.285,1.285,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Turma da Mônica Baby Mega XG 42 Unidades,XG,descartavel,42,53.99,1.285,1.024,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Calça Superproteção Hiper Mamypoko M 54 Unidades,M,calca,54,69.90,1.294,1.294,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Babysec Ultrasec Giga XXXG 64 Unidades,XXXG,descartavel,64,82.90,1.295,1.295,2026-12-21,COLETANDO,4
+Pague Menos,Fralda Pampers Confort Sec M 108 Unidades,M,descartavel,108,139.99,1.296,0.972,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Descartável Personal Premium Protection 3D Mega G 30 Unidades,G,descartavel,30,38.89,1.296,1.296,2026-12-21,COLETANDO,4
+Pague Menos,Fralda Pom Pom Protek Proteção de Mãe Jumbo Tamanho P - 30 Unidades,P,descartavel,30,38.90,1.297,1.297,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Babysec Hiper Premium G 60 Unidades,G,descartavel,60,77.89,1.298,1.282,2026-12-21,COLETANDO,4
+Pague Menos,Fralda Amorável Premium G 60 Unidades,G,descartavel,60,77.99,1.300,1.300,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Calça Dia e Noite Mamypoko P 46 Unidades,P,calca,46,59.90,1.302,1.302,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Shortinho Flock Baby M 36 Unidades,M,descartavel,36,46.90,1.303,1.111,2026-12-22,COLETANDO,4
+Farmácia Indiana,Fralda Pampers SuperSequinha G 80 Unidades,G,descartavel,80,104.89,1.311,1.311,2026-12-23,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Pampers Confort Sec Super M (6–10kg) 70 Unidades,M,descartavel,70,92.09,1.316,1.316,2026-12-23,COLETANDO,4
+Americanas,Fralda Calça Dermatologicamente Testada Personal Baby Total Protect M 28un,M,calca,28,36.99,1.321,1.321,2026-12-21,COLETANDO,4
+Pague Menos,Fralda Amorável Pants M 68 Unidades,M,calca,68,89.99,1.323,1.323,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Amorável Basic Hiper XXG 40 Unidades,XXG,descartavel,40,52.99,1.325,1.325,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Pampers Pants Ajuste Total M 112 Unidades,M,calca,112,148.99,1.330,1.330,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Descartável Pampers Pants Ajuste Total G 90 Unidades,G,calca,90,119.90,1.332,1.332,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Babysec Ultrasec Galinha Pintadinha XXG (acima de 18 kg) 28 Unidades,XXG,descartavel,28,37.39,1.335,1.335,2026-12-21,COLETANDO,4
+Pague Menos,Fralda Amorável Premium XG 58 Unidades,XG,descartavel,58,77.99,1.345,1.345,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Turma da Mônica Baby Jumbo Tamanho XG - 20 Unidades,XG,descartavel,20,26.90,1.345,1.345,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Babysec Ultrasec Hiper Galinha Pintadinha XXG 48 Unidades,XXG,descartavel,48,64.99,1.354,1.354,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Babysec UltraSec Shortinho Mega Tamanho G 22 Unidades,G,descartavel,22,29.89,1.359,1.359,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Personal Baby Total Protect Pants Personal G 44 Unidades,G,calca,44,59.89,1.361,1.361,2026-12-21,COLETANDO,4
+Pague Menos,Fralda Amorável Pants Ultrabag XG 66 Unidades,XG,calca,66,89.99,1.363,1.363,2026-12-21,COLETANDO,3
+Americanas,Fralda Descartável Noturna Huggies Supreme Care Máxima Proteção P 48un,P,noturna,48,65.99,1.375,1.375,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Huggies Máxima Proteção M 72 Unidades,M,descartavel,72,99.39,1.380,1.380,2026-12-23,COLETANDO,4
+Pague Menos,Fralda Descartável Huggies Premium Natural Care RN 34 Unidades,RN,descartavel,34,46.99,1.382,1.382,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Pampers Confort Sec M 148 Unidades,M,descartavel,148,204.99,1.385,1.385,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Huggies Roupinha Proteção Acolchoada Pants G 88 Unidades,G,calca,88,122.19,1.389,1.389,2026-12-23,COLETANDO,4
+Pague Menos,Fralda Pampers Confort Sec P 72 Unidades,P,descartavel,72,99.99,1.389,1.389,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Pampers Pants Ajuste Total M 108 Unidades,M,calca,108,149.99,1.389,1.380,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Descartável Pampers Confort Sec M 108 Unidades,M,descartavel,108,149.99,1.389,1.389,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Babysec Premium Hiper XG 56 Unidades,XG,descartavel,56,77.89,1.391,1.373,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Pampers SuperSequinha XXG 50 Unidades,XXG,descartavel,50,69.90,1.398,1.398,2026-12-21,COLETANDO,4
+Pague Menos,Fralda Descartável Huggies Premium Natural Care M 78 Unidades,M,descartavel,78,109.90,1.409,1.409,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Pants Huggies Proteção Acolchoada M 100 Unidades,M,calca,100,140.99,1.410,1.410,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Descartável Huggies Máxima Proteção Tamanho G 92 Unidades,G,descartavel,92,129.89,1.412,1.242,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Shortinho Flock Baby XXG 72 Unidades,XXG,descartavel,72,101.99,1.417,1.097,2026-12-22,COLETANDO,4
+Farmácia Indiana,Fralda Babysec Premium Mega Tamanho G 26 Unidades,G,descartavel,26,36.90,1.419,1.419,2026-12-21,COLETANDO,4
+Pague Menos,Fralda Descartável Huggies Máxima Proteção G 92 Unidades,G,descartavel,92,130.99,1.424,1.424,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Descartável Mamypoko Calça Superproteção G 28 Unidades,G,calca,28,39.89,1.425,1.425,2026-12-21,COLETANDO,4
+Farmácia Indiana,Huggies Fralda Descartável Premium Natural Care Hipoalergênica M - 78 UN,M,descartavel,78,111.39,1.428,1.428,2026-12-23,COLETANDO,4
+Pague Menos,Fralda-Calça MamyPoko Superproteção G 28 Unidades,G,calca,28,39.99,1.428,1.428,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Pampers Confort Sec M 70 Unidades,M,descartavel,70,99.99,1.428,1.428,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Descartável Huggies Máxima Proteção M 72 Unidades,M,descartavel,72,102.99,1.430,1.430,2026-12-21,COLETANDO,3
+Farmácia Indiana,Huggies Fralda Descartável Premium Natural Hipoalergênica Care P - 36UN,P,descartavel,36,51.59,1.433,1.433,2026-12-21,COLETANDO,4
+Pague Menos,Fralda Amorável Premium XXG 54 Unidades,XXG,descartavel,54,77.99,1.444,1.444,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Descartável Huggies Máxima Proteção M 40 Unidades,M,descartavel,40,57.89,1.447,1.447,2026-12-21,COLETANDO,4
+Pague Menos,Fralda Descartável Huggies Máxima Proteção M 40 unidades,M,descartavel,40,57.99,1.450,1.450,2026-12-21,COLETANDO,3
+Farmácia Indiana,"Fralda Premium Shortinho Babysec M (5–9,5 kg) 30 Unidades",M,descartavel,30,43.69,1.456,1.456,2026-12-23,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Pampers Pants Ajuste Total XG 82 Unidades,XG,calca,82,119.90,1.462,1.462,2026-12-21,COLETANDO,4
+Americanas,Fralda Descartável Dermatologicamente Testada Personal Protect & Sec XG 28un,XG,descartavel,28,40.99,1.464,1.464,2026-12-21,COLETANDO,4
+Americanas,Fralda Descartável Personal Baby Protect & Sec 28un XXG 14 a 18kg,XXG,descartavel,28,40.99,1.464,1.464,2026-12-21,COLETANDO,4
+Americanas,Fralda Descartável Pampers Supersequinha G 34 Unidades,G,descartavel,34,49.99,1.470,1.470,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável UltraSec Shortinho Mega Babysec XG 20 Unidades,XG,descartavel,20,29.89,1.494,1.494,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Babysec UltraSec Shortinho Mega XXG 20 Unidades,XXG,descartavel,20,29.89,1.494,1.494,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Personal Baby Premium Protection 3D Mega XG 26 Unidades,XG,descartavel,26,38.89,1.496,1.496,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Personal Baby Total Protect Pants XG 40 Unidades,XG,calca,40,59.89,1.497,1.497,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Babysec Premium Hiper XXG 52 Unidades,XXG,descartavel,52,77.89,1.498,1.479,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Pampers Supersequinha XG 70 Unidades,XG,descartavel,70,104.89,1.498,1.498,2026-12-23,COLETANDO,4
+Americanas,Fralda Descartável Hipoalergênica Basic+ Care Pants XXG 14un,XXG,calca,14,20.99,1.499,1.499,2026-12-21,COLETANDO,4
+Americanas,Fralda Descartável Hipoalergênica Basic+ Care Pants XG 14un,XG,calca,14,20.99,1.499,1.499,2026-12-21,COLETANDO,4
+Americanas,Fralda Infantil Babysec UltraSec Galinha Pintadinha G 22un,G,descartavel,22,32.99,1.500,1.500,2026-12-22,COLETANDO,3
+Americanas,Fralda Descartável Dermatologicamente Testada Pompom Derma Protek G 24un,G,descartavel,24,35.99,1.500,1.500,2026-12-21,COLETANDO,4
+Americanas,Fraldas Huggies Rápida Absorção Mega G com 36 unidades,G,descartavel,36,53.99,1.500,1.500,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Turma da Mônica Baby Mega XXG 36 Unidades,XXG,descartavel,36,53.99,1.500,1.194,2026-12-21,COLETANDO,4
+Pague Menos,Fralda Amorável Pants G 60 Unidades,G,calca,60,89.99,1.500,1.500,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Amorável Pants Ultrabag XXG 60 Unidades,XXG,calca,60,89.99,1.500,1.500,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Descartável Huggies Máxima Proteção G 66 Unidades,G,descartavel,66,99.39,1.506,1.506,2026-12-23,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Mamypoko Calça SuperProteção Hiper G 46 Unidades,G,calca,46,69.90,1.520,1.520,2026-12-21,COLETANDO,4
+Pague Menos,Fralda Descartável Infantil Pampers Confort Sec G 92 Unidades,G,descartavel,92,139.99,1.522,1.141,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Huggies Roupinha Proteção Acolchoada Pants XG 80 Unidades,XG,calca,80,122.19,1.527,1.527,2026-12-23,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Pampers Confort Sec Super G 60 Unidades,G,descartavel,60,92.09,1.535,1.535,2026-12-23,COLETANDO,4
+Farmácia Indiana,Fralda Babysec Premium Mega XXG 24 Unidades,XXG,descartavel,24,36.90,1.537,1.537,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Babysec Premium Mega Tamanho XG 11-14 kg 24 Unidades,XG,descartavel,24,36.90,1.537,1.537,2026-12-21,COLETANDO,4
+Americanas,Fralda Descartável Dermatologicamente Testada Personal Total Protect Pants G 24un,G,calca,24,36.99,1.541,1.541,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Pampers Confort Sec P 50 Unidades,P,descartavel,50,77.19,1.544,1.544,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável UltraSec Hiper Babysec Galinha Pintadinha XXXG 42 Unidades,XXXG,descartavel,42,64.99,1.547,1.547,2026-12-21,COLETANDO,4
+Pague Menos,Fralda-Calça MamyPoko Dia & Noite M 58 Unidades,M,calca,58,89.99,1.552,1.552,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Pampers Recém Nascido Premium Care RN 36 Unidades,RN,descartavel,36,55.90,1.553,1.553,2026-12-21,COLETANDO,4
+Pague Menos,Fralda Descartável Huggies Premium Natural Care P 36 Unidades,P,descartavel,36,55.99,1.555,1.555,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Descartável Babysec Ultrasec Mega Galinha Pintadinha XXXG 24 Unidades,XXXG,descartavel,24,37.39,1.558,1.558,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Pampers Pants Ajuste Total P 32 Unidades,P,calca,32,49.90,1.559,1.559,2026-12-21,COLETANDO,4
+Americanas,Fralda Descartável Hipoalergênica Pampers Confort Sec P 50 unidades,P,descartavel,50,77.99,1.560,1.140,2026-12-21,COLETANDO,4
+Pague Menos,Fralda Descartável Huggies Máxima Proteção G 66 Unidades,G,descartavel,66,102.99,1.560,1.560,2026-12-21,COLETANDO,3
+Americanas,Fralda Descartável Pampers Supersequinha XG 32 unidades,XG,descartavel,32,49.99,1.562,1.562,2026-12-21,COLETANDO,4
+Farmácia Indiana,"Fralda Roupinha Proteção Acolchoada Pants Huggies M (5,5–9,5 kg) 72 Unidades",M,calca,72,112.49,1.562,1.562,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Calça Flock Baby G 30 Unidades,G,calca,30,46.90,1.563,1.333,2026-12-22,COLETANDO,4
+Farmácia Indiana,Fralda Babysec Hiper Shortinho Premium G 48 Unidades,G,descartavel,48,75.89,1.581,1.581,2026-12-23,COLETANDO,4
+Pague Menos,Fralda Pampers Primeiros Dias Rn 36 Unidades,RN,descartavel,36,56.99,1.583,1.583,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Pants Huggies Proteção Acolchoada M 36 unidades,M,calca,36,56.99,1.583,1.583,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Pampers Premium Care Recém-Nascido RN 36 Unidades,RN,descartavel,36,56.99,1.583,1.583,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Descartável Huggies Máxima Proteção Tamanho XG 82 Unidades,XG,descartavel,82,129.89,1.584,1.394,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável MamyPoko Calça Dia e Noite Giga M 68 Unidades,M,calca,68,107.89,1.587,1.587,2026-12-23,COLETANDO,4
+Farmácia Indiana,Fralda Pampers Confort Sec Super XG 58 Unidades,XG,descartavel,58,92.09,1.588,1.588,2026-12-23,COLETANDO,4
+Pague Menos,Fralda Mamypoko Calca Dia/Noite Hiper M/68,M,calca,68,107.99,1.588,1.588,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Descartável Pampers Supersequinha XXG 66 Unidades,XXG,descartavel,66,104.89,1.589,1.589,2026-12-23,COLETANDO,4
+Pague Menos,Fralda Huggies Máxima Proteção Anatômica XG 82 Unidades,XG,descartavel,82,130.99,1.597,1.597,2026-12-21,COLETANDO,3
+Pague Menos,Fralda-Calça MamyPoko Dia & Noite M 40 Unidades,M,calca,40,63.99,1.600,1.600,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Pampers Confort Sec G 128 Unidades,G,descartavel,128,204.99,1.601,1.601,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Pants Huggies Proteção Acolchoada G 88 Unidades,G,calca,88,140.99,1.602,1.602,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Descartável Pampers Confort Sec XXXG 74 Unidades,XXXG,descartavel,74,119.90,1.620,1.620,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Pampers Pants Ajuste Total XXG 74 Unidades,XXG,calca,74,119.90,1.620,1.620,2026-12-21,COLETANDO,4
+Pague Menos,Fralda Descartável Huggies Rápida Absorção XG 66 Unidades,XG,descartavel,66,106.99,1.621,1.621,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Descartável Huggies Rápida Absorção XXG 66 Unidades,XXG,descartavel,66,106.99,1.621,1.621,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Descartável Máxima Proteção Huggies XXG 80 Unidades,XXG,descartavel,80,129.89,1.624,1.429,2026-12-21,COLETANDO,4
+Pague Menos,Fralda Pampers Confort Sec XG 86 Unidades,XG,descartavel,86,139.99,1.628,1.221,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Descartável Pampers Confort Sec G 92 Unidades,G,descartavel,92,149.99,1.630,1.630,2026-12-21,COLETANDO,4
+Pague Menos,Fralda Huggies Máxima Proteção XXG 80 Unidades,XXG,descartavel,80,130.99,1.637,1.637,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Descartável Pampers Premium Care Pants M (6–10 kg) 78 Unidades,M,calca,78,127.89,1.640,1.638,2026-12-21,COLETANDO,4
+Pague Menos,Fralda Pampers Pants Premium Care M 78 Unidades,M,calca,78,127.99,1.641,1.641,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fraldas Pampers Confort Sec XXG 56 Unidades,XXG,descartavel,56,92.09,1.644,1.644,2026-12-23,COLETANDO,4
+Farmácia Indiana,Fralda Huggies Roupinha Proteção Acolchoada Pants M 36 Unidades,M,calca,36,59.29,1.647,1.647,2026-12-23,COLETANDO,4
+Americanas,Fralda Descartável Huggies Máxima Proteção 40un Tamanho M 5 a 9kg,M,descartavel,40,65.99,1.650,1.650,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Mamypoko Calça Superproteção XG 24 Unidades,XG,calca,24,39.89,1.662,1.662,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Pampers Pants Ajuste Total M 30 Unidades,M,calca,30,49.90,1.663,1.663,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Total Protect Pants Personal Super XXG 36 Unidades,XXG,calca,36,59.89,1.664,1.664,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Mamypoko Calça Superproteção Hiper XG 42 Unidades,XG,calca,42,69.90,1.664,1.664,2026-12-21,COLETANDO,4
+Pague Menos,Fralda Descartável Huggies Premium Natural Care G 66 Unidades,G,descartavel,66,109.90,1.665,1.665,2026-12-21,COLETANDO,3
+Pague Menos,Fralda-Calça MamyPoko Superproteção XG 24 Unidades,XG,calca,24,39.99,1.666,1.666,2026-12-21,COLETANDO,3
+Americanas,Fralda Descartável Pampers Supersequinha XXG 30 unidades,XXG,descartavel,30,49.99,1.666,1.666,2026-12-21,COLETANDO,4
+Pague Menos,Fralda Amorável Pants Ultrabag XXXG 54 Unidades,XXXG,calca,54,89.99,1.666,1.666,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Descartável Pampers Confort Sec Tamanho G 60 Unidades,G,descartavel,60,99.99,1.666,1.666,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Pampers Pants Ajuste Total G 90 Unidades,G,calca,90,149.99,1.667,1.655,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda-Calça MamyPoko +Seca Dia e Noite M 40 Unidades,M,calca,40,66.99,1.675,1.675,2026-12-21,COLETANDO,4
+Pague Menos,Fralda Turma da Mônica Baby Jumbo Tamanho XXG - 16 Unidades,XXG,descartavel,16,26.90,1.681,1.681,2026-12-21,COLETANDO,3
+Americanas,Fralda Descartável Dermatologicamente Testada Personal Baby Total Protect Pants XG 22un,XG,calca,22,36.99,1.681,1.681,2026-12-22,COLETANDO,3
+Americanas,Fraldas Huggies Rápida Absorção Mega XXG com 32 unidades,XXG,descartavel,32,53.99,1.687,1.687,2026-12-21,COLETANDO,4
+Farmácia Indiana,Huggies Fralda Descartável Premium Natural Care Hipoalergênica G - 66 UN,G,descartavel,66,111.39,1.688,1.688,2026-12-23,COLETANDO,4
+Farmácia Indiana,Fralda Huggies Roupinha Proteção Acolchoada Pants XXG 72 Unidades,XXG,calca,72,122.19,1.697,1.697,2026-12-23,COLETANDO,4
+Farmácia Indiana,Fralda Geriátrica Qualifral Regular P 10 Unidades,P,geriatrica,10,16.99,1.699,1.699,2026-12-21,COLETANDO,4
+Pague Menos,Fralda Pampers Confort Sec XXG 82 Unidades,XXG,descartavel,82,139.99,1.707,1.280,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Descartável Huggies Máxima Proteção XG 58 Unidades,XG,descartavel,58,99.39,1.714,1.714,2026-12-23,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Huggies Máxima Proteção XXG 58 Unidades,XXG,descartavel,58,99.39,1.714,1.714,2026-12-23,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Pampers Premium Care P 40 Unidades,P,descartavel,40,68.89,1.722,1.722,2026-12-21,COLETANDO,4
+Pague Menos,Fralda Pampers Confort Sec XG 58 Unidades,XG,descartavel,58,99.99,1.724,1.724,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Amoravel Pants XG 52 Unidades,XG,calca,52,89.99,1.731,1.731,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Descartável Pampers Ajuste Total Top M 84 Unidades,M,descartavel,84,145.90,1.737,1.737,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Pampers Confort Sec XG 86 Unidades,XG,descartavel,86,149.99,1.744,1.744,2026-12-21,COLETANDO,4
+Americanas,Fralda Roupinha Huggies Supreme Care M 36un 5 a 9kg,M,calca,36,62.99,1.750,1.750,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Calça Mamypoko Dia e Noite M 34 Unidades,M,calca,34,59.90,1.762,1.762,2026-12-21,COLETANDO,4
+Pague Menos,Fralda Pants Huggies Proteção Acolchoada XG 80 Unidades,XG,calca,80,140.99,1.762,1.762,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Pampers Confort Sec XG 116 Unidades,XG,descartavel,116,204.99,1.767,1.767,2026-12-21,COLETANDO,3
+Americanas,Fralda Descartável Hipoalergênica Pampers Confort Sec M 44 unidades,M,descartavel,44,77.99,1.772,1.295,2026-12-21,COLETANDO,4
+Pague Menos,Fralda Huggies Máxima Proteção XXG 58 Unidades,XXG,descartavel,58,102.99,1.776,1.776,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Huggies Máxima Proteção Xtra-Flex XG 58 Unidades,XG,descartavel,58,102.99,1.776,1.776,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Descartável Pampers Pants Ajuste Total G 28 Unidades,G,calca,28,49.90,1.782,1.782,2026-12-21,COLETANDO,4
+Pague Menos,Fralda Pants Roupinha Huggies Proteção Acolchoada M 72 Unidades,M,calca,72,128.99,1.792,1.792,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Descartável Mamypoko Calça Dia e Noite Giga G 60 Unidades,G,calca,60,107.89,1.798,1.798,2026-12-23,COLETANDO,4
+Americanas,Fralda Descartável Pompom Derma Protek XG 20un 12 a 15kg,XG,descartavel,20,35.99,1.800,1.800,2026-12-21,COLETANDO,4
+Pague Menos,Fralda-Calça MamyPoko Dia & Noite G 50 Unidades,G,calca,50,89.99,1.800,1.800,2026-12-21,COLETANDO,3
+Pague Menos,Fralda-Calça MamyPoko Dia & Noite G 60 Unidades,G,calca,60,107.99,1.800,1.800,2026-12-21,COLETANDO,3
+Americanas,FRALDA PAMPERS HIPOALERGNICA RN+ 36UN,RN,descartavel,36,64.99,1.805,1.805,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Babysec Premium Shortinho Hiper XXG 42 Unidades,XXG,descartavel,42,75.89,1.807,1.807,2026-12-23,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Huggies Máxima Proteção G 32 Unidades,G,descartavel,32,57.89,1.809,1.809,2026-12-21,COLETANDO,4
+Pague Menos,Fralda Babysec Premium Shortinho Galinha Pintadinha XG 42 Unidades,XG,descartavel,42,75.99,1.809,1.809,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Descartável Huggies Máxima Proteção G 32 unidades,G,descartavel,32,57.99,1.812,1.812,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Descartável Mamypoko Calça Superproteção XXG 22 Unidades,XXG,calca,22,39.89,1.813,1.813,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Pampers Pants Ajuste Total XXXG 66 Unidades,XXXG,calca,66,119.90,1.817,1.817,2026-12-21,COLETANDO,4
+Pague Menos,Fralda-Calça MamyPoko Superproteção XXG 22 Unidades,XXG,calca,22,39.99,1.818,1.818,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Babysec Premium Shortinho Mega G 24 Unidades,G,descartavel,24,43.69,1.820,1.820,2026-12-23,COLETANDO,4
+Pague Menos,Fralda Pampers Pants Ajuste Total XG 82 Unidades,XG,calca,82,149.99,1.829,1.817,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Descartável Pampers Confort Sec XXG 82 Unidades,XXG,descartavel,82,149.99,1.829,1.829,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Pampers Premium Care Max G 94 Unidades,G,descartavel,94,173.29,1.844,1.844,2026-12-23,COLETANDO,4
+Americanas,Fralda Descartável Dermatologicamente Testada Personal Baby Total Protect Pants XXG 20un,XXG,calca,20,36.99,1.850,1.850,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Huggies Máxima Proteção XXXG 70 unidades,XXXG,descartavel,70,129.89,1.856,1.633,2026-12-21,COLETANDO,4
+Americanas,Fralda Descartável Hipoalergênica Pampers Premium Care RN 36un,RN,descartavel,36,66.99,1.861,1.861,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Babysec Ultrasec Shortinho Mega XXXG 16 Unidades,XXXG,descartavel,16,29.89,1.868,1.868,2026-12-21,COLETANDO,4
+Pague Menos,Fralda Huggies Máxima Proteção Anatômica XXXG 70 Unidades,XXXG,descartavel,70,130.99,1.871,1.871,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Pants Roupinha Huggies Proteção Acolchoada G - 60 Un,G,calca,60,112.49,1.875,1.875,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Pampers Premium Care Pants G 68 Unidades,G,calca,68,127.89,1.881,1.879,2026-12-21,COLETANDO,4
+Pague Menos,Fralda-Calça MamyPoko Dia & Noite M 34 Unidades,M,calca,34,63.99,1.882,1.882,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Pampers Pants Premium Care G 68 Unidades,G,calca,68,127.99,1.882,1.882,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Descartável Pampers Primeiros Dias RN+ 36 Unidades,RN,descartavel,36,67.90,1.886,1.886,2026-12-21,COLETANDO,4
+Pague Menos,Fralda Descartável Huggies Premium Natural Care Hipoalergênica XG 58 Unidades,XG,descartavel,58,109.90,1.895,1.895,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Calça Descartável Mamypoko Cuidado Real M 68 Unidades,M,calca,68,128.89,1.895,1.895,2026-12-21,COLETANDO,4
+Pague Menos,Fralda-Calça MamyPoko Cuidado Real M 68 Unidades,M,calca,68,128.99,1.897,1.897,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Pants Huggies Proteção Acolchoada G 30 unidades,G,calca,30,56.99,1.900,1.900,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Pampers Pants Ajuste Total P 32 Unidades,P,calca,32,60.99,1.906,1.906,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Descartavel Huggies Proteção Acolchoada Max 64UN XXXG,XXXG,descartavel,64,122.19,1.909,1.909,2026-12-23,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Huggies Natural Care XG 58 Unidades,XG,descartavel,58,111.39,1.921,1.921,2026-12-23,COLETANDO,4
+Americanas,Fralda Descartável Hipoalergênica Pampers Premium Care P 40un 5 a 9kg,P,descartavel,40,76.99,1.925,1.925,2026-12-22,COLETANDO,3
+Farmácia Indiana,Fralda Descartável Huggies Pants Natural Care Roupinha G 60 Unidades,G,calca,60,115.90,1.932,1.915,2026-12-21,COLETANDO,4
+Americanas,Fralda Descartável Ajuste Total Pampers Pants Mega P 32un,P,calca,32,61.99,1.937,1.250,2026-12-21,COLETANDO,4
+Farmácia Indiana,Roupa Íntima Descartável Classic Pants P/M Qualifral 32 Unidades,P,geriatrica,32,61.99,1.937,1.937,2026-12-21,COLETANDO,4
+Farmácia Indiana,Roupa Íntima Descartável Qualifral Classic Pants G/XG Unissex Alta Absorção Antiodor 32 Unidades,G,geriatrica,32,61.99,1.937,1.937,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Mamypoko Calça Superproteção Hiper XXG 36 Unidades,XXG,calca,36,69.90,1.942,1.942,2026-12-21,COLETANDO,4
+Americanas,Fralda Descartável Hipoalergênica Huggies Premium Natural Care 36un Tamanho P,P,descartavel,36,69.99,1.944,1.944,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Flock Baby Calça XG 24 Unidades,XG,calca,24,46.90,1.954,1.666,2026-12-22,COLETANDO,4
+Farmácia Indiana,Fralda Calça Flock Baby XXG 24 Unidades,XXG,calca,24,46.90,1.954,1.666,2026-12-22,COLETANDO,4
+Pague Menos,Fralda Pants Huggies Proteção Acolchoada XXG 72 Unidades,XXG,calca,72,140.99,1.958,1.958,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Descartável Pampers Premium Care Max XG 88 Unidades,XG,descartavel,88,173.29,1.969,1.969,2026-12-23,COLETANDO,4
+Farmácia Indiana,Fralda Roupinha Proteção Acolchoada Pants Huggies G 30 Unidades,G,calca,30,59.29,1.976,1.976,2026-12-23,COLETANDO,4
+Farmácia Indiana,Fralda Babysec Premium Shortinho Mega XG 22 Unidades,XG,descartavel,22,43.69,1.986,1.986,2026-12-23,COLETANDO,4
+Farmácia Indiana,Fralda Calça Mamypoko Dia e Noite Mamypoko G 30 Unidades,G,calca,30,59.90,1.997,1.997,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Pampers Premium Care Pants XG 64 Unidades,XG,calca,64,127.89,1.998,1.997,2026-12-21,COLETANDO,4
+Americanas,Fralda Descartável Pompom Derma Protek XXG 18un,XXG,descartavel,18,35.99,1.999,1.999,2026-12-21,COLETANDO,4
+Pague Menos,Fralda Pampers Pants Premium Care XG 64 Unidades,XG,calca,64,127.99,2.000,2.000,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Pampers Confort Sec XXXG 70 Unidades,XXXG,descartavel,70,139.99,2.000,1.500,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Infantil Pampers Premium Care G 94 Unidades,G,descartavel,94,187.99,2.000,2.000,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Descartável Pampers Ajuste Total G 72 Unidades,G,descartavel,72,145.90,2.026,2.026,2026-12-21,COLETANDO,4
+Pague Menos,Fralda Pampers Pants Ajuste Total XXG 74 Unidades,XXG,calca,74,149.99,2.027,2.013,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Descartável Pampers Premium Care M 80 Unidades,M,descartavel,80,162.49,2.031,2.005,2026-12-21,COLETANDO,4
+Pague Menos,Fralda Pampers Pants Ajuste Total M 30 Unidades,M,calca,30,60.99,2.033,2.033,2026-12-21,COLETANDO,3
+Americanas,Fralda Geriátrica Hipoalergênica Confort Master Econômica 30un M,M,geriatrica,30,60.99,2.033,2.033,2026-12-21,COLETANDO,4
+Americanas,Fralda Geriátrica Hipoalergênica Confort Master Econômica 30un Tamanho G,G,geriatrica,30,60.99,2.033,2.033,2026-12-21,COLETANDO,4
+Pague Menos,Fralda Descartável Huggies Premium Natural Care Hipoalergênica XXG 54 Unidades,XXG,descartavel,54,109.90,2.035,2.035,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Geriátrica Masterfral Confort Unissex M 20 Unidades,M,geriatrica,20,40.79,2.039,2.039,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Geriátrica MASTERFRAL Confort Unissex G 20 Unidades,G,geriatrica,20,40.79,2.039,2.039,2026-12-21,COLETANDO,4
+Pague Menos,Fralda Amoravel Pants XXG 44 Unidades,XXG,calca,44,89.99,2.045,2.045,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Pants Huggies Premium Natural Care G 60 Unidades,G,calca,60,122.99,2.050,2.050,2026-12-21,COLETANDO,3
+Americanas,Fralda Hipoalergênica Pampers Confort Sec G 38un,G,descartavel,38,77.99,2.052,1.500,2026-12-21,COLETANDO,4
+Americanas,Fralda Descartável Hipoalergênica Huggies Natural Care RN 34un,RN,descartavel,34,69.99,2.059,2.059,2026-12-21,COLETANDO,4
+Americanas,Fralda com Aloe Vera Huggies Supreme Care G 32un 9 a 12kg,G,descartavel,32,65.99,2.062,2.062,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Huggies Natural Care XXG 54 Unidades,XXG,descartavel,54,111.39,2.063,2.063,2026-12-23,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Pampers Premium Care Max XXG 84 Unidades,XXG,descartavel,84,173.29,2.063,2.063,2026-12-23,COLETANDO,4
+Americanas,Fralda Descartável Pampers Pants Mega M 30un,M,calca,30,61.99,2.066,1.333,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Huggies Pants Natural Care Roupinha XG 56 Unidades,XG,calca,56,115.90,2.070,2.052,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Mamypoko Calça Dia e Noite Giga XG 52 Unidades,XG,calca,52,107.89,2.075,2.075,2026-12-23,COLETANDO,4
+Pague Menos,Fralda Pampers Premium Care M 80 Unidades,M,descartavel,80,165.99,2.075,2.075,2026-12-21,COLETANDO,3
+Pague Menos,Fralda-Calça MamyPoko Dia & Noite XG 52 Unidades,XG,calca,52,107.99,2.077,2.077,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Pampers Premium Care Topíssima - G - 136 Unidades,G,descartavel,136,283.90,2.087,2.087,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Descartável Pampers Confort Sec XXXG 44 Unidades,XXXG,descartavel,44,92.09,2.093,2.093,2026-12-23,COLETANDO,4
+Americanas,Fralda Descartável Noturna Huggies Supreme Care Pants Roupinha G 30un,G,noturna,30,62.99,2.100,2.100,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Calça Geriátrica Qualifral Regular M 8 Unidades,M,geriatrica,8,16.99,2.124,2.124,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Pampers Premium Care Pants XXG 60 Unidades,XXG,calca,60,127.89,2.131,2.130,2026-12-21,COLETANDO,4
+Pague Menos,Fralda-Calça MamyPoko Dia & Noite G 30 Unidades,G,calca,30,63.99,2.133,2.133,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Pampers Pants Premium Care XXG 60 Unidades,XXG,calca,60,127.99,2.133,2.133,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Infantil Pampers Premium Care XG 88 Unidades,XG,descartavel,88,187.99,2.136,2.136,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Descartável Pampers Confort Sec XXXG 70 Unidades,XXXG,descartavel,70,149.99,2.143,2.143,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Mamypoko Calça Cuidado Real G 60 Unidades,G,calca,60,128.89,2.148,2.148,2026-12-21,COLETANDO,4
+Pague Menos,Fralda-Calça MamyPoko Super Sec Giga G 60 Unidades,G,calca,60,128.99,2.150,2.150,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Pants Roupinha Huggies Proteção Acolchoada G 60 Unidades,G,calca,60,128.99,2.150,2.150,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Pampers Pants Ajuste Total G 28 Unidades,G,calca,28,60.99,2.178,2.178,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Huggies Pants Premium Natural Care XG 56 Unidades,XG,calca,56,122.99,2.196,2.196,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Descartável Huggies Premium Natural Care Hipoalergênica XXXG 50 Unidades,XXXG,descartavel,50,109.90,2.198,2.198,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Descartável Pampers Pants Ajuste Total XG 66 Unidades,XG,calca,66,145.90,2.211,2.211,2026-12-21,COLETANDO,4
+Americanas,Fralda Descartável Ajuste Total Pampers Pants Mega G 28un,G,calca,28,61.99,2.214,1.428,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Huggies Máxima Proteção XXG 26 Unidades,XXG,descartavel,26,57.89,2.227,2.227,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Huggies Máxima Proteção XG 26 Unidades,XG,descartavel,26,57.89,2.227,2.227,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Geriátrica Clássica Tamanho M Bigfral 7 Unidades,M,geriatrica,7,15.59,2.227,2.227,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Geriátrica Clássica Tamanho G Alta Absorção Bigfral 7 Unidades,G,geriatrica,7,15.59,2.227,2.227,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Huggies Natural Care XXXG 50 Unidades,XXXG,descartavel,50,111.39,2.228,2.228,2026-12-23,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Huggies Pants Natural Care Roupinha Hiper XXG 52 Unidades,XXG,calca,52,115.90,2.229,2.209,2026-12-21,COLETANDO,4
+Pague Menos,Fralda Descartável Huggies Máxima Proteção XG 26 unidades,XG,descartavel,26,57.99,2.230,2.230,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Descartável Huggies Máxima Proteção XXG 26 unidades,XXG,descartavel,26,57.99,2.230,2.230,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Infantil Pampers Premium Care XXG 84 Unidades,XXG,descartavel,84,187.99,2.238,2.238,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Descartável Geriátrica Vitafral Confort M 20 Unidades,M,geriatrica,20,44.90,2.245,2.245,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Geriátrica Confort XG Vitafral 20 Unidades,XG,geriatrica,20,44.90,2.245,2.245,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Geriátrica Vitafral Confort G 20 Unidades,G,geriatrica,20,44.90,2.245,2.245,2026-12-21,COLETANDO,4
+Americanas,Fralda Descartável Hipoalergênica Pampers Premium Care M 34un,M,descartavel,34,76.99,2.264,1.970,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Geriátrica Confort Unissex XG MASTERFRAL 18 Unidades,XG,geriatrica,18,40.79,2.266,2.266,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Pampers Pants Ajuste Total XG 22 Unidades,XG,calca,22,49.90,2.268,2.268,2026-12-21,COLETANDO,4
+Pague Menos,Fralda Pampers Pants Ajuste Total XXXG 66 Unidades,XXXG,calca,66,149.99,2.273,2.257,2026-12-21,COLETANDO,3
+Americanas,Fralda Descartável Hipoalergênica Pampers Confort Sec XG 34 unidades,XG,descartavel,34,77.99,2.294,2.294,2026-12-22,COLETANDO,3
+Farmácia Indiana,Fralda Calça Descartável Mamypoko Cuidado Real XG 56 Unidades,XG,calca,56,128.89,2.302,2.302,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Adulto Tena Confort M 26 Unidades,M,geriatrica,26,59.89,2.303,2.303,2026-12-21,COLETANDO,4
+Pague Menos,Fralda Descartável Infantil Pants Huggies Soninho Perfeito G  26 Unidades,G,calca,26,59.90,2.304,2.304,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Mamypoko Dia e Noite Calça XG 26 Unidades,XG,calca,26,59.90,2.304,2.304,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Huggies Proteção Acolchoada Pants XG 48 Unidades,XG,calca,48,112.49,2.344,2.344,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Huggies Roupinha Proteção Acolchoada Pants XXG 48 Unidades,XXG,calca,48,112.49,2.344,2.344,2026-12-21,COLETANDO,4
+Americanas,Fralda Geriátrica Hipoalergênica Confort Master Econômica 26un XG,XG,geriatrica,26,60.99,2.346,2.346,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Geriátrica Confort Unissex M Masterfral 8 Unidades,M,geriatrica,8,18.91,2.364,2.364,2026-12-21,COLETANDO,4
+Pague Menos,Fralda Huggies Pants Premium Natural Care XXG 52 Unidades,XXG,calca,52,122.99,2.365,2.365,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Descartável Huggies Máxima Proteção XXXG 42 Unidades,XXXG,descartavel,42,99.39,2.366,2.366,2026-12-23,COLETANDO,4
+Farmácia Indiana,Fralda Pampers Premium Care Pants XXXG 54 unidades,XXXG,calca,54,127.89,2.368,2.366,2026-12-21,COLETANDO,4
+Pague Menos,Fralda Pampers Pants Premium Care XXXG 54 Unidades,XXXG,calca,54,127.99,2.370,2.370,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Descartável Shortinho Premium Hiper Babysec XXXG 32 Unidades,XXXG,descartavel,32,75.89,2.372,2.372,2026-12-23,COLETANDO,4
+Pague Menos,Fralda Pants Huggies Proteção Acolchoada XXG 24 unidades,XXG,calca,24,56.99,2.375,2.375,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Descartável Pampers Premium Care G 68 Unidades,G,descartavel,68,162.49,2.390,2.359,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Pampers Premium Care Max XXXG 72 Unidades,XXXG,descartavel,72,173.29,2.407,2.407,2026-12-23,COLETANDO,4
+Farmácia Indiana,Fralda Geriátrica Regular EG Alta Absorção Unissex Qualifral 7 Unidades,XG,geriatrica,7,16.99,2.427,2.427,2026-12-21,COLETANDO,4
+Pague Menos,Fralda Descartável Bigfral Adulto Clássica Unissex Economica G 28un,G,geriatrica,28,67.99,2.428,2.428,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Descartável Bigfral Adulto Clássica Unissex Econômica M 28un,M,geriatrica,28,67.99,2.428,2.428,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Descartável Pants Ajuste Total Pampers XXG 60 Unidades,XXG,calca,60,145.90,2.432,2.432,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Geriátrica Regular Plus Incontinência Intensa Unissex Bigfral 9 Unidades,,geriatrica,9,21.89,2.432,2.432,2026-12-23,COLETANDO,4
+Farmácia Indiana,Fralda Geriátrica Descartável Qualifral Comfort M 8 Unidades,M,geriatrica,8,19.49,2.436,2.436,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Geriátrica Descartável Qualifral Comfort G 8 Unidades,G,geriatrica,8,19.49,2.436,2.436,2026-12-21,COLETANDO,4
+Pague Menos,Fralda Pampers Premium Care G 68 Unidades,G,descartavel,68,165.99,2.441,2.441,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Descartável Mamypoko Calça Dia e Noite Giga XXG 44 Unidades,XXG,calca,44,107.89,2.452,2.452,2026-12-23,COLETANDO,4
+Pague Menos,Fralda Huggies Máxima Proteção XXXG 42 Unidades,XXXG,descartavel,42,102.99,2.452,2.452,2026-12-21,COLETANDO,3
+Pague Menos,Fralda-Calça MamyPoko Dia & Noite XXG 44 Unidades,XXG,calca,44,107.99,2.454,2.454,2026-12-21,COLETANDO,3
+Pague Menos,Fralda-Calça MamyPoko Dia & Noite XG 26 Unidades,XG,calca,26,63.99,2.461,2.461,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Roupinha Proteção Acolchoada Pants Huggies XG 24 Unidades,XG,calca,24,59.29,2.470,2.470,2026-12-23,COLETANDO,4
+Farmácia Indiana,Fralda Huggies Roupinha Proteção Acolchoada Pants XXG 24 Unidades,XXG,calca,24,59.29,2.470,2.470,2026-12-23,COLETANDO,4
+Pague Menos,Fralda-Calça MamyPoko Cuidado Real XG 52 Unidades,XG,calca,52,128.99,2.481,2.481,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Descartável Pampers Pants Ajuste Total XXXG 20 Unidades,XXXG,calca,20,49.90,2.495,2.495,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Pampers Pants Ajuste Total XXG 20 Unidades,XXG,calca,20,49.90,2.495,2.495,2026-12-21,COLETANDO,4
+Pague Menos,Fralda Descartável Infantil Pants Huggies Soninho Perfeito XG  24 Unidades,XG,calca,24,59.90,2.496,2.496,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Geriátrica Descartável Tena Confort Incontinência Urinária Severa M 26 Unidades,M,geriatrica,26,65.99,2.538,2.538,2026-12-21,COLETANDO,3
+Americanas,Fralda Descartável Extra Absorção Huggies Máxima Proteção 26un XXG,XXG,descartavel,26,65.99,2.538,2.538,2026-12-21,COLETANDO,4
+Americanas,Fralda Descartável Máxima Proteção Huggies Xtra-Flex 26un XG 12 a 15kg,XG,descartavel,26,65.99,2.538,2.538,2026-12-22,COLETANDO,3
+Americanas,Fralda Descartável Hipoalergênica Huggies Natural Care Roupinha G 24un,G,calca,24,61.99,2.583,2.583,2026-12-22,COLETANDO,3
+Americanas,Fralda Descartável Hipoalergênica Pampers Confort Sec XXG 30 unidades,XXG,descartavel,30,77.99,2.600,1.900,2026-12-21,COLETANDO,4
+Pague Menos,Fralda Pampers Premium Care XXXG 72 Unidades,XXXG,descartavel,72,187.99,2.611,2.611,2026-12-21,COLETANDO,3
+Pague Menos,Kit Fralda Pampers Pants Premium Care XXG 2 Pacotes Com 60 Uni Cada,XXG,calca,120,313.98,2.617,2.617,2026-12-21,COLETANDO,3
+Americanas,Roupa Íntima Descartável Feminina Bigfral Moviment G/XG 8un,G,geriatrica,8,20.99,2.624,2.624,2026-12-21,COLETANDO,4
+Americanas,Roupa Íntima Descartável Moviment Feminina - p/m 8 Unidades,,geriatrica,8,20.99,2.624,2.624,2026-12-21,COLETANDO,4
+Americanas,Fralda Roupinha Huggies Supreme Care 24un XXG,XXG,calca,24,62.99,2.625,2.625,2026-12-21,COLETANDO,4
+Americanas,Fralda Roupinha Huggies Supreme Care Pants XG 24un 12 a 15kg,XG,calca,24,62.99,2.625,2.625,2026-12-21,COLETANDO,4
+Pague Menos,Fralda Geriátrica Tena Confort P - 30 Unidades,P,geriatrica,30,78.90,2.630,2.630,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Geriátrica Qualifral Econômico M 30 Unidades,M,geriatrica,30,79.90,2.663,2.100,2026-12-22,COLETANDO,4
+Farmácia Indiana,Fralda calça geriátrica Qualifral Econômico G 30 Unidades,G,geriatrica,30,79.90,2.663,2.100,2026-12-22,COLETANDO,4
+Pague Menos,Fralda Pants Roupinha Huggies Proteção Acolchoada XXG 48 Unidades,XXG,calca,48,128.99,2.687,2.687,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Pants Roupinha Huggies Proteção Acolchoada XG 48 Unidades,XG,calca,48,128.99,2.687,2.687,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Geriátrica Dauf Protect Incontinência Intensa M 20 Unidades,M,geriatrica,20,53.99,2.700,2.700,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Geriátrica Masterfral Confort Unissex XG 7 Unidades,XG,geriatrica,7,18.91,2.701,2.701,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Geriátrica Confort Unissex G Masterfral 7 Unidades,G,geriatrica,7,18.91,2.701,2.701,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Pampers Pants Ajuste Total XXXG 54 Unidades,XXXG,calca,54,145.90,2.702,2.702,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Pampers Premium Care XG 60 Unidades,XG,descartavel,60,162.49,2.708,2.673,2026-12-21,COLETANDO,4
+Pague Menos,Fralda Descartável Bigfral Adulto Clássica Unissex G 7un,G,geriatrica,7,18.99,2.713,2.713,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Descartável Bigfral Adulto Clássica Unissex M 7un,M,geriatrica,7,18.99,2.713,2.713,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Pampers Premium Care Topíssima - XXG - 112 Unidades,XXG,descartavel,112,304.34,2.717,2.717,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Descartável Infantil Pants Huggies Soninho Perfeito XXG 22 Unidades,XXG,calca,22,59.90,2.723,2.723,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Descartável Infantil Pants Huggies Soninho Perfeito XXXG 22 Unidades,XXXG,calca,22,59.90,2.723,2.723,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Calça Mamypoko Dia e Noite XXG  22 Unidades,XXG,calca,22,59.90,2.723,2.723,2026-12-21,COLETANDO,4
+Pague Menos,Fralda Pampers Premium Care Topíssima - XXXG - 104 Unidades,XXXG,descartavel,104,283.90,2.730,2.730,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Descartável Babysec Shortinho Premium Mega XXXG 16 Unidades,XXXG,descartavel,16,43.69,2.731,2.731,2026-12-23,COLETANDO,4
+Farmácia Indiana,Fralda Geriátrica Bigfral Plus Incontinência Intensa Unissex M 8 Unidades,M,geriatrica,8,21.89,2.736,2.736,2026-12-23,COLETANDO,4
+Pague Menos,Fralda Geriátrica Confort Master - Tamanho EG - Com 26 Unidades,XG,geriatrica,26,71.38,2.745,2.745,2026-12-22,COLETANDO,3
+Pague Menos,Fralda Geriátrica Confort Master G/EG 16 Unidades,G,geriatrica,16,44.03,2.752,2.752,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Pampers Pants Ajuste Total XXXG 54 Unidades,XXXG,calca,54,148.99,2.759,2.759,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Pampers Premium Care XG 60 Unidades,XG,descartavel,60,165.99,2.767,2.767,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Pampers Pants Ajuste Total XG 22 Unidades,XG,calca,22,60.99,2.772,2.772,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Geriátrica Descartável Qualifral Comfort EG 7 Unidades,XG,geriatrica,7,19.49,2.784,2.784,2026-12-21,COLETANDO,2
+Pague Menos,Fralda Geriátrica Geriatex Clássica Tam M - 18 fraldas,M,geriatrica,18,50.25,2.792,2.792,2026-12-21,COLETANDO,3
+Pague Menos,Fralda de Treinamento Pampers Grandinhos Meninos e Meninas XG  20 Unidades,XG,descartavel,20,55.99,2.800,2.800,2026-12-21,COLETANDO,3
+Americanas,Fralda Descartável Hipoalergênica Huggies Natural Care Roupinha XG 22un,XG,calca,22,61.99,2.818,2.818,2026-12-21,COLETANDO,4
+Americanas,Fralda Descartável Dermatologicamente Testada Pampers Pants Mega XG 22un 12 a 15kg,XG,calca,22,61.99,2.818,1.818,2026-12-21,COLETANDO,4
+Pague Menos,Kit 5 Fraldas Pampers Supersec Pacotão G c/26 - 130 unidades,G,descartavel,130,366.79,2.821,2.821,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda calça geriátrica Bigfral Plus Incontinência Intensa M 20 Unidades,M,geriatrica,20,56.90,2.845,2.845,2026-12-21,COLETANDO,4
+Americanas,Fralda Descartável Hipoalergênica Confort Master Pants P/M 16un,P,geriatrica,16,45.99,2.874,2.874,2026-12-21,COLETANDO,4
+Americanas,Fralda Geriátrica Hipoalergênica Confort Master Pants 16un G/XG,G,geriatrica,16,45.99,2.874,2.874,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Pampers Premium Care XXG 56 Unidades,XXG,descartavel,56,162.49,2.902,2.864,2026-12-21,COLETANDO,4
+Pague Menos,Fralda-Calça MamyPoko Dia & Noite XXG 22 Unidades,XXG,calca,22,63.99,2.909,2.909,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Calça Descartável Mamypoko Cuidado Real XXG 15-26 kg 44 Unidades,XXG,calca,44,128.89,2.929,2.929,2026-12-21,COLETANDO,4
+Pague Menos,Fralda-Calça MamyPoko Cuidado Real XXG 44 Unidades,XXG,calca,44,128.99,2.932,2.932,2026-12-21,COLETANDO,3
+Americanas,Fralda Hipoalergênica Pampers Premium Care XG 26un 12 a 15kg,XG,descartavel,26,76.99,2.961,2.961,2026-12-22,COLETANDO,3
+Pague Menos,Fralda Pampers Premium Care XXG 56 Unidades,XXG,descartavel,56,165.99,2.964,2.964,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Pampers Premium Care Pants XG 26 Unidades,XG,calca,26,77.67,2.987,2.987,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Adulto Tena Confort G 20 Unidades,G,geriatrica,20,59.89,2.994,2.994,2026-12-22,COLETANDO,3
+Farmácia Indiana,Fralda Descartável Mamypoko Calça Dia e Noite Giga XXXG 36 Unidades,XXXG,calca,36,107.89,2.997,2.997,2026-12-23,COLETANDO,4
+Pague Menos,Fralda Huggies Tripla Proteção Meguinha (P) C/38 Unidades,P,descartavel,38,115.27,3.033,3.033,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Pampers Pants Ajuste Total XXG 20 Unidades,XXG,calca,20,60.99,3.050,3.050,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Geriátrica Pacote Econômico Extra Unissex Idosos Qualifral 26 Unidades,,geriatrica,26,79.90,3.073,2.423,2026-12-22,COLETANDO,4
+Pague Menos,Fralda Pampers Pants Premium Care - XXXG - 80 Unidades,XXXG,calca,80,246.56,3.082,3.082,2026-12-21,COLETANDO,3
+Farmácia Indiana,Roupa Íntima Descartável Tena Pants Confort P/M 32 Unidades,P,geriatrica,32,98.99,3.093,3.093,2026-12-24,COLETANDO,4
+Farmácia Indiana,Fralda Geriátrica Qualifral Premium Qualifral P Alta Absorvência 10 Unidades,P,geriatrica,10,30.99,3.099,3.099,2026-12-21,COLETANDO,4
+Americanas,Fralda Descartável Ajuste Total Pampers Pants Mega XXG 20un,XXG,calca,20,61.99,3.099,2.000,2026-12-21,COLETANDO,4
+Americanas,Fralda Descartável Noturna Pampers Pants Mega XXXG 20un 18kg a 27kg,XXXG,noturna,20,61.99,3.099,3.099,2026-12-22,COLETANDO,3
+Americanas,Fralda Descartável Hipoalergênica Huggies Natural Care Roupinha XXG 20un,XXG,calca,20,61.99,3.099,3.099,2026-12-22,COLETANDO,3
+Farmácia Indiana,Roupa Íntima Descartável Classic Pants P/M Qualifral 16 Unidades,P,geriatrica,16,49.90,3.119,3.119,2026-12-21,COLETANDO,4
+Farmácia Indiana,Roupa Íntima Descartável Qualifral Classic Pants G/XG 16 Unidades,G,geriatrica,16,49.90,3.119,3.119,2026-12-21,COLETANDO,4
+Americanas,Roupa Íntima Descartável Unissex Bigfral Moviment 8un P/M,P,geriatrica,8,24.99,3.124,3.124,2026-12-21,COLETANDO,4
+Americanas,Roupa Íntima Descartável Unissex Bigfral Moviment P/M 16un,P,geriatrica,16,49.99,3.124,3.124,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Pampers Premium Care XXXG 52 Unidades,XXXG,descartavel,52,162.49,3.125,3.084,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Geriátrica Bigfral Plus Unissex Extra XG 7 Unidades,XG,geriatrica,7,21.89,3.127,3.127,2026-12-23,COLETANDO,4
+Farmácia Indiana,Fralda Geriátrica Bigfral Plus Extra Unissex G 7 Unidades,G,geriatrica,7,21.89,3.127,3.127,2026-12-23,COLETANDO,4
+Farmácia Indiana,Fralda Geriátrica Bigfral Plus Incontinência Intensa G 18 Unidades,G,geriatrica,18,56.90,3.161,3.161,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Geriátrica Bigfral DermaPlus Incontinência Severa P 9 Unidades,P,geriatrica,9,28.49,3.166,3.154,2026-12-21,COLETANDO,4
+Pague Menos,Fralda Pampers Premium Care XXXG 52 Unidades,XXXG,descartavel,52,165.99,3.192,3.192,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Geriátrica Roupa Íntima Bigfral Moviment P/M 16 Unidades,P,geriatrica,16,51.19,3.199,3.199,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Geriátrica Roupa Íntima Moviment G/XG Incontinência Moderada a Intensa Bigfral 16 Unidades,G,geriatrica,16,51.19,3.199,3.199,2026-12-22,COLETANDO,3
+Americanas,Fralda Descartável Pampers Premium Care XXG 24un,XXG,descartavel,24,76.99,3.208,2.791,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Pampers Splashers P/M 6–10 kg 12 Unidades,P,descartavel,12,38.90,3.242,3.242,2026-12-21,COLETANDO,4
+Pague Menos,Fraldas Pampers Super Sec - 20 Unidades - Tamanho P,P,descartavel,20,65.49,3.274,3.274,2026-12-21,COLETANDO,3
+Pague Menos,Kit 10 Fralda Descartável Pampers Supersec Pacotão G - 260 Tiras,G,descartavel,260,851.49,3.275,3.275,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Geriátrica Roupa Íntima Bigfral Moviment Alta Absorção Unissex G/XG 32 Unidades,G,geriatrica,32,104.89,3.278,3.278,2026-12-23,COLETANDO,4
+Farmácia Indiana,Fralda Geriátrica Bigfral Roupa Íntima Moviment P/M 32 Unidades,P,geriatrica,32,104.89,3.278,3.278,2026-12-23,COLETANDO,4
+Pague Menos,Fralda Geriátrica Descartável Tena Confort Incontinência Urinária Severa G 20 Unidades,G,geriatrica,20,65.99,3.299,3.299,2026-12-21,COLETANDO,3
+Americanas,Fralda Bigfral Pants Premium p/ M 8unidades,M,geriatrica,8,26.49,3.311,2.749,2026-12-21,COLETANDO,4
+Pague Menos,Kit com 3 Fraldas Pampers Supersec Pacotão Econômico G - 78 Tiras,G,descartavel,78,259.37,3.325,3.325,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Adulto Tena Confort EG 18 Unidades,XG,geriatrica,18,59.89,3.327,3.327,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Babysec Aqua Shortinho P/M 9 Unidades,P,descartavel,9,29.99,3.332,3.332,2026-12-21,COLETANDO,4
+Farmácia Indiana,Roupa Íntima Plenitud Frescor Diário G/XG 32 Unidades,G,geriatrica,32,107.29,3.353,3.353,2026-12-21,COLETANDO,4
+Farmácia Indiana,Roupa Íntima Plenitud Frescor Diário P/M 32 Unidades,P,geriatrica,32,107.29,3.353,3.353,2026-12-21,COLETANDO,4
+Pague Menos,Fralda Huggies Little Swimmers P/M 11 Un,P,descartavel,11,36.90,3.355,3.355,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Geriátrica Dauf Protect G Incontinência Intensa 16 Unidades,G,geriatrica,16,53.99,3.374,3.374,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Geriátrica Roupa Íntima Moviment Feminino G/XG Bigfral 7 Unidades,G,geriatrica,7,23.89,3.413,3.370,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Geriátrica Roupa Íntima Moviment Feminino P/M Bigfral 7 Unidades,P,geriatrica,7,23.89,3.413,3.370,2026-12-21,COLETANDO,4
+Farmácia Indiana,Roupa Íntima Tena Pants Confort G/EG Leve 32 Pague 29 unidades,G,geriatrica,29,98.99,3.413,3.413,2026-12-24,COLETANDO,4
+Pague Menos,Roupa Íntima Descartável Bigfral Derma Plus Incontinência Urinária Moderada a Intensa G/XG 24 Unidades,G,geriatrica,24,81.99,3.416,3.416,2026-12-21,COLETANDO,3
+Pague Menos,Roupa Íntima Descartável Bigfral Derma Plus Incontinência Urinária Moderada a Intensa P/M 24 Unidades,P,geriatrica,24,81.99,3.416,3.416,2026-12-21,COLETANDO,3
+Farmácia Indiana,Roupa Íntima Descartável Qualifral Femme Pants P/M Feminino 16 Unidades,P,geriatrica,16,54.90,3.431,3.431,2026-12-21,COLETANDO,4
+Farmácia Indiana,Roupa Íntima Descartável Femme Pants G/XG Alta Absorção Qualifral 16 Unidades,G,geriatrica,16,54.90,3.431,3.431,2026-12-21,COLETANDO,4
+Pague Menos,Roupa Intima Descatavél Protect Pants P/M 32 Unidades,P,geriatrica,32,109.99,3.437,3.437,2026-12-21,COLETANDO,3
+Pague Menos,Roupa Intima Descartável Dauf Pants G/Eg 32 Unidades,G,geriatrica,32,109.99,3.437,3.437,2026-12-21,COLETANDO,3
+Pague Menos,Roupa Íntima Descartável Bigfral Moviment Incontinência Urinária Moderada a Intensa G/XG 32 Unidades,G,geriatrica,32,109.99,3.437,3.437,2026-12-21,COLETANDO,3
+Pague Menos,Roupa Íntima Descartável Bigfral Moviment Incontinência Urinária Moderada a Intensa P/M 32 Unidades,P,geriatrica,32,109.99,3.437,3.437,2026-12-21,COLETANDO,3
+Farmácia Indiana,Roupa Íntima Descartável P/M Alta Absorção Qualifral 24 Unidades,P,geriatrica,24,82.55,3.440,3.440,2026-12-21,COLETANDO,4
+Pague Menos,Fralda Geriátrica Descartável Bigfral Derma Plus Incontinência Urinária Severa M 18 Unidades,M,geriatrica,18,61.99,3.444,3.444,2026-12-21,COLETANDO,3
+Pague Menos,Roupa Íntima Descartável Tena Pants Confort G/EG - 18 Unidades,G,geriatrica,18,62.06,3.448,3.448,2026-12-22,COLETANDO,3
+Pague Menos,Kit Bigfral Roupa Íntima Descartável Derma Plus Incontinência Urinária Moderada a Intensa G/XG 4 Pacotes 16 Unidades Cada,G,geriatrica,64,223.96,3.499,3.499,2026-12-21,COLETANDO,3
+Pague Menos,Kit Bigfral Roupa Íntima Descartável Derma Plus Incontinência Urinária Moderada a Intensa P/M 4 Pacotes 16 Unidades Cada,P,geriatrica,64,223.96,3.499,3.499,2026-12-21,COLETANDO,3
+Pague Menos,Kit Bigfral Fralda Geriátrica Descartável Derma Plus Incontinência Urinária Severa M 4 Pacotes 18 Unidades Cada,M,geriatrica,72,251.96,3.499,3.499,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda calça geriátrica Derma Plus Incontinência Severa M Bigfral 18 Unidades,M,geriatrica,18,63.09,3.505,3.455,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Splashers Pampers M/G (9–15 kg) 11 Unidades,M,descartavel,11,38.90,3.536,3.536,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Geriátrica Unissex Incontinência Intensa Bigfral XG 16 Unidades,XG,geriatrica,16,56.90,3.556,3.556,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Geriátrica Bigfral DermaPlus Incontinência Severa Unissex M 8 Unidades,M,geriatrica,8,28.49,3.561,3.549,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Huggies Little Swimmers Praia e Piscina P/M 11 Unidades,P,descartavel,11,39.39,3.581,3.517,2026-12-21,COLETANDO,4
+Pague Menos,Fralda Geriátrica Geriatex Clássica Tam G - 14 fraldas,G,geriatrica,14,50.25,3.589,3.589,2026-12-21,COLETANDO,3
+Pague Menos,Kit 5 Fraldas Pampers Supersec Pacotão P - 170 Unidades,P,descartavel,170,613.07,3.606,3.606,2026-12-21,COLETANDO,3
+Farmácia Indiana,Roupa Íntima Descartável Pants Qualifral G/XG 24 Unidades,G,geriatrica,24,86.90,3.621,3.621,2026-12-21,COLETANDO,4
+Americanas,Roupa Íntima Descartável Adulto Bigfral Pants Premium 8un G/XG,G,geriatrica,8,28.99,3.624,2.749,2026-12-21,COLETANDO,4
+Pague Menos,Roupa Íntima Descartável Bigfral Derma Plus Incontinência Urinária Moderada a Intensa G/XG 16 Unidades,G,geriatrica,16,57.99,3.624,3.624,2026-12-21,COLETANDO,3
+Pague Menos,Roupa Íntima Descartável Bigfral Derma Plus Incontinência Urinária Moderada a Intensa P/M 16 Unidades,P,geriatrica,16,57.99,3.624,3.624,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Pampers Splashers Baby Shark P/M 12 Unidades,P,descartavel,12,43.99,3.666,3.666,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Geriátrica Descartável Tena Confort Incontinência Urinária Severa EG 18 Unidades,XG,geriatrica,18,65.99,3.666,3.666,2026-12-21,COLETANDO,3
+Pague Menos,Geriatex - Pants - Roupa Íntima Descartável - Tam G/EG - 16 Unidades,G,geriatrica,16,58.95,3.684,3.684,2026-12-22,COLETANDO,2
+Pague Menos,Geriatex - Pants - Roupa Íntima Descartável - Tam P/M - 16 Unidades,P,geriatrica,16,58.95,3.684,3.684,2026-12-22,COLETANDO,2
+Pague Menos,Fralda Huggies Little Swimmers G/XG 10 Unidades,G,descartavel,10,36.90,3.690,3.690,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Huggies Little Swimmers M/G 10 Un,M,descartavel,10,36.90,3.690,3.690,2026-12-21,COLETANDO,3
+Farmácia Indiana,Roupa Íntima Descartável Bigfral DermaPlus Incontinência Moderada a Intensa G/XG 16 Unidades,G,geriatrica,16,59.09,3.693,3.687,2026-12-21,COLETANDO,4
+Farmácia Indiana,Roupa Íntima DermaPlus Incontinência Moderada a Intensa P/M Bigfral 16 Unidades,P,geriatrica,16,59.09,3.693,3.687,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Pants Adulto P/M Qualifral 16 Unidades,P,geriatrica,16,59.90,3.744,3.744,2026-12-21,COLETANDO,4
+Farmácia Indiana,Roupa Íntima Descartável Pants Adulto Unissex G/XG Moderada Qualifral 16 Unidades,G,geriatrica,16,59.90,3.744,3.744,2026-12-21,COLETANDO,4
+Farmácia Indiana,Roupa Íntima Descartável Bigfral Derma Plus Unissex P/M 24 Unidades,P,geriatrica,24,89.90,3.746,3.746,2026-12-21,COLETANDO,4
+Farmácia Indiana,Roupa Íntima Descartável Bigfral Derma Plus Unissex G/XG 24 Unidades,G,geriatrica,24,89.90,3.746,3.746,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Babysec Aqua Shortinho XG 8 Unidades,XG,descartavel,8,29.99,3.749,3.749,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Descartável Aqua Shortinho Babysec M/G (11–14kg) 8 Unidades,M,descartavel,8,29.99,3.749,3.749,2026-12-21,COLETANDO,4
+Americanas,ROUPA INTIMA FEMME C/16 G/XG,G,geriatrica,16,59.99,3.749,3.749,2026-12-21,COLETANDO,4
+Americanas,Roupa Íntima Descartável Incontinência Moderada a Intensa Bigfral Pants Premium 16un G/XG,G,geriatrica,16,59.99,3.749,3.749,2026-12-21,COLETANDO,4
+Americanas,Fralda Geriátrica com Extratos Naturais Bigfral Derma Plus P 9un,P,geriatrica,9,33.99,3.777,3.777,2026-12-21,COLETANDO,4
+Farmácia Indiana,Roupa Íntima Descartável Bigfral Derma Plus Econômico G 32 Unidades,G,geriatrica,32,121.90,3.809,3.809,2026-12-21,COLETANDO,4
+Pague Menos,Roupa Íntima Tena Pants Confort P/M Leve 32 Pague 29 unidades,P,geriatrica,29,110.99,3.827,3.827,2026-12-21,COLETANDO,3
+Pague Menos,Roupa Íntima Tena Pants Confort G/EG Leve 32 Pague 29 unidades,G,geriatrica,29,110.99,3.827,3.827,2026-12-21,COLETANDO,3
+Pague Menos,Roupa Íntima Descartável Unissex Pants Confort Tena P/M 42un,P,geriatrica,42,160.99,3.833,3.833,2026-12-21,COLETANDO,2
+Pague Menos,Roupa Íntima Descartável Unissex Pants Confort Tena G/Eg 42un,G,geriatrica,42,160.99,3.833,3.833,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Huggies Tripla Proteção Meguinha G - 30 Unidades,G,descartavel,30,115.27,3.842,3.842,2026-12-21,COLETANDO,3
+Americanas,Roupa Íntima Descartável Hipoalergênica Bigfral Moviment 7un G/XG,G,geriatrica,7,26.99,3.856,3.856,2026-12-21,COLETANDO,4
+Pague Menos,Fralda Geriatrica Dauf Protect Extra G 14 Unidades,G,geriatrica,14,53.99,3.856,3.856,2026-12-21,COLETANDO,3
+Pague Menos,Kit 2x20=40 Fraldas pampers supersec Tamanho (P),P,descartavel,40,154.57,3.864,3.864,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Geriátrica Premium M Qualifral 8 Unidades,M,geriatrica,8,30.99,3.874,3.874,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Calça Geriátrica Qualifral Premium G 8 Unidades,G,geriatrica,8,30.99,3.874,3.874,2026-12-21,COLETANDO,4
+Pague Menos,Fralda Geriátrica Bigfral Derma Plus Incontinência Severa G 16 Unidades,G,geriatrica,16,61.99,3.874,3.874,2026-12-21,COLETANDO,3
+Pague Menos,Roupa Íntima Descartável Bigfral Moviment Incontinência Urinária Moderada a Intensa G/XG 16 Unidades,G,geriatrica,16,61.99,3.874,3.874,2026-12-21,COLETANDO,3
+Pague Menos,Roupa Íntima Descartável Bigfral Moviment Incontinência Urinária Moderada a Intensa P/M 16 Unidades,P,geriatrica,16,61.99,3.874,3.874,2026-12-21,COLETANDO,3
+Pague Menos,Roupa Íntima Descartável Feminina Bigfral Moviment G/Xg 16 Unidades,G,geriatrica,16,61.99,3.874,3.874,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Pampers Splashers XG 10 Unidades,XG,descartavel,10,38.90,3.890,3.890,2026-12-21,COLETANDO,4
+Farmácia Indiana,Roupa Íntima Noturna G/XG Plenitud 32 Unidades,G,geriatrica,32,124.89,3.903,3.856,2026-12-21,COLETANDO,4
+Farmácia Indiana,Roupa Íntima Plenitud Noturna P/M 32 Unidades,P,geriatrica,32,124.89,3.903,3.856,2026-12-21,COLETANDO,4
+Pague Menos,Fralda Descartável Geriatra Bigfral Derma Plus G 32 Unidades,G,geriatrica,32,124.90,3.903,3.903,2026-12-21,COLETANDO,3
+Farmácia Indiana,Roupa Íntima Plenitud Frescor Diário G/XG 24 Unidades,G,geriatrica,24,93.89,3.912,3.912,2026-12-21,COLETANDO,4
+Farmácia Indiana,Roupa Íntima Plenitud Frescor Diário P/M 24 Unidades,P,geriatrica,24,93.89,3.912,3.912,2026-12-21,COLETANDO,4
+Pague Menos,Kit Bigfral Fralda Geriátrica Descartável Derma Plus Incontinência Urinária Severa G 4 Pacotes 16 Unidades Cada,G,geriatrica,64,251.96,3.937,3.937,2026-12-21,COLETANDO,3
+Pague Menos,Roupa Íntima Descartável Bigfral Noturna Incontinência Severa Tamanho P/M 16 Unidades,P,geriatrica,16,62.99,3.937,3.937,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Huggies Little Swimmers G/XG 10 Unidades,G,descartavel,10,39.39,3.939,3.869,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Geriátrica Derma Plus Incontinência Severa G Bigfral 16 Unidades,G,geriatrica,16,63.09,3.943,3.887,2026-12-21,COLETANDO,4
+Pague Menos,Roupa Íntima Descartavel Dauf Pants Noturna G/Eg 24 Unidades,G,geriatrica,24,94.99,3.958,3.958,2026-12-21,COLETANDO,3
+Pague Menos,Roupa Íntima Descartavel Dauf Pants Noturna P/M 24 Unidades,P,geriatrica,24,94.99,3.958,3.958,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Pampers Splashers Baby Shark M/G 11 Unidades,M,descartavel,11,43.99,3.999,3.999,2026-12-21,COLETANDO,3
+Farmácia Indiana,Roupa Íntima Descartável Tena Pants Noturna G/EG 32 Unidades,G,geriatrica,32,128.89,4.028,4.028,2026-12-23,COLETANDO,4
+Farmácia Indiana,Roupa Íntima Descartável Noturna P/M Tena Pants 32 Unidades,P,geriatrica,32,128.89,4.028,4.028,2026-12-23,COLETANDO,4
+Pague Menos,Roupa Íntima Descartável Feminina Bigfral Moviment P/M 16 Unidades,P,geriatrica,16,64.99,4.062,4.062,2026-12-21,COLETANDO,3
+Farmácia Indiana,Roupa Íntima Descartável Tena Pants Mulher Nude P/M 16 Unidades,P,geriatrica,16,64.99,4.062,4.062,2026-12-21,COLETANDO,4
+Farmácia Indiana,Roupa Íntima Descartável Tena Pants Mulher Nude G/EG 16 Unidades,G,geriatrica,16,64.99,4.062,4.062,2026-12-22,COLETANDO,3
+Farmácia Indiana,Fralda calça geriátrica Bigfral Derma Plus Incontinência Severa XG 7 Unidades,XG,geriatrica,7,28.49,4.070,4.056,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Geriátrica DermaPlus Incontinência Severa G Bigfral 7 Unidades,G,geriatrica,7,28.49,4.070,4.056,2026-12-21,COLETANDO,4
+Farmácia Indiana,Roupa Íntima Plenitud Frescor Diário P/M 16 Unidades,P,geriatrica,16,65.79,4.112,4.112,2026-12-21,COLETANDO,4
+Farmácia Indiana,Roupa Íntima Plenitud Frescor Diário G/XG 16 Unidades,G,geriatrica,16,65.79,4.112,4.112,2026-12-21,COLETANDO,4
+Pague Menos,Fralda Huggies Tripla Proteção Mega (XG) - 28 Unidades,XG,descartavel,28,115.27,4.117,4.117,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Geriátrica Bigfral DermaPlus Noturna Unissex Incontinência Severa G 16 Unidades,G,geriatrica,16,65.90,4.119,4.119,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Geriátrica Unissex Bigfral Derma Plus Noturna M 16 Unidades,M,geriatrica,16,65.90,4.119,4.119,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Geriátrica DermaPlus Noturna Incontinência Severa XG Bigfral 16 unidades,XG,geriatrica,16,65.90,4.119,4.119,2026-12-21,COLETANDO,4
+Pague Menos,Fralda Geriátrica Geriatex Plus - Tamanho G - Com 07 Fraldas,G,geriatrica,7,28.90,4.129,4.129,2026-12-22,COLETANDO,3
+Pague Menos,Fralda Geriátrica Descartável Bigfral Derma Plus Incontinência Urinária Severa XG 7 Unidades,XG,geriatrica,7,28.99,4.141,4.141,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Geriátrica Descartável Bigfral Derma Plus Incontinência Urinária Severa G 7 Unidades,G,geriatrica,7,28.99,4.141,4.141,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Calça Geriátrica Qualifral Pants Noturna P/M 16 Unidades,P,geriatrica,16,66.40,4.150,3.744,2026-12-22,COLETANDO,4
+Farmácia Indiana,Roupa Íntima Descartável Qualifral Pants Noturna G/XG 16 Unidades,G,geriatrica,16,66.40,4.150,3.744,2026-12-22,COLETANDO,4
+Farmácia Indiana,Roupa Íntima para Mulheres Plenitud Protect Plus Fit G/XG 24 Unidades,G,geriatrica,24,101.29,4.220,4.220,2026-12-23,COLETANDO,4
+Farmácia Indiana,Roupa Íntima para Mulheres Plenitud Protect Plus Fit P/M 24 Unidades,P,geriatrica,24,101.29,4.220,4.220,2026-12-23,COLETANDO,4
+Pague Menos,Fralda Huggies Roupinha Supreme Care - G / 18 Unidades,G,calca,18,75.97,4.221,4.221,2026-12-21,COLETANDO,3
+Pague Menos,Roupa Íntima Descartável Tena Pants Noturna G/EG 24 Unidades,G,geriatrica,24,102.99,4.291,4.291,2026-12-21,COLETANDO,3
+Farmácia Indiana,Roupa Íntima Descartável Bigfral Noturna Unissex Pants P/M 16 Unidades,P,geriatrica,16,68.89,4.306,4.174,2026-12-21,COLETANDO,4
+Farmácia Indiana,Roupa Íntima Descartável Noturna Pants G/XG Incontinência Severa Unissex Bigfral 16 Unidades,G,geriatrica,16,68.89,4.306,4.174,2026-12-21,COLETANDO,4
+Pague Menos,Roupa Íntima Descartável Dauf Pants P/M 16 unidades,P,geriatrica,16,68.99,4.312,4.312,2026-12-21,COLETANDO,3
+Pague Menos,Roupa Íntima Descartável Dauf Pants G/EG 16 Unidades,G,geriatrica,16,68.99,4.312,4.312,2026-12-21,COLETANDO,3
+Farmácia Indiana,Roupa íntima descartável Derma Plus 10h proteção Unissex XG Bigfral 28 Unidades,XG,geriatrica,28,121.90,4.354,4.354,2026-12-21,COLETANDO,4
+Pague Menos,Fralda Geriátrica Descartável Bigfral Derma Plus Noturna Incontinência Urinária Severa M 8 Unidades,M,geriatrica,8,34.99,4.374,4.374,2026-12-21,COLETANDO,3
+Farmácia Indiana,Roupa Íntima Pants Men P/M Tena 16 Unidades,P,geriatrica,16,69.99,4.374,4.374,2026-12-22,COLETANDO,3
+Pague Menos,Roupa Íntima Plenitud Plus Fit Para Mulheres Livre De Vazamentos P/M 24 Unidades,P,geriatrica,24,104.99,4.375,4.375,2026-12-21,COLETANDO,3
+Pague Menos,Roupa Íntima Plenitud Plus Fit Para Mulheres Livre De Vazamentos G/XG 24 Unidades,G,geriatrica,24,104.99,4.375,4.375,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Pampers Splashers Baby Shark G/XG 10 Unidades,G,descartavel,10,43.99,4.399,4.399,2026-12-21,COLETANDO,3
+Pague Menos,Roupa Íntima Descartável Plenitud Noturna Máxima Absorção P/M 32 Unidades,P,geriatrica,32,140.99,4.406,4.406,2026-12-21,COLETANDO,3
+Pague Menos,Roupa Íntima Descartável Plenitud Noturna Máxima Absorção G/XG 32 Unidades,G,geriatrica,32,140.99,4.406,4.406,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Geriatria Tena Slip Noturna M 32 Unidades,M,geriatrica,32,141.20,4.412,4.412,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Geriatria Tena Slip Noturna G 32 Unidades,G,geriatrica,32,141.21,4.413,4.413,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Geriátrica Geriatex Premium Noturna Tamanho EG 7 Unidades,XG,geriatrica,7,30.98,4.426,4.426,2026-12-22,COLETANDO,3
+Farmácia Indiana,Fralda Calça Qualifral Premium EG 7 Unidades,XG,geriatrica,7,30.99,4.427,4.427,2026-12-21,COLETANDO,4
+Pague Menos,Fralda Geriátrica Descartável Bigfral Derma Plus Incontinência Urinária Severa G 14 Unidades,G,geriatrica,14,61.99,4.428,4.428,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Huggies Tripla Proteção Meguinhas XXG (26 Unidades),XXG,descartavel,26,115.27,4.433,4.433,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Confortsec Pants Pampers - Pacotão Tamanho M - 20 Unidades,M,calca,20,89.07,4.454,4.454,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Geriátrica Tena Slip Dermacare - EG - 24 Unidades,XG,geriatrica,24,106.90,4.454,4.454,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Descartável Geriatra Bigfral Derma Plus Incontigência Severa XG 28 Unidades,XG,geriatrica,28,124.90,4.461,4.461,2026-12-21,COLETANDO,3
+Pague Menos,Roupa Íntima Plenitud Plus Fit Para Mulheres Livre De Vazamentos G/XG 32 Unidades,G,geriatrica,32,142.99,4.468,4.468,2026-12-21,COLETANDO,3
+Pague Menos,Roupa Íntima Plenitud Plus Fit Para Mulheres Livre De Vazamentos P/M 32 Unidades,P,geriatrica,32,142.99,4.468,4.468,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda Geriátrica Tena Slip Noturna EG 24 Unidades,XG,geriatrica,24,107.49,4.479,4.479,2026-12-23,COLETANDO,4
+Farmácia Indiana,Fralda Geriátrica Tena Slip Noturna M 24 Unidades,M,geriatrica,24,107.49,4.479,4.479,2026-12-23,COLETANDO,4
+Farmácia Indiana,Fralda Geriátrica Slip Noturna G Unissex Tena 24 Unidades,G,geriatrica,24,107.49,4.479,4.479,2026-12-23,COLETANDO,4
+Pague Menos,Kit Bigfral Fralda Geriátrica Descartável Derma Plus Incontinência Urinária Severa G 4 Pacotes 14 Unidades Cada,G,geriatrica,56,251.96,4.499,4.499,2026-12-21,COLETANDO,3
+Farmácia Indiana,Fralda calça geriátrica Bigfral Derma Plus Incontinência Severa XG 14 Unidades,XG,geriatrica,14,63.09,4.506,4.442,2026-12-21,COLETANDO,4
+Pague Menos,Kit com 2 Fraldas Pampers Pants Ajuste Total Mega G - 72 Tiras,G,calca,72,327.49,4.548,4.548,2026-12-21,COLETANDO,3
+Farmácia Indiana,Roupa Íntima Descartável Plenitud Noturna Máxima Absorção P/M 24 Unidades,P,geriatrica,24,109.89,4.579,4.579,2026-12-21,COLETANDO,4
+Farmácia Indiana,Roupa Íntima Descartável Plenitud Noturna Máxima Absorção G/XG 24 Unidades,G,geriatrica,24,109.89,4.579,4.579,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda calça geriátrica Dermacare Slip EG Tena 24 Unidades,XG,geriatrica,24,109.99,4.583,4.583,2026-12-21,COLETANDO,4
+Farmácia Indiana,Fralda Calça Geriátrica Dermacare Extra Unissex g Tena Slip 24 Unidades,,geriatrica,24,109.99,4.583,4.583,2026-12-21,COLETANDO,4
+Farmácia Indiana,Roupa Íntima Descartável Tena Pants Noturna G/EG 24 Unidades,G,geriatrica,24,109.99,4.583,4.583,2026-12-21,COLETANDO,4
+Farmácia Indiana,Roupa Íntima Descartável Tena Pants Noturna P/M 24 Unidades,P,geriatrica,24,109.99,4.583,4.583,2026-12-21,COLETANDO,4
+Pague Menos,Roupa Íntima Descartável Pants Tena Noturna G/Eg Leve 32 Pague 28 Unidades,G,geriatrica,28,128.99,4.607,4.607,2026-12-21,COLETANDO,3
+Pague Menos,Roupa Íntima Descartável Pants Tena Noturna P/M Leve 32 Pague 28 Unidades,P,geriatrica,28,128.99,4.607,4.607,2026-12-21,COLETANDO,3
+Pague Menos,Roupa Íntima Descartável Tena Pants Discreet Incontinência Urinária Moderada Preta P/M 16 Unidades,P,geriatrica,16,73.99,4.624,4.624,2026-12-21,COLETANDO,3
+Pague Menos,Roupa Íntima Descartável Tena Pants Discreet Incontinência Urinária Moderada Preta G/EG 16 Unidades,G,geriatrica,16,73.99,4.624,4.624,2026-12-21,COLETANDO,3
+Pague Menos,Fraldas Pampers Super Sec - 14 Unidades - Tamanho XXG,XXG,descartavel,14,65.49,4.678,4.678,2026-12-21,COLETANDO,3
+Farmácia Indiana,Roupa Íntima Descartável Plenitud Femme Ideal para o Pós-Parto G/XG 16 Unidades,G,geriatrica,16,75.90,4.744,4.744,2026-12-21,COLETANDO,4
+Farmácia Indiana,Roupa Íntima Descartável Plenitud Femme Ideal para o Pós-Parto P/M 16 Unidades,P,geriatrica,16,75.90,4.744,4.744,2026-12-21,COLETANDO,4
+Pague Menos,Roupa Íntima Descartável Plenitud Femme Ideal Para O Pós-Parto G/XG 16 Unidades,G,geriatrica,16,75.99,4.749,4.749,2026-12-21,COLETANDO,3
+Pague Menos,Roupa Íntima Descartável Plenitud Femme Ideal para o Pós-Parto P/M 16 Unidades,P,geriatrica,16,75.99,4.749,4.749,2026-12-21,COLETANDO,3
+Pague Menos,Roupa Íntima Descartável Tena Mulher Nude Pants G/EG 16 Unidades,G,geriatrica,16,75.99,4.749,4.749,2026-12-21,COLETANDO,3
+Pague Menos,Roupa Íntima Descartável Tena Mulher Nude Pants P/M 16 Unidades,P,geriatrica,16,75.99,4.749,4.749,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Geriátrica Wellness Premium - Tamanho G - Com 08 Fraldas,G,geriatrica,8,38.23,4.779,4.779,2026-12-22,COLETANDO,3
+Pague Menos,Fralda Geriátrica Wellness Premium - Tamanho M - Com 8 Fraldas,M,geriatrica,8,38.23,4.779,4.779,2026-12-22,COLETANDO,3
+Pague Menos,Fralda Huggies Tripla Proteção Jumbo - G - 24 Unidades,G,descartavel,24,115.27,4.803,4.803,2026-12-21,COLETANDO,3
+Farmácia Indiana,Roupa Íntima Plenitud Femme  Ideal para o Pós-Parto G/XG 8 Unidades,G,geriatrica,8,38.79,4.849,4.849,2026-12-21,COLETANDO,4
+Pague Menos,Tena - Fralda Geriátrica Slip Dermacare - G Leve 32 Pague 28 Unidades,G,geriatrica,28,135.90,4.854,4.854,2026-12-21,COLETANDO,3
+Farmácia Indiana,Roupa Íntima Plenitud Frescor Diário P/M 8 Unidades,P,geriatrica,8,38.85,4.856,4.856,2026-12-21,COLETANDO,4
+Farmácia Indiana,Roupa Íntima Plenitud Frescor Diário G/XG 8 Unidades,G,geriatrica,8,38.85,4.856,4.856,2026-12-21,COLETANDO,4
+Pague Menos,Roupa Íntima Descartável Plenitud Femme Ideal Para O Pós-Parto P/M 8 Unidades,P,geriatrica,8,38.99,4.874,4.874,2026-12-21,COLETANDO,3
+Pague Menos,Roupa Íntima Descartável Plenitud Femme Ideal Para O Pós-Parto G/XG 8 Unidades,G,geriatrica,8,38.99,4.874,4.874,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Geriátrica Descartável Bigfral Derma Plus Noturna Incontinência Urinária Severa XG 16 Unidades,XG,geriatrica,16,77.99,4.874,4.874,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Geriátrica Descartável Bigfral Derma Plus Noturna Incontinência Urinária Severa G 16 Unidades,G,geriatrica,16,77.99,4.874,4.874,2026-12-21,COLETANDO,3
+Pague Menos,Roupa Íntima Descartável Tena Pants Noturna Incontinência Urinária Severa G/EG 16 Unidades,G,geriatrica,16,77.99,4.874,4.874,2026-12-21,COLETANDO,3
+Pague Menos,Roupa Íntima Descartável Tena Pants Noturna Incontinência Urinária Severa P/M 16 Unidades,P,geriatrica,16,77.99,4.874,4.874,2026-12-21,COLETANDO,3
+Pague Menos,Roupa Íntima Descartável Plenitud Noturna Máxima Absorção G/XG 24 Unidades,G,geriatrica,24,116.99,4.875,4.875,2026-12-21,COLETANDO,3
+Pague Menos,Roupa Íntima Descartável Plenitud Noturna Máxima Absorção P/M 24 Unidades,P,geriatrica,24,116.99,4.875,4.875,2026-12-21,COLETANDO,3
+Americanas,Fralda Geriátrica Hipoalergênica Bigfral Plus M 9un,M,geriatrica,9,43.99,4.888,4.888,2026-12-21,COLETANDO,4
+Pague Menos,Roupa Íntima Descartável Pants Tena Noturna P/M Leve 24 Pague 21 Unidades,P,geriatrica,21,102.99,4.904,4.904,2026-12-21,COLETANDO,3
+Pague Menos,Roupa Íntima Descartável Tena Pants Dermacare Incontinência Urinária Severa G/EG 16 Unidades,G,geriatrica,16,78.99,4.937,4.937,2026-12-21,COLETANDO,3
+Pague Menos,Tena - Fralda Geriátrica Slip Dermacare G - Leve 24 Pague 21 Unidades,G,geriatrica,21,103.90,4.948,4.948,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Geriátrica Tena Slip Noturna - EG - 24 Unidades,XG,geriatrica,24,119.90,4.996,4.996,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Geriátrica Descartável Bigfral Derma Plus Noturna Incontinência Urinária Severa G 7 Unidades,G,geriatrica,7,34.99,4.999,4.999,2026-12-21,COLETANDO,3
+Americanas,Fralda de Piscina Huggies Little Swimmers M 11un 9 a 12kg,M,descartavel,11,54.99,4.999,4.999,2026-12-22,COLETANDO,3
+Pague Menos,Fralda Geriátrica Descartável Tena Slip Noturna Incontinência Urinária Severa EG 16 Unidades,XG,geriatrica,16,79.99,4.999,4.999,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Geriátrica Descartável Tena Slip Noturna Incontinência Urinária Severa G 16 Unidades,G,geriatrica,16,79.99,4.999,4.999,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Geriátrica Descartável Tena Slip Noturna Incontinência Urinária Severa M 16 Unidades,M,geriatrica,16,79.99,4.999,4.999,2026-12-21,COLETANDO,3
+Pague Menos,Roupa Íntima Descartavel Dauf Pants Noturna P/M 16 Unidades,P,geriatrica,16,79.99,4.999,4.999,2026-12-21,COLETANDO,3
+Pague Menos,Roupa Íntima Descartavel Dauf Pants Noturna G/Eg 16 Unidades,G,geriatrica,16,79.99,4.999,4.999,2026-12-21,COLETANDO,3
+Pague Menos,Roupa Íntima Descartável Pants Tena Dermacare G/Eg Leve 32 Pague 28 Unidades,G,geriatrica,28,139.99,5.000,5.000,2026-12-21,COLETANDO,3
+Pague Menos,Roupa Íntima Descartável Pants Tena Dermacare P/M Leve 32 Pague 28 Unidades,P,geriatrica,28,139.99,5.000,5.000,2026-12-21,COLETANDO,3
+Americanas,Roupa Íntima para Incontinência Plenitud Plus G/XG 16 Unidades Azul,G,geriatrica,16,80.99,5.062,5.062,2026-12-21,COLETANDO,4
+Americanas,Roupa Íntima para Incontinência Plenitud Plus P/M 16 Unidades,P,geriatrica,16,80.99,5.062,5.062,2026-12-21,COLETANDO,4
+Pague Menos,Roupa Íntima Bigfral Moviment  Feminina G/XG 7 Unidades,G,geriatrica,7,35.99,5.141,5.141,2026-12-21,COLETANDO,3
+Pague Menos,Roupa Íntima Bigfral Moviment  Feminina P/M 7 Unidades,P,geriatrica,7,35.99,5.141,5.141,2026-12-21,COLETANDO,3
+Pague Menos,Roupa Íntima Descartável Noturna Bigfral - Tamanho P/M - 7 unidades,P,geriatrica,7,36.16,5.166,5.106,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Huggies Roupinha Supreme Care - Jumbo Tamanho M - 22 Unidades,M,calca,22,115.27,5.240,5.240,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Huggies Tripla Proteção Jumbo - XG - 22 Unidades,XG,descartavel,22,115.27,5.240,5.240,2026-12-21,COLETANDO,3
+Americanas,ROUPA INTIMA PLUS FIT C/8 G/XG,G,geriatrica,8,41.99,5.249,5.249,2026-12-21,COLETANDO,4
+Americanas,ROUPA INTIMA PLUS FIT C/8 P/M,P,geriatrica,8,41.99,5.249,5.249,2026-12-21,COLETANDO,4
+Farmácia Indiana,Roupa íntima descartável Plenitud Noturna Incontinência Severa M 14 Unidades,M,geriatrica,14,73.49,5.249,5.035,2026-12-21,COLETANDO,4
+Farmácia Indiana,Roupa íntima descartável Plenitud Noturna Incontinência Severa XG 14 Unidades,XG,geriatrica,14,73.49,5.249,5.035,2026-12-21,COLETANDO,4
+Pague Menos,Roupa Íntima Descartável Plenitud Plus Men Fit Anatômico Masculino P/M 16 Unidades,P,geriatrica,16,83.99,5.249,5.249,2026-12-21,COLETANDO,3
+Pague Menos,Roupa Íntima Descartável Plenitud Plus Men Fit Anatômico Masculino G/XG 16 Unidades,G,geriatrica,16,83.99,5.249,5.249,2026-12-21,COLETANDO,3
+Pague Menos,Roupa Íntima Descartável Tena Pants Men Incontinência Urinária Moderada P/M 16 Unidades,P,geriatrica,16,83.99,5.249,5.249,2026-12-21,COLETANDO,3
+Pague Menos,Roupa Íntima Descartável Tena Pants Men Incontinência Urinária Moderada G/EG 16 Unidades,G,geriatrica,16,83.99,5.249,5.249,2026-12-21,COLETANDO,2
+Pague Menos,Tena Fralda Geriátrica Descartável Adulto Tena Slip Noturna M 40 A 70kg Leve 24 Pague 21 Unidades,M,geriatrica,21,111.99,5.333,5.333,2026-12-21,COLETANDO,3
+Pague Menos,Tena Fralda Geriátrica Descartável Adulto Tena Slip Noturna EG Acima De 90kg Leve 24 Pague 21 Unidades,XG,geriatrica,21,111.99,5.333,5.333,2026-12-21,COLETANDO,3
+Pague Menos,Tena Fralda Geriátrica Descartável Adulto Tena Slip Noturna G 70 A 90kg Leve 24 Pague 21 Unidades,G,geriatrica,21,111.99,5.333,5.333,2026-12-21,COLETANDO,3
+Farmácia Indiana,Roupa Íntima Descartável Absorção Extra Incontinência Severa Plenitud G/XG 16 Unidades,G,geriatrica,16,85.90,5.369,5.369,2026-12-21,COLETANDO,4
+Farmácia Indiana,Roupa Íntima Plenitud Plus Incontinência Severa P/M 16 Unidades,P,geriatrica,16,85.90,5.369,5.369,2026-12-21,COLETANDO,4
+Farmácia Indiana,Roupa Íntima Descartável Plenitud Plus Men P/M 16 Unidades,P,geriatrica,16,85.90,5.369,5.369,2026-12-21,COLETANDO,4
+Farmácia Indiana,Roupa Íntima Descartável Plenitud Plus Men G/XG Masculina Moderada 16 Unidades,G,geriatrica,16,85.90,5.369,5.369,2026-12-21,COLETANDO,4
+Americanas,ROUPA INTIMA FRESCOR DIARIO C/8 G/XG,G,geriatrica,8,42.99,5.374,5.374,2026-12-21,COLETANDO,4
+Americanas,ROUPA INTIMA FRESCOR DIARIO C/8 P/M,P,geriatrica,8,42.99,5.374,5.374,2026-12-21,COLETANDO,4
+Americanas,ROUPA INTIMA FEMME C/8 P/M,P,geriatrica,8,42.99,5.374,5.374,2026-12-21,COLETANDO,4
+Americanas,ROUPA INTIMA FEMME C/8 G/XG,G,geriatrica,8,42.99,5.374,5.374,2026-12-21,COLETANDO,4
+Pague Menos,Kit Bigfral Fralda Geriátrica Descartável Derma Plus Noturna Incontinência Urinária Severa XG 4 Pacotes 16 Unidades Cada,XG,geriatrica,64,347.96,5.437,5.437,2026-12-21,COLETANDO,3
+Pague Menos,Kit Bigfral Fralda Geriátrica Descartável Derma Plus Noturna Incontinência Urinária Severa G 4 Pacotes 16 Unidades Cada,G,geriatrica,64,347.96,5.437,5.437,2026-12-21,COLETANDO,3
+Pague Menos,Tena Fralda Geriátrica Descartável Adulto Tena Dermacare Slip M  48un,M,geriatrica,48,260.99,5.437,5.437,2026-12-21,COLETANDO,3
+Pague Menos,Tena Fralda Geriátrica Descartável Adulto Tena Dermacare Slip G 48un,G,geriatrica,48,260.99,5.437,5.437,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Geriátrica Wellness Premium - Tamanho XG - Com 07 Fraldas,XG,geriatrica,7,38.23,5.461,5.461,2026-12-22,COLETANDO,3
+Americanas,Fralda Geriátrica Hipoalergênica Bigfral Plus 8un Tamanho G,G,geriatrica,8,43.99,5.499,5.499,2026-12-21,COLETANDO,4
+Americanas,Fralda Geriátrica Noturna Hipoalergênica Bigfral Plus 8un Tamanho M,M,geriatrica,8,43.99,5.499,5.499,2026-12-21,COLETANDO,4
+Americanas,Fralda de Piscina Huggies Little Swimmers G 10un,G,descartavel,10,54.99,5.499,5.499,2026-12-21,COLETANDO,4
+Pague Menos,Fralda Confortsec Pants Pampers - Pacotão Tamanho G - 16 Unidades,G,calca,16,89.07,5.567,5.567,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Geriátrica Descartável Tena Dermacare Slip Incontinência Urinária Severa EG 16 Unidades,XG,geriatrica,16,89.99,5.624,5.624,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Geriátrica Descartável Tena Dermacare Slip Incontinência Urinária Severa G 16 Unidades,G,geriatrica,16,89.99,5.624,5.624,2026-12-21,COLETANDO,3
+Pague Menos,Roupa Íntima Descartável Plenitud Noturna Máxima Absorção G/XG 14 Unidades,G,geriatrica,14,78.99,5.642,5.642,2026-12-21,COLETANDO,3
+Pague Menos,Roupa Íntima Descartável Plenitud Noturna Proteção e Conforto Incontinência Urinária Muito Intensa P/M 14 Unidades,P,geriatrica,14,78.99,5.642,5.642,2026-12-21,COLETANDO,3
+Americanas,Fralda Geriátrica Noturna Hipoalergênica Bigfral G 7un,G,geriatrica,7,39.99,5.713,5.713,2026-12-21,COLETANDO,4
+Pague Menos,Fralda Confortsec Pants Pampers - Pacotão Tamanho XG - 14 Unidades,XG,calca,14,89.07,6.362,6.362,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Adulto Biofral Classic Mega - Tamanho M - 32 Unidades,M,geriatrica,32,209.59,6.550,6.550,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Adulto Biofral Classic Mega - Tamanho G - 28 Unidades,G,geriatrica,28,196.49,7.018,7.018,2026-12-21,COLETANDO,3
+Pague Menos,Fralda Adulto Biofral Classic - Tamanho G - 8 Unidades,G,geriatrica,8,62.87,7.859,7.859,2026-12-21,COLETANDO,3
