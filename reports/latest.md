@@ -1,9 +1,9 @@
-# Fraldas — relatório de 2026-12-25
+# Fraldas — relatório de 2026-12-26
 
-- Histórico: **5 dia(s)** (2026-12-21 → 2026-12-25) · produtos com preço hoje: **709**
+- Histórico: **6 dia(s)** (2026-12-21 → 2026-12-26) · produtos com preço hoje: **706**
 - Lojas hoje: Americanas, Farmácia Indiana, Pague Menos
 
-> Sinais de compra só a partir de 7 dias de histórico (faltam 2).
+> Sinais de compra só a partir de 7 dias de histórico (faltam 1).
 
 ## Melhor preço por unidade hoje (top 3 por tamanho e tipo)
 
@@ -62,7 +62,6 @@
 | XXXG | descartavel | Farmácia Indiana | Fralda Babysec Ultrasec Giga XXXG 64 Unidades | 82.90 | 1.30 | COLETANDO |
 | XXXG | descartavel | Farmácia Indiana | Fralda Descartável Babysec Ultrasec Mega Galinha Pintadinha XXXG 24 Unidades | 36.90 | 1.54 | COLETANDO |
 | XXXG | descartavel | Farmácia Indiana | Fralda Descartável UltraSec Hiper Babysec Galinha Pintadinha XXXG 42 Unidades | 64.99 | 1.55 | COLETANDO |
-| XXXG | noturna | Americanas | Fralda Descartável Noturna Pampers Pants Mega XXXG 20un 18kg a 27kg | 61.99 | 3.10 | COLETANDO |
 
 ## Bom momento de comprar (preço/un. atual vs. histórico)
 
