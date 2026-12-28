@@ -3,15 +3,15 @@
  "stores": {
   "Pague Menos": {
    "ok": true,
-   "products": 461
+   "products": 456
   },
   "Americanas": {
    "ok": true,
-   "products": 108
+   "products": 111
   },
   "Farmácia Indiana": {
    "ok": true,
-   "products": 391
+   "products": 447
   },
   "Mercado Livre": {
    "ok": null,
