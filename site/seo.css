@@ -1,0 +1,18 @@
+.sbar{background:var(--paper);border-bottom:1px solid var(--line)}.sbar .wrap{display:flex;align-items:center;height:64px}
+.seo{padding-top:20px;padding-bottom:48px}.seo h1{font-size:clamp(1.6rem,4.5vw,2.4rem);margin:8px 0 12px}.seo h2{font-size:1.3rem;margin:28px 0 10px}
+.crumb{font-size:.9rem;color:var(--ink-2)}.crumb a{color:var(--sky-500)}.lead{font-size:1.1rem;max-width:62ch}
+.tw{overflow-x:auto;background:var(--paper);border-radius:20px;box-shadow:var(--shadow);margin:18px 0}
+table{border-collapse:collapse;width:100%;min-width:640px}th,td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--line);vertical-align:middle}
+th{font-size:.8rem;color:var(--ink-2);font-weight:700}.n{text-align:right;white-space:nowrap}.b{font-weight:800}.t{max-width:340px}
+.note{font-size:.9rem;color:var(--ink-2);max-width:70ch}.note a,.others a,.hubl a{color:var(--sky-500);font-weight:700}
+.others{display:flex;flex-wrap:wrap;gap:8px 16px}.hubl{list-style:none;padding:0;display:grid;gap:10px}
+.hubl li{background:var(--paper);border-radius:16px;padding:12px 16px;box-shadow:var(--shadow)}.hubl span{color:var(--ink-2);font-size:.9rem;margin-left:8px}
+@media(max-width:700px){
+ .tw{background:none;box-shadow:none;overflow:visible}table,tbody{display:block;min-width:0}thead{display:none}
+ tr{display:grid;grid-template-columns:1fr 1fr;gap:2px 12px;background:var(--paper);border-radius:20px;box-shadow:var(--shadow);padding:14px;margin-bottom:12px}
+ td{border:0;padding:0;text-align:left}td:nth-child(1){grid-column:1/3;font-size:.8rem;font-weight:800;color:var(--sky-500)}
+ td.t{grid-column:1/3;max-width:none;margin:2px 0 8px}td:nth-child(3){display:none}
+ td:nth-child(4)::before,td:nth-child(5)::before{display:block;font-size:.75rem;color:var(--ink-2);font-weight:700}
+ td:nth-child(4)::before{content:"Pacote"}td:nth-child(5)::before{content:"Por fralda"}td:nth-child(5){font-size:1.15rem}
+ td:nth-child(6){grid-column:1/3;margin-top:10px}td:nth-child(6) .btn{width:100%;justify-content:center}
+}

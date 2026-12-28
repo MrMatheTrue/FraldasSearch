@@ -5,6 +5,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).parent / "normalizer"))
 from parse import parse_weight
 from usage import TROCAS
 from analyze import load, series, signal, PPU_RANGE
+import seo
 
 HIST_DAYS = 120
 
@@ -73,6 +74,7 @@ def main(data="data", out="site/data/deals.json"):
     write_history(hist, {d["x"] for d in deals}, p.parent / "h")
     p.write_text(json.dumps({"meta": meta, "deals": deals}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print(f"ok: {out} ({len(deals)} ofertas, {p.stat().st_size // 1024} KB)")
+    print(f"seo: {len(seo.build(deals, meta, site=str(p.parent.parent)))} páginas")
 
 if __name__ == "__main__":
     main()
